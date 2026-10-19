@@ -1,0 +1,36 @@
+[
+  {
+    "source_month": "2026-04",
+    "zip_sha256": "fefc1fca369818baeb9206792e02a098b71b59f263064b6627b42317965e2ffb",
+    "zip_size_bytes": 164592563,
+    "sample_member": "202604-citibike-tripdata-part1.csv",
+    "sample_start_fraction": 0,
+    "sample_not_random": true,
+    "distinct_station_ids_sample": 2224,
+    "quality_counts": {
+      "rows_parsed": 250000,
+      "naive_timestamps": 500000,
+      "date_2026-04-06": 30213,
+      "date_2026-04-09": 30102,
+      "date_2026-04-04": 34358,
+      "date_2026-04-11": 39580,
+      "date_2026-04-07": 30742,
+      "date_2026-04-02": 24789,
+      "date_2026-04-03": 34452,
+      "date_2026-04-12": 30274,
+      "date_2026-04-13": 39106,
+      "date_2026-04-15": 41797,
+      "date_2026-04-01": 39918,
+      "date_2026-04-10": 34818,
+      "date_2026-04-14": 47040,
+      "date_2026-04-08": 28527,
+      "date_2026-04-05": 14282,
+      "missing_start_station": 124,
+      "missing_end_station": 48,
+      "date_2026-04-16": 2
+    },
+    "timezone_semantics": "NOT_VERIFIED",
+    "station_history": "NOT_VERIFIED",
+    "sample_sha256": "780fb4605072a938d4ceabffad93ea629530f22d91839cf95cdc7557096adc43"
+  }
+]

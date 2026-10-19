@@ -1,0 +1,221 @@
+[
+  {
+    "archive_url": "https://s3.amazonaws.com/tripdata/202410-citibike-tripdata.zip",
+    "integrity": "NOT_VERIFIED",
+    "listed_objects": 1,
+    "listing_sha256": "7660090625651dfdbcb5e36c3bb9a4fc9f59b99d2975305647d86df17d11fcf2",
+    "size_bytes": 1006602893,
+    "source_month": "2024-10",
+    "status": "LISTED_NOT_DOWNLOADED"
+  },
+  {
+    "archive_url": "https://s3.amazonaws.com/tripdata/202411-citibike-tripdata.zip",
+    "integrity": "NOT_VERIFIED",
+    "listed_objects": 1,
+    "listing_sha256": "4ef057723277a6c3e59c55c19a82a586a34b0433e5b4d46b9e29dac0eb763a97",
+    "size_bytes": 724347545,
+    "source_month": "2024-11",
+    "status": "LISTED_NOT_DOWNLOADED"
+  },
+  {
+    "archive_url": "https://s3.amazonaws.com/tripdata/202412-citibike-tripdata.zip",
+    "integrity": "NOT_VERIFIED",
+    "listed_objects": 1,
+    "listing_sha256": "a7d3f819945640eb1a9f11d0ba01cda13ace30bcc8a9e491eeae453cc585cc04",
+    "size_bytes": 450806412,
+    "source_month": "2024-12",
+    "status": "LISTED_NOT_DOWNLOADED"
+  },
+  {
+    "archive_url": "https://s3.amazonaws.com/tripdata/202501-citibike-tripdata.zip",
+    "integrity": "NOT_VERIFIED",
+    "listed_objects": 1,
+    "listing_sha256": "540a7fbe1e35e147ca9544563440d82ddfd168c3f7671887389fd6bcbe048e33",
+    "size_bytes": 414213312,
+    "source_month": "2025-01",
+    "status": "LISTED_NOT_DOWNLOADED"
+  },
+  {
+    "archive_url": "https://s3.amazonaws.com/tripdata/202502-citibike-tripdata.zip",
+    "integrity": "NOT_VERIFIED",
+    "listed_objects": 1,
+    "listing_sha256": "12439c6681224020d6dbace224d9e1bd9b710d229e546c05eaf2052bd013f6dc",
+    "size_bytes": 396008433,
+    "source_month": "2025-02",
+    "status": "LISTED_NOT_DOWNLOADED"
+  },
+  {
+    "archive_url": "https://s3.amazonaws.com/tripdata/202503-citibike-tripdata.zip",
+    "integrity": "NOT_VERIFIED",
+    "listed_objects": 1,
+    "listing_sha256": "7bf0c8f0837cb0a9839d53ddd931df65da6738a2ef5bb5209e2ca6d94239bfb2",
+    "size_bytes": 618260276,
+    "source_month": "2025-03",
+    "status": "LISTED_NOT_DOWNLOADED"
+  },
+  {
+    "archive_url": "https://s3.amazonaws.com/tripdata/202504-citibike-tripdata.zip",
+    "integrity": "NOT_VERIFIED",
+    "listed_objects": 1,
+    "listing_sha256": "641afcb5f04ef24c523588694e9a4326152e08a71f6ffc6c920a5e5d1f6a415e",
+    "size_bytes": 727249076,
+    "source_month": "2025-04",
+    "status": "LISTED_NOT_DOWNLOADED"
+  },
+  {
+    "archive_url": "https://s3.amazonaws.com/tripdata/202505-citibike-tripdata.zip",
+    "integrity": "NOT_VERIFIED",
+    "listed_objects": 1,
+    "listing_sha256": "2fbaf67647e3aa1e0e643f7a135d9dce157676ea5e36798cd4ec553d2e75854d",
+    "size_bytes": 844446636,
+    "source_month": "2025-05",
+    "status": "LISTED_NOT_DOWNLOADED"
+  },
+  {
+    "archive_url": "https://s3.amazonaws.com/tripdata/202506-citibike-tripdata.zip",
+    "integrity": "NOT_VERIFIED",
+    "listed_objects": 1,
+    "listing_sha256": "7357ad052e7cc48fb7079d667a494b3ff2270b0485c1baaa388be87fbe3c9fbd",
+    "size_bytes": 929043436,
+    "source_month": "2025-06",
+    "status": "LISTED_NOT_DOWNLOADED"
+  },
+  {
+    "archive_url": "https://s3.amazonaws.com/tripdata/202507-citibike-tripdata.zip",
+    "integrity": "NOT_VERIFIED",
+    "listed_objects": 1,
+    "listing_sha256": "c2ac4cb88c4476e2a3dfc84ff957cc8ab85dcca4d51dec2bdd12fdb2d03c365d",
+    "size_bytes": 973875638,
+    "source_month": "2025-07",
+    "status": "LISTED_NOT_DOWNLOADED"
+  },
+  {
+    "archive_url": "https://s3.amazonaws.com/tripdata/202508-citibike-tripdata.zip",
+    "integrity": "NOT_VERIFIED",
+    "listed_objects": 1,
+    "listing_sha256": "c2d2699813857fd5a7d1a7e7f7e644f282db38dde2e1499de01f8353c68d5702",
+    "size_bytes": 1000258641,
+    "source_month": "2025-08",
+    "status": "LISTED_NOT_DOWNLOADED"
+  },
+  {
+    "archive_url": "https://s3.amazonaws.com/tripdata/202509-citibike-tripdata.zip",
+    "integrity": "NOT_VERIFIED",
+    "listed_objects": 1,
+    "listing_sha256": "08161276c70d617adbb2bca493ef0a5a42f02178eb2f13c211451885ddfdcee0",
+    "size_bytes": 1032411368,
+    "source_month": "2025-09",
+    "status": "LISTED_NOT_DOWNLOADED"
+  },
+  {
+    "archive_url": "https://s3.amazonaws.com/tripdata/202510-citibike-tripdata.zip",
+    "integrity": "NOT_VERIFIED",
+    "listed_objects": 1,
+    "listing_sha256": "0beb5ada66c33c3ad9dce6dc981557a841ed06d88cef49037d26d3f6c1b9c88b",
+    "size_bytes": 924115389,
+    "source_month": "2025-10",
+    "status": "LISTED_NOT_DOWNLOADED"
+  },
+  {
+    "archive_url": "https://s3.amazonaws.com/tripdata/202511-citibike-tripdata.zip",
+    "integrity": "NOT_VERIFIED",
+    "listed_objects": 1,
+    "listing_sha256": "78acb094f2bd10402f4ed3b6bb639ad3da7b647e3b13668371ef76fa30c0393d",
+    "size_bytes": 667113932,
+    "source_month": "2025-11",
+    "status": "PARTIAL_DOWNLOAD_TIMEOUT"
+  },
+  {
+    "archive_url": "https://s3.amazonaws.com/tripdata/202512-citibike-tripdata.zip",
+    "integrity": "NOT_VERIFIED",
+    "listed_objects": 1,
+    "listing_sha256": "70f30c592500e4144947f1307d7052f168976209a12afadba3110428bd782f08",
+    "size_bytes": 407790791,
+    "source_month": "2025-12",
+    "status": "LISTED_NOT_DOWNLOADED"
+  },
+  {
+    "archive_url": "https://s3.amazonaws.com/tripdata/202601-citibike-tripdata.zip",
+    "integrity": "NOT_VERIFIED",
+    "listed_objects": 1,
+    "listing_sha256": "863168a8b192638e2af95b0810c0f7d172581d89ef0429d2c4125340a4d3bc42",
+    "size_bytes": 353829139,
+    "source_month": "2026-01",
+    "status": "LISTED_NOT_DOWNLOADED"
+  },
+  {
+    "archive_url": "https://s3.amazonaws.com/tripdata/202602-citibike-tripdata.zip",
+    "integrity": "NOT_VERIFIED",
+    "listed_objects": 1,
+    "listing_sha256": "896aab52c299ed9f514c415ffe8426035d8ee6f0121fcad911f7d0dff778e7d4",
+    "size_bytes": 237639864,
+    "source_month": "2026-02",
+    "status": "LISTED_NOT_DOWNLOADED"
+  },
+  {
+    "archive_url": "https://s3.amazonaws.com/tripdata/202603-citibike-tripdata.zip",
+    "integrity": "NOT_VERIFIED",
+    "listed_objects": 1,
+    "listing_sha256": "6a84b6fc4a125cd48bd0ccf68ed24fcec73942582ea9a403635a768c3c331aaa",
+    "size_bytes": 574841304,
+    "source_month": "2026-03",
+    "status": "LISTED_NOT_DOWNLOADED"
+  },
+  {
+    "archive_url": "https://s3.amazonaws.com/tripdata/202604-citibike-tripdata.zip",
+    "integrity": "LOCAL_ZIP_MEMBER_CRC_SHA256_PASS",
+    "listed_objects": 1,
+    "listing_sha256": "aec575d13413177e9f07a690049e0e53551cd9b564528b29d22872efe9f8f7fb",
+    "size_bytes": 164592563,
+    "source_month": "2026-04",
+    "status": "CACHED_LOCAL_BYTES_VERIFIED",
+    "zip_sha256": "fefc1fca369818baeb9206792e02a098b71b59f263064b6627b42317965e2ffb",
+    "remote_byte_identity": "NOT_VERIFIED",
+    "full_row_count": "NOT_VERIFIED"
+  },
+  {
+    "archive_url": "https://s3.amazonaws.com/tripdata/202605-citibike-tripdata.zip",
+    "integrity": "NOT_VERIFIED",
+    "listed_objects": 1,
+    "listing_sha256": "4723970140a9186e2e3046cf3c069bafbadaa3983b9eb22363ed1a3a27b55605",
+    "size_bytes": 916981226,
+    "source_month": "2026-05",
+    "status": "LISTED_NOT_DOWNLOADED"
+  },
+  {
+    "archive_url": "https://s3.amazonaws.com/tripdata/202606-citibike-tripdata.zip",
+    "integrity": "NOT_VERIFIED",
+    "listed_objects": 1,
+    "listing_sha256": "1744ac3385f3cb49cd2b0c70f731d32c167a2eee53bb5fd648f3754943f4201f",
+    "size_bytes": 1051241498,
+    "source_month": "2026-06",
+    "status": "LISTED_NOT_DOWNLOADED"
+  },
+  {
+    "archive_url": "https://s3.amazonaws.com/tripdata/202607-citibike-tripdata.zip",
+    "integrity": "NOT_VERIFIED",
+    "listed_objects": 1,
+    "listing_sha256": "c4d8b82b7bf53c3c134ea1189e50c1f87874645027ba71bf9acb9f1525ce57bb",
+    "size_bytes": 974302094,
+    "source_month": "2026-07",
+    "status": "LISTED_NOT_DOWNLOADED"
+  },
+  {
+    "archive_url": "https://s3.amazonaws.com/tripdata/202608-citibike-tripdata.zip",
+    "integrity": "NOT_VERIFIED",
+    "listed_objects": 1,
+    "listing_sha256": "69f4b6a1eafa33f171f728d184e8c4210b9e31108444f5f999e3eb4810d4c46d",
+    "size_bytes": 1024034405,
+    "source_month": "2026-08",
+    "status": "LISTED_NOT_DOWNLOADED"
+  },
+  {
+    "archive_url": "https://s3.amazonaws.com/tripdata/202609-citibike-tripdata.zip",
+    "integrity": "NOT_VERIFIED",
+    "listed_objects": 1,
+    "listing_sha256": "9ed242b3a964cfdeeca7b574179c501d8d60e9e4ac58d2c009d1b1e75f400943",
+    "size_bytes": 972151835,
+    "source_month": "2026-09",
+    "status": "LISTED_NOT_DOWNLOADED"
+  }
+]

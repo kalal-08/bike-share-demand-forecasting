@@ -1,0 +1,4 @@
+COMMAND: .venv/Scripts/python.exe -m pytest -q
+EXIT: 0
+........................                                                 [100%]
+24 passed in 4.03s

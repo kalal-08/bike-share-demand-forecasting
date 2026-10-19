@@ -1,0 +1,26 @@
+{
+  "environment": {
+    "platform": "Windows-11-10.0.26200-SP0",
+    "python": "3.14.5"
+  },
+  "errors": [
+    {
+      "month": "2025-11",
+      "reason": "The read operation timed out",
+      "type": "TimeoutError"
+    }
+  ],
+  "free_bytes_after": 138681970688,
+  "free_bytes_before": 138786566144,
+  "max_download_bytes": 2147483648,
+  "max_parsed_rows": 500000,
+  "max_seconds": 1800,
+  "parsed_rows": 0,
+  "runtime_seconds": 172.6702840999933,
+  "semantics": "Source timestamp timezone and complete-month row counts NOT_VERIFIED",
+  "source_download_bytes_this_run": 94851690,
+  "source_reserved_bytes_cumulative": 767793612,
+  "timestamp_utc": "2026-10-19T22:09:40.431613+00:00",
+  "source_reserved_bytes_cumulative_final": 767842764,
+  "note": "Original failed ranged-run record retained; final accounting includes interrupted full GET and full diagnostic range reservation. Cached April verification is recorded separately."
+}

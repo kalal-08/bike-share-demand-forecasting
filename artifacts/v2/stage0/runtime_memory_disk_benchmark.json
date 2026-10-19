@@ -1,0 +1,24 @@
+{
+  "scope": "20000-row reused sample, not representative full-member benchmark",
+  "source_sample_sha256": "780fb4605072a938d4ceabffad93ea629530f22d91839cf95cdc7557096adc43",
+  "measurements": [
+    {
+      "engine": "pandas",
+      "rows": 20000,
+      "seconds": 0.09010310005396605,
+      "rss_bytes_after": 230834176
+    },
+    {
+      "engine": "polars",
+      "rows": 20000,
+      "seconds": 0.02596820000326261,
+      "rss_bytes_after": 277131264
+    }
+  ],
+  "station_count_reconciliation": "PASS",
+  "parquet_bytes": 671533,
+  "peak_rss_bytes_process": 280055808,
+  "full_member_benchmark": "NOT_VERIFIED",
+  "postgres_ingestion_benchmark": "NOT_RUN",
+  "strategy": "Local Parquet plus Polars/DuckDB feasible on slice; Spark not justified"
+}

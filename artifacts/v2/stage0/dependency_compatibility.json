@@ -1,0 +1,27 @@
+{
+  "python": "3.13.7",
+  "platform": "Windows-11-10.0.26200-SP0",
+  "packages": {
+    "polars": "2.0.0",
+    "duckdb": "1.5.6",
+    "pyarrow": "26.0.0",
+    "ortools": "9.15.6755",
+    "scikit-learn": "1.9.1",
+    "pydantic": "2.14.1",
+    "numpy": "2.5.4",
+    "pandas": "3.0.6",
+    "tzdata": "2026.5",
+    "psutil": "7.2.2"
+  },
+  "ortools_toy_status": "OPTIMAL",
+  "ortools_toy_bikes_moved": 3,
+  "sklearn_tiny_fit": "PASS",
+  "pydantic": "PASS",
+  "parquet_duckdb": "PASS",
+  "smoke_seconds": 0.13998979999450967,
+  "ci_linux_integrated_set": "NOT_VERIFIED",
+  "physical_cores": 6,
+  "logical_cores": 12,
+  "ram_bytes": 25032716288,
+  "available_ram_bytes": 7064600576
+}

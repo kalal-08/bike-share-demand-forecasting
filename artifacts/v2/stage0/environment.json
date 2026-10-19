@@ -1,0 +1,12 @@
+{
+  "os": "Windows-11-10.0.26200-SP0",
+  "v1_python": "3.14.5",
+  "v2_report": "dependency_compatibility.json",
+  "free_disk_bytes": 138681634816,
+  "node": "v24.16.0",
+  "git": "git version 2.51.2.windows.1",
+  "npm": "11.13.0",
+  "v2_linux_ci": "NOT_VERIFIED",
+  "database_report": "database_inspection.json",
+  "global_changes": "NONE"
+}

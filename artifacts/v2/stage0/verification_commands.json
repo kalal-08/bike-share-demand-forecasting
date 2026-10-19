@@ -1,0 +1,63 @@
+[
+  {
+    "command": [
+      ".venv/Scripts/python.exe",
+      "-m",
+      "pytest",
+      "tests/test_evaluate.py",
+      "tests/test_features.py",
+      "tests/test_load_trips.py",
+      "tests/test_models.py",
+      "tests/test_rebalancing.py",
+      "-q"
+    ],
+    "exit_code": 0,
+    "elapsed_seconds": 3.846448700001929,
+    "output": "v1_test_result.txt"
+  },
+  {
+    "command": [
+      ".venv/Scripts/python.exe",
+      "-m",
+      "pytest",
+      "-q"
+    ],
+    "exit_code": 0,
+    "elapsed_seconds": 5.211056900036056,
+    "output": "all_test_result.txt"
+  },
+  {
+    "command": [
+      ".venv-v2/Scripts/python.exe",
+      "-m",
+      "pytest",
+      "tests/test_stage0_audit.py",
+      "-q"
+    ],
+    "exit_code": 0,
+    "elapsed_seconds": 2.147488599992357,
+    "output": "v2_stage0_test_result.txt"
+  },
+  {
+    "command": [
+      ".venv/Scripts/python.exe",
+      "-m",
+      "pip",
+      "check"
+    ],
+    "exit_code": 0,
+    "elapsed_seconds": 0.7264386999886483,
+    "output": "v1_pip_check.txt"
+  },
+  {
+    "command": [
+      ".venv-v2/Scripts/python.exe",
+      "-m",
+      "pip",
+      "check"
+    ],
+    "exit_code": 0,
+    "elapsed_seconds": 0.862968799949158,
+    "output": "v2_pip_check.txt"
+  }
+]

@@ -1,0 +1,8 @@
+{
+  "archive": "data/raw/202604-citibike-tripdata.zip",
+  "source_download_bytes": 0,
+  "parsed_rows": 250000,
+  "runtime_seconds": 17.430138600000646,
+  "free_bytes_after": 138632163328,
+  "cache_provenance": "Pre-existing V1 source archive; official month listing size must reconcile; no remote byte-for-byte comparison"
+}

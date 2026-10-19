@@ -1,0 +1,8 @@
+{
+  "base_sha": "89fa8ff7f5b5b2fe4e03be536cbbb890596a9772",
+  "branch": "stage/0-admission",
+  "initial_worktree": "CLEAN",
+  "v1_tests_before_changes": "13 passed",
+  "remote_target": "kalal-08/bike-share-demand-forecasting",
+  "push": "NOT_AUTHORIZED_OR_RUN"
+}

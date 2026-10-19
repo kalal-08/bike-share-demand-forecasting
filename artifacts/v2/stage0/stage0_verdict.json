@@ -1,0 +1,29 @@
+{
+  "stage": 0,
+  "date": "2026-10-20",
+  "decision": "BLOCKED",
+  "stage1_can_begin": false,
+  "modeling_can_begin": false,
+  "branch": "stage/0-admission",
+  "base_sha": "89fa8ff7f5b5b2fe4e03be536cbbb890596a9772",
+  "approval": "Owner approved the ten contract corrections and bounded Stage 0 execution only. No Stage 1 execution or push is authorized.",
+  "gates": {
+    "v1_preservation_and_regression": {"status": "PASS", "evidence": "v1_git_snapshot.json; v1_test_result.txt"},
+    "candidate_month_enumeration": {"status": "PASS", "evidence": "month_inventory.csv; 24 official listing results; not 24 archive integrity passes"},
+    "representative_local_archive_integrity": {"status": "PASS", "evidence": "zip_member_manifest.jsonl; cached April ZIP/member hashes and CRC; remote byte identity NOT_VERIFIED"},
+    "authentic_dst_source_samples": {"status": "BLOCKED", "evidence": "source_run.json; November transfer timed out; March not downloaded"},
+    "source_timezone_policy": {"status": "BLOCKED", "evidence": "dst_raw_sample_audit.md; naive timestamp semantics not authenticated"},
+    "station_history_and_training_cohort_adequacy": {"status": "NOT_VERIFIED", "evidence": "station_identity_audit.csv; sample is not full training coverage"},
+    "windows_dependency_integration": {"status": "PASS", "evidence": "dependency_compatibility.json; Windows Python 3.13 lock; v2_pip_check.txt"},
+    "v2_linux_ci": {"status": "NOT_VERIFIED", "evidence": "No V2 CI workflows created or triggered"},
+    "database_inspection": {"status": "PASS", "evidence": "database_inspection.json; read-only PostgreSQL inspection"},
+    "resource_slice_feasibility": {"status": "PASS", "evidence": "runtime_memory_disk_benchmark.json; 20000-row repeated sample only"},
+    "full_member_and_window_resource_adequacy": {"status": "NOT_VERIFIED", "evidence": "resource_assessment.json; estimates are not a full backfill benchmark"},
+    "artifact_rights_assessment": {"status": "PASS", "evidence": "cost_and_rights.md; public V2 pack release remains blocked"},
+    "hosting_account_and_tiles": {"status": "NOT_VERIFIED", "evidence": "Published limits checked; account access and final tile provider untested"},
+    "real_source_end_to_end_spike": {"status": "BLOCKED", "evidence": "feasibility_spike.json; dependency toy is not a substitute"},
+    "exhaustive_admitted_archive_integrity": {"status": "NOT_VERIFIED", "evidence": "Explicit Stage 1-to-modeling gate; never closed by representative sample"}
+  },
+  "next_single_action": "Obtain complete authorized DST-source bytes within a reviewed remaining budget and establish the provider timezone convention; rerun only the blocked Stage 0 checks and bounded spike.",
+  "no_unverified_claims": ["No full 24-month integrity", "No accepted frozen cohort", "No historical observed inventory", "No V2 forecast gain", "No real operational savings", "No deployment"]
+}

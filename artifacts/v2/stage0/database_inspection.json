@@ -1,0 +1,10 @@
+{
+  "database_status": "CONNECTED_READ_ONLY_QUERIES",
+  "writes": "NONE",
+  "postgres_version": "PostgreSQL 18.4 on x86_64-windows, compiled by msvc-19.44.35226, 64-bit",
+  "tables_present": [
+    "station_hourly_demand",
+    "top_stations_train",
+    "trips"
+  ]
+}

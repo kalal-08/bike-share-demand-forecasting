@@ -1,0 +1,4 @@
+COMMAND: .venv/Scripts/python.exe -m pytest tests/test_evaluate.py tests/test_features.py tests/test_load_trips.py tests/test_models.py tests/test_rebalancing.py -q
+EXIT: 0
+.............                                                            [100%]
+13 passed in 2.66s

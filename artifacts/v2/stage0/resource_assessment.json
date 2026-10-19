@@ -1,0 +1,14 @@
+{
+  "listed_months": 24,
+  "listed_compressed_bytes_total": 17386157706,
+  "verified_local_archive_bytes": 164592563,
+  "verified_local_uncompressed_csv_bytes": 753543600,
+  "sample_expansion_ratio": 4.578236016654046,
+  "projected_uncompressed_bytes_using_one_month_ratio": 79597933400,
+  "projection_is_estimate_not_adequacy_proof": true,
+  "free_disk_bytes_now": 138628898816,
+  "minimum_disk_reserve_bytes": 10737418240,
+  "strategy": "Stream ZIP members to monthly Parquet; do not materialize all uncompressed CSV. Stage1 batch size/resource budget must be proven before backfill.",
+  "full_member_peak_rss_benchmark": "NOT_VERIFIED",
+  "full_window_storage_adequacy": "NOT_VERIFIED"
+}

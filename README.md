@@ -362,6 +362,14 @@ A future V2 could extend the project with:
 
 These extensions would require a new validation design and a completely unseen final holdout period. The current test set would not be reused for model selection.
 
+## V2 admission status
+
+V2 admission work is tracked in [PROJECT_STATUS](docs/PROJECT_STATUS.md). Existing V1 results remain the historical baseline; Stage 0 evidence does not establish new forecasting or operational results.
+
+### Licensing boundary
+
+The MIT License applies to project-owned code. Citi Bike source data and source-derived artifacts remain subject to the [Citi Bike Data Sharing Policy](https://citibikenyc.com/data-sharing-policy); the code license does not relicense third-party data. Raw source archives are not distributed. Public V2 result packs require artifact-specific rights review before publication.
+
 ## Related work
 
 Related work reviewed: [Variational Poisson RNN](https://github.com/DanieleGammelli/variational-poisson-rnn).

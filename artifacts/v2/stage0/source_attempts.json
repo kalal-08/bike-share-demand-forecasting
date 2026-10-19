@@ -1,0 +1,20 @@
+{
+  "attempts": [
+    {
+      "method": "GET full November archive",
+      "outcome": "INTERRUPTED_FOR_BOUNDED_RANGE_RETRY",
+      "partial_file_bytes_at_stop": 392167424,
+      "reserved_source_bytes": 667113932,
+      "partial_integrity": "NOT_VERIFIED",
+      "note": "Initial live file-size observation was stale while handle remained open. Actual retained partial file size after termination is recorded here. The complete requested object size is conservatively charged, not only retained bytes."
+    },
+    {
+      "method": "Diagnostic HTTP range GET",
+      "http_status": 206,
+      "requested_range": "0-65535",
+      "received_bytes": 16384,
+      "note": "Response read1 returned 16384 bytes before response closed; not a complete 65536-byte range verification."
+    }
+  ],
+  "subsequent_method": "Sequential bounded HTTP ranges; durable source_budget.json reservations before requests."
+}

@@ -1,0 +1,6 @@
+{
+  "limit_bytes": 2147483648,
+  "prior_attempt_note": "Interrupted full November GET retained 392167424 bytes; reserve its entire declared 667113932 bytes. Diagnostic range requested 65536 and received 16384 bytes; reserve all 65536. Subsequent ranged attempt received 94851690 bytes before timeout; reservations include its failed final range. See source_attempts.json. No more source retries in this stage.",
+  "received_bytes": 487035498,
+  "reserved_bytes": 767842764
+}

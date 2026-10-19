@@ -1,5 +1,11 @@
 # Environment and secrets
 .venv/
+.venv-v2/
+data/v2/
+artifacts/v2/stage0/private/
+*.parquet
+*.duckdb
+*.dump
 .env
 pgpass.conf
 

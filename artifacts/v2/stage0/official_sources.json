@@ -1,0 +1,84 @@
+[
+  {
+    "name": "system_data",
+    "url": "https://citibikenyc.com/system-data",
+    "status": "FETCHED",
+    "http_status": 200,
+    "bytes": 117757,
+    "sha256": "db33afaaa9f886e6b03808dce7a18762d8206f71bfeb75b4d53f3eb720ad04d7"
+  },
+  {
+    "name": "license",
+    "url": "https://citibikenyc.com/data-sharing-policy",
+    "status": "FETCHED",
+    "http_status": 200,
+    "bytes": 119116,
+    "sha256": "a9f3cd41de385054c6a93a4d9f0823d044d0d54175f3f11ac593c05770edd6f6"
+  },
+  {
+    "name": "cloudflare_limits",
+    "url": "https://developers.cloudflare.com/pages/platform/limits/",
+    "status": "FETCHED",
+    "http_status": 200,
+    "bytes": 129607,
+    "sha256": "ef66d96fc0224084b934d766255622119800e246afcf0be71a70d722b3542e0c"
+  },
+  {
+    "name": "github_pages_limits",
+    "url": "https://docs.github.com/en/pages/getting-started-with-github-pages/github-pages-limits",
+    "status": "FETCHED",
+    "http_status": 200,
+    "bytes": 88734,
+    "sha256": "0df40df390eb54f9893038c3ed662dd7309e1aca19380ca74d27531e2d8abe92"
+  },
+  {
+    "name": "actions_billing",
+    "url": "https://docs.github.com/en/billing/concepts/product-billing/github-actions",
+    "status": "FETCHED",
+    "http_status": 200,
+    "bytes": 227832,
+    "sha256": "3c9afb01a905bba8bbdfc7104634e8b624f1b15e729b570c9dc8e7ac3ce9e7c8"
+  },
+  {
+    "name": "osm_tiles",
+    "url": "https://operations.osmfoundation.org/policies/tiles/",
+    "status": "FETCHED",
+    "http_status": 200,
+    "bytes": 18698,
+    "sha256": "04908a9e2faf70ad3090b3b2db43de100f3ad61243c578413b67fb57ba6b6912"
+  },
+  {
+    "name": "github_repo",
+    "url": "https://api.github.com/repos/kalal-08/bike-share-demand-forecasting",
+    "status": "FETCHED",
+    "http_status": 200,
+    "bytes": 6231,
+    "sha256": "d721241d83fa02e482d21430e1f28983c5195bbbddd5c5a47c6a42caf1ca4910",
+    "repository": {
+      "full_name": "kalal-08/bike-share-demand-forecasting",
+      "private": false,
+      "default_branch": "main",
+      "visibility": "public",
+      "archived": false,
+      "permissions": null
+    }
+  },
+  {
+    "name": "github_ci_runs",
+    "url": "https://api.github.com/repos/kalal-08/bike-share-demand-forecasting/actions/runs?per_page=3",
+    "status": "FETCHED",
+    "http_status": 200,
+    "bytes": 13824,
+    "sha256": "18594090dedcac64d85fcf37ffdddf598f5486e79e94a787f9d435a8a7f15354",
+    "runs": [
+      {
+        "id": 32572302548,
+        "head_sha": "89fa8ff7f5b5b2fe4e03be536cbbb890596a9772",
+        "status": "completed",
+        "conclusion": "success",
+        "html_url": "https://github.com/kalal-08/bike-share-demand-forecasting/actions/runs/32572302548",
+        "event": "push"
+      }
+    ]
+  }
+]

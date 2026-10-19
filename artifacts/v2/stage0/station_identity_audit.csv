@@ -1,0 +1,8 @@
+scope,check,value,status
+250000 April source sample,distinct_raw_station_ids,2224,OBSERVED_SAMPLE_ONLY
+250000 April source sample,missing_start_station,124,OBSERVED_SAMPLE_ONLY
+250000 April source sample,missing_end_station,48,OBSERVED_SAMPLE_ONLY
+full target window,relocation_history,NOT_VERIFIED,NOT_VERIFIED
+full target window,historical_service_state,NOT_VERIFIED,NOT_VERIFIED
+full target window,training_only_cohort_threshold,NOT_VERIFIED,NOT_VERIFIED
+full target window,cohort_freeze,NOT_VERIFIED,NOT_VERIFIED
