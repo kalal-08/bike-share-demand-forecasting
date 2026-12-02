@@ -1,0 +1,31 @@
+{
+  "status": "OWNER_APPROVED",
+  "scope": "STAGE7_COORDINATE_EXPANSION_V1",
+  "limits": {
+    "seconds": 5400,
+    "source_rows": 87103139,
+    "endpoint_projections": 174206278,
+    "authentication_bytes": 21474836480,
+    "rss_bytes": 2147483648,
+    "disk_bytes": 6442450944,
+    "free_disk_bytes": 10737418240,
+    "launch_ram_bytes": 1073741824,
+    "running_ram_bytes": 536870912,
+    "native_memory_bytes": 536870912,
+    "spill_bytes": 1073741824,
+    "workers": 1
+  },
+  "policy": {
+    "min_occurrences": 3,
+    "min_utc_dates": 2,
+    "max_radius_metres": 75
+  },
+  "recorded_at_utc": "2026-11-09T18:37:30.041174+00:00",
+  "decision": "Owner selected Approve the recorded expansion grant in the separate confirmation.",
+  "inventory_sha256": "1faa1e281dda032988f02ba1118fed0890ed591253571a51b3811ac4901de62f",
+  "accepted_catalog": {
+    "bytes": 248082,
+    "sha256": "403aaff6444f1616d499fb340572ab7c7b7c9708f70291f475cb6b05e5218252",
+    "path": "C:\\Users\\BIT\\Documents\\Repo\\bike-share-project\\bike-share-demand-forecasting\\data\\v2\\stage7\\history_full_v1\\web\\catalog.json"
+  }
+}

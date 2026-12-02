@@ -1,0 +1,59 @@
+{
+  "accounting": {
+    "derived_rows": 1974626400,
+    "hash_bytes": 3836119001,
+    "input_bytes": 7467777494,
+    "input_rows": 2021808000,
+    "lead_rows": 66470400,
+    "origin_rows": 2769600
+  },
+  "cleanup": {
+    "bytes_freed": 247199,
+    "deleted": "collection_reader_trial.json",
+    "reason": "owned, unpublished reader trial; accepted manifest and proofs do not reference it",
+    "retained": "accepted members and source proofs, scoped inputs, accounting, failure records, code snapshots, pilot evidence",
+    "sha256": "6df6c0d7fe9e155c9f50c3298eaad21504be4536116a3fad68d2c64197731509"
+  },
+  "collection": {
+    "bytes": 247199,
+    "path": "C:\\Users\\BIT\\Documents\\Repo\\bike-share-project\\bike-share-demand-forecasting\\data\\v2\\stage3\\full_stage_20261102_v1\\accepted_collection.json",
+    "sha256": "6df6c0d7fe9e155c9f50c3298eaad21504be4536116a3fad68d2c64197731509"
+  },
+  "collection_scan": "577 authenticated members; exact member-projection receipts, schedule, lead uniqueness, target boundaries and feature cutoffs checked",
+  "common_baseline_groups": 194,
+  "common_denominator_mismatches": 0,
+  "elapsed_seconds_at_handoff": 21290.18,
+  "feature_rows": 2769600,
+  "frozen_holdout_origins": {
+    "calibration_hours": 1464,
+    "path": "C:\\Users\\BIT\\Documents\\Repo\\bike-share-project\\bike-share-demand-forecasting\\data\\v2\\stage3\\full_stage_20261102_v1\\frozen_holdout_origins.json",
+    "sha256": "52ee3a255fdcd0deb34be87c25b2ebf9373cf39a04b2d256dccf29221a624f89",
+    "test_hours": 2208
+  },
+  "human_review": "OWNER_ACCEPTED_TWO_ORIGIN_REVIEW",
+  "lead_rows": 66470400,
+  "limitations": [
+    "provider timezone unverified",
+    "physical-station identity and calendar totals unverified",
+    "retrospective snapshot availability",
+    "no real observed inventory implied"
+  ],
+  "partitions": 577,
+  "peak_rss_bytes_across_member_measurements": 699904000,
+  "reader": "accepted collection features and leads read after cleanup; no new source-row reservations",
+  "retained_partition_bytes_before_cleanup": 3899297928,
+  "scope": "retrospective snapshot-recorded IDs; calibration/test outcomes withheld",
+  "source_stage2_manifest_sha256": "f0e5a684e4276b64ad705f5eaaa78fd584a95356273ac03e2747e82d01553648",
+  "stage3_status": "PASS_RESEARCH_SCOPE",
+  "stage4_started": false,
+  "tests": [
+    {
+      "command": ".venv-v2/Scripts/python.exe -m pytest tests/v2/test_forecast_origin.py tests/v2/test_label_maturity.py tests/v2/test_folds.py tests/v2/test_baselines.py tests/v2/test_stage3_validation_boundary.py tests/v2/test_stage3_controller.py -q",
+      "result": "15 passed"
+    },
+    {
+      "command": ".venv-v2/Scripts/python.exe -m pytest tests/v2/test_stage3_collection.py -q",
+      "result": "1 passed"
+    }
+  ]
+}

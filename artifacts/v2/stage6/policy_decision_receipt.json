@@ -1,0 +1,31 @@
+{
+  "approval_reference": {
+    "bytes": 1774,
+    "path": "C:\\Users\\BIT\\Documents\\Repo\\bike-share-project\\bike-share-demand-forecasting\\data\\v2\\stage6\\batch2_july_v1\\authorization.json",
+    "sha256": "f4e7f822e3ad31ba5e51e162d4ee7b62d2dcf651aafe17401706cb66abdc3483"
+  },
+  "authentic_geometry_cost_weights": "SYNTHETIC_GRAPH_COST1_W100_W100_W1",
+  "display_coordinates": "EVALUATION_ONLY_NOT_PLANNING_COST",
+  "forecast_row_amendment": {
+    "bytes": 469,
+    "path": "C:\\Users\\BIT\\Documents\\Repo\\bike-share-project\\bike-share-demand-forecasting\\data\\v2\\stage6\\batch2_july_v1\\forecast_row_amendment.json",
+    "sha256": "845463f8cdcf36fbc4bbc6264a7a6d6a2d8119d3f169a4745a3af5055aa6aa52"
+  },
+  "july_origin_eligibility": "NOT_VERIFIED",
+  "mathematics": "CANONICAL_C7_HOURLY_SLACK_RECURRENCE",
+  "owner_basis": "Owner: start Batch1 in goal mode as per updated Stage6 kickoff",
+  "rounding": "DECIMAL_HALF_UP_V1",
+  "status": "OWNER_APPROVED_AUTHENTIC_ROUTE_A",
+  "synthetic_reference": {
+    "arc_cost": 1,
+    "cost_units": "SYNTHETIC_EDGE_COST",
+    "limit_s": 0.25,
+    "seed": 42,
+    "weights": [
+      100,
+      100,
+      1
+    ],
+    "workers": 1
+  }
+}

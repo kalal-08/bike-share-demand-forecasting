@@ -1,0 +1,9 @@
+{
+  "scope": "MAY_SOURCE_ONCE_ADAPTER_TESTS",
+  "charged_to_month": "2026-05",
+  "reserved_seconds_without_refund": 600,
+  "included_in_may_14400_seconds": true,
+  "new_source_rows": 0,
+  "workspace": "data/v2/stage1/source_once_may_1",
+  "status": "RESERVED_BEFORE_TEST_EXECUTION"
+}

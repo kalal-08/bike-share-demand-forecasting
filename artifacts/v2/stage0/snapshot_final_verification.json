@@ -1,0 +1,53 @@
+{
+  "private_evidence": "data\\v2\\stage0\\snapshot_final-20261020T195514",
+  "run_id": "snapshot_final-20261020T195514",
+  "runner_code_sha256": "d7dd5954848b970a8fff451412cd48ee133680fe1da67aa06c09f0f157d4c8a7",
+  "scope": "SOURCE_SNAPSHOT_ONLY",
+  "source_snapshot_complete": false,
+  "status": "BLOCKED_RESOURCE_GUARD_TERMINATION",
+  "timestamp_helper_sha256": "95f99a8d124fcc26fbd215e735c6a8384726495e531d89581eaab1063acc651b",
+  "diagnostic_status": "BLOCKED",
+  "error": {
+    "type": "LimitExceeded",
+    "reason": "available RAM reserve",
+    "evidence": "private resource_stop.json; tool session 54311 terminal, no Python worker remains",
+    "tool_reported_exit_code": 1
+  },
+  "resources": {
+    "minimum_available_ram_bytes": 41586688,
+    "minimum_free_disk_bytes": 139766071296,
+    "peak_additional_disk_bytes": 229750661,
+    "peak_rss_bytes": 73039872,
+    "reason": "available RAM reserve",
+    "rss_includes_processing_children": true,
+    "runtime_seconds": 832.1490536000347,
+    "source_snapshot_complete": false,
+    "status": "BLOCKED",
+    "accounted_processing_seconds": 833.1490536000347,
+    "shutdown_accounting_margin_seconds": 1
+  },
+  "cumulative_reserved_rows": 3894001,
+  "prior_reserved_rows": 1906001,
+  "parsed_rows": null,
+  "parsed_rows_status": "NOT_VERIFIED_EXACT_PROCESS_TERMINATED; reservations are not parsed counts",
+  "calendar_window_complete": "NOT_VERIFIED",
+  "eligible_origins": 0,
+  "origin_evaluation": "NOT_RUN_INTERRUPTED_SOURCE",
+  "stdout_verified_member_eofs": [
+    {
+      "member": "202604-citibike-tripdata-part1.csv",
+      "parsed_rows": 965093
+    },
+    {
+      "member": "202604-citibike-tripdata-part2.csv",
+      "parsed_rows": 965093
+    }
+  ],
+  "stdout_verified_member_eofs_basis": "Pinned worker emitted member_complete only after EOF, SHA-256 and byte-count validation; final worker report was interrupted",
+  "unverified_members": [
+    "202604-citibike-tripdata-part3.csv",
+    "202604-citibike-tripdata-part4.csv"
+  ],
+  "production_complete_window_proof": "NOT_VERIFIED",
+  "closure_note": "Interrupted header and private SQLite/journal/resource-stop files retained. No partial ledger recovery or completeness claim; all reserved rows remain charged."
+}

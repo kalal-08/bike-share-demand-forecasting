@@ -1,0 +1,581 @@
+{
+  "active_collection": {
+    "bytes": 2461,
+    "path": "C:\\Users\\BIT\\Documents\\Repo\\bike-share-project\\bike-share-demand-forecasting\\data\\v2\\stage1\\batch3_202609_recovery1\\accepted\\manifest.json",
+    "sha256": "44f2733bb7c788813631eebe5b4834bc1ac0c5c5a3151f0a2fdc2bac1bd054dc"
+  },
+  "baseline_inventory": "october_queue_inventory.json",
+  "cached_and_accepted_months": 24,
+  "entries": [
+    {
+      "accepted_source": {
+        "manifest": {
+          "bytes": 2433,
+          "path": "C:\\Users\\BIT\\Documents\\Repo\\bike-share-project\\bike-share-demand-forecasting\\data\\v2\\stage1\\october_202410_1\\accepted\\manifest.json",
+          "sha256": "2361ff2dd7d1d83a8ffcbab8a6c55afc0c21ab167e833acee768569ed811457d"
+        },
+        "member_count": 6,
+        "monthly_rows": 5150054,
+        "zip_sha256": "44c1fa43aa217dd742f04ebe2ce3b7f533bb27ff01d358bf6d41f83e92a7fbc2"
+      },
+      "cache_status": "ACCEPTED_SOURCE_SNAPSHOT_ONLY",
+      "calendar_window_complete": "NOT_VERIFIED",
+      "historical_station_validity": "NOT_VERIFIED",
+      "local_archive_bytes": 1006602893,
+      "local_archive_path": "C:\\Users\\BIT\\Documents\\Repo\\bike-share-project\\bike-share-demand-forecasting\\data\\raw\\202410-citibike-tripdata.zip",
+      "metadata_refreshed_this_goal": false,
+      "production_admitted": false,
+      "provider_checksum": "NOT_VERIFIED",
+      "recorded_official_size_bytes": 1006602893,
+      "source_month": "2024-10",
+      "source_url": "https://s3.amazonaws.com/tripdata/202410-citibike-tripdata.zip"
+    },
+    {
+      "accepted_source": {
+        "manifest": {
+          "bytes": 2415,
+          "path": "C:\\Users\\BIT\\Documents\\Repo\\bike-share-project\\bike-share-demand-forecasting\\data\\v2\\stage1\\batch1_202411\\accepted\\manifest.json",
+          "sha256": "07aa7c2f1e74bc05c4e78aab653fc8f5a6c787f387ce1e042a78f59d22f429f4"
+        },
+        "member_count": 4,
+        "monthly_rows": 3710134,
+        "zip_sha256": "92912a6907ea5029907dd6c95d80cbf7cd3560f2da5014ab23dbee1851189a88"
+      },
+      "cache_status": "ACCEPTED_SOURCE_SNAPSHOT_ONLY",
+      "calendar_window_complete": "NOT_VERIFIED",
+      "historical_station_validity": "NOT_VERIFIED",
+      "local_archive_bytes": 724347545,
+      "local_archive_path": "C:\\Users\\BIT\\Documents\\Repo\\bike-share-project\\bike-share-demand-forecasting\\data\\raw\\202411-citibike-tripdata.zip",
+      "metadata_refreshed_this_goal": false,
+      "production_admitted": false,
+      "provider_checksum": "NOT_VERIFIED",
+      "recorded_official_size_bytes": 724347545,
+      "source_month": "2024-11",
+      "source_url": "https://s3.amazonaws.com/tripdata/202411-citibike-tripdata.zip"
+    },
+    {
+      "accepted_source": {
+        "manifest": {
+          "bytes": 2431,
+          "path": "C:\\Users\\BIT\\Documents\\Repo\\bike-share-project\\bike-share-demand-forecasting\\data\\v2\\stage1\\batch1_202412\\accepted\\manifest.json",
+          "sha256": "232703ba1794939811e1287fcf1ab54c6582baf88d10170889b2a25bfb5664d3"
+        },
+        "member_count": 3,
+        "monthly_rows": 2311171,
+        "zip_sha256": "c83f6e01ef4a288a3940ae08373593bd282cbe7dee6e79a854ba993486b0cdeb"
+      },
+      "cache_status": "ACCEPTED_SOURCE_SNAPSHOT_ONLY",
+      "calendar_window_complete": "NOT_VERIFIED",
+      "historical_station_validity": "NOT_VERIFIED",
+      "local_archive_bytes": 450806412,
+      "local_archive_path": "C:\\Users\\BIT\\Documents\\Repo\\bike-share-project\\bike-share-demand-forecasting\\data\\raw\\202412-citibike-tripdata.zip",
+      "metadata_refreshed_this_goal": false,
+      "production_admitted": false,
+      "provider_checksum": "NOT_VERIFIED",
+      "recorded_official_size_bytes": 450806412,
+      "source_month": "2024-12",
+      "source_url": "https://s3.amazonaws.com/tripdata/202412-citibike-tripdata.zip"
+    },
+    {
+      "accepted_source": {
+        "manifest": {
+          "bytes": 2431,
+          "path": "C:\\Users\\BIT\\Documents\\Repo\\bike-share-project\\bike-share-demand-forecasting\\data\\v2\\stage1\\batch1_202501\\accepted\\manifest.json",
+          "sha256": "ca48bef2d00854223e45e8613603b54d2b4814eeaa427b7b964f076ec9f713f3"
+        },
+        "member_count": 3,
+        "monthly_rows": 2124475,
+        "zip_sha256": "ed3b0138903960afe50386ab44fec8bf52d69474b26f5c0af83e648094aea096"
+      },
+      "cache_status": "ACCEPTED_SOURCE_SNAPSHOT_ONLY",
+      "calendar_window_complete": "NOT_VERIFIED",
+      "historical_station_validity": "NOT_VERIFIED",
+      "local_archive_bytes": 414213312,
+      "local_archive_path": "C:\\Users\\BIT\\Documents\\Repo\\bike-share-project\\bike-share-demand-forecasting\\data\\raw\\202501-citibike-tripdata.zip",
+      "metadata_refreshed_this_goal": false,
+      "production_admitted": false,
+      "provider_checksum": "NOT_VERIFIED",
+      "recorded_official_size_bytes": 414213312,
+      "source_month": "2025-01",
+      "source_url": "https://s3.amazonaws.com/tripdata/202501-citibike-tripdata.zip"
+    },
+    {
+      "accepted_source": {
+        "manifest": {
+          "bytes": 2431,
+          "path": "C:\\Users\\BIT\\Documents\\Repo\\bike-share-project\\bike-share-demand-forecasting\\data\\v2\\stage1\\batch1_202502\\accepted\\manifest.json",
+          "sha256": "284a8ab3ece9df0912d35c4c6a263e151cd6228d27367c0ab6b0fc28af22040f"
+        },
+        "member_count": 3,
+        "monthly_rows": 2031257,
+        "zip_sha256": "e4860762fb07561bbda251a20223d996e39c6c2c8bc2592896507bfbaa40ce78"
+      },
+      "cache_status": "ACCEPTED_SOURCE_SNAPSHOT_ONLY",
+      "calendar_window_complete": "NOT_VERIFIED",
+      "historical_station_validity": "NOT_VERIFIED",
+      "local_archive_bytes": 396008433,
+      "local_archive_path": "C:\\Users\\BIT\\Documents\\Repo\\bike-share-project\\bike-share-demand-forecasting\\data\\raw\\202502-citibike-tripdata.zip",
+      "metadata_refreshed_this_goal": false,
+      "production_admitted": false,
+      "provider_checksum": "NOT_VERIFIED",
+      "recorded_official_size_bytes": 396008433,
+      "source_month": "2025-02",
+      "source_url": "https://s3.amazonaws.com/tripdata/202502-citibike-tripdata.zip"
+    },
+    {
+      "accepted_source": {
+        "manifest": {
+          "bytes": 2412,
+          "path": "C:\\Users\\BIT\\Documents\\Repo\\bike-share-project\\bike-share-demand-forecasting\\data\\v2\\stage1\\batch2_202503\\accepted\\manifest.json",
+          "sha256": "e6065c72f55e16921ac75f9caf020b9ec0bf9b583af72cc04a82d9b45f6fb764"
+        },
+        "member_count": 4,
+        "monthly_rows": 3168271,
+        "zip_sha256": "f5cc8c5a4ed99e719a4a9d72014b3b206ab03c2b23ce05a2af4be6564444833f"
+      },
+      "cache_status": "ACCEPTED_SOURCE_SNAPSHOT_ONLY",
+      "calendar_window_complete": "NOT_VERIFIED",
+      "historical_station_validity": "NOT_VERIFIED",
+      "local_archive_bytes": 618260276,
+      "local_archive_path": "C:\\Users\\BIT\\Documents\\Repo\\bike-share-project\\bike-share-demand-forecasting\\data\\raw\\202503-citibike-tripdata.zip",
+      "metadata_refreshed_this_goal": false,
+      "production_admitted": false,
+      "provider_checksum": "NOT_VERIFIED",
+      "recorded_official_size_bytes": 618260276,
+      "source_month": "2025-03",
+      "source_url": "https://s3.amazonaws.com/tripdata/202503-citibike-tripdata.zip"
+    },
+    {
+      "accepted_source": {
+        "manifest": {
+          "bytes": 2431,
+          "path": "C:\\Users\\BIT\\Documents\\Repo\\bike-share-project\\bike-share-demand-forecasting\\data\\v2\\stage1\\batch2_202504\\accepted\\manifest.json",
+          "sha256": "8ec7b2a71135105ea5fb90f04dda9826c796e7d10410a2fd4b3bf256c684c3fb"
+        },
+        "member_count": 4,
+        "monthly_rows": 3724596,
+        "zip_sha256": "5bda09477bb675e5a481a6f68acd367c2cae48e745a97011ca8a22c0073cece4"
+      },
+      "cache_status": "ACCEPTED_SOURCE_SNAPSHOT_ONLY",
+      "calendar_window_complete": "NOT_VERIFIED",
+      "historical_station_validity": "NOT_VERIFIED",
+      "local_archive_bytes": 727249076,
+      "local_archive_path": "C:\\Users\\BIT\\Documents\\Repo\\bike-share-project\\bike-share-demand-forecasting\\data\\raw\\202504-citibike-tripdata.zip",
+      "metadata_refreshed_this_goal": false,
+      "production_admitted": false,
+      "provider_checksum": "NOT_VERIFIED",
+      "recorded_official_size_bytes": 727249076,
+      "source_month": "2025-04",
+      "source_url": "https://s3.amazonaws.com/tripdata/202504-citibike-tripdata.zip"
+    },
+    {
+      "accepted_source": {
+        "manifest": {
+          "bytes": 2431,
+          "path": "C:\\Users\\BIT\\Documents\\Repo\\bike-share-project\\bike-share-demand-forecasting\\data\\v2\\stage1\\batch2_202505\\accepted\\manifest.json",
+          "sha256": "4e2cdb00add7bc4ce7cba2c85a6a8ec39455f419c4905340ab8481bb29ec88b5"
+        },
+        "member_count": 5,
+        "monthly_rows": 4325553,
+        "zip_sha256": "0f5edc46361c4581c614a19cb697271b6f04143f6648b56da8fc18f7310ab103"
+      },
+      "cache_status": "ACCEPTED_SOURCE_SNAPSHOT_ONLY",
+      "calendar_window_complete": "NOT_VERIFIED",
+      "historical_station_validity": "NOT_VERIFIED",
+      "local_archive_bytes": 844446636,
+      "local_archive_path": "C:\\Users\\BIT\\Documents\\Repo\\bike-share-project\\bike-share-demand-forecasting\\data\\raw\\202505-citibike-tripdata.zip",
+      "metadata_refreshed_this_goal": false,
+      "production_admitted": false,
+      "provider_checksum": "NOT_VERIFIED",
+      "recorded_official_size_bytes": 844446636,
+      "source_month": "2025-05",
+      "source_url": "https://s3.amazonaws.com/tripdata/202505-citibike-tripdata.zip"
+    },
+    {
+      "accepted_source": {
+        "manifest": {
+          "bytes": 2431,
+          "path": "C:\\Users\\BIT\\Documents\\Repo\\bike-share-project\\bike-share-demand-forecasting\\data\\v2\\stage1\\batch2_202506\\accepted\\manifest.json",
+          "sha256": "0d1bc8d39d94f2a7de38e2a4d36d1dfc79f707b2e5aa10155842150b63666d6e"
+        },
+        "member_count": 5,
+        "monthly_rows": 4759345,
+        "zip_sha256": "fdc15ebc98ddef6ffa6825a71616e2f704def8376590881f91b0109cd2d81f9b"
+      },
+      "cache_status": "ACCEPTED_SOURCE_SNAPSHOT_ONLY",
+      "calendar_window_complete": "NOT_VERIFIED",
+      "historical_station_validity": "NOT_VERIFIED",
+      "local_archive_bytes": 929043436,
+      "local_archive_path": "C:\\Users\\BIT\\Documents\\Repo\\bike-share-project\\bike-share-demand-forecasting\\data\\raw\\202506-citibike-tripdata.zip",
+      "metadata_refreshed_this_goal": false,
+      "production_admitted": false,
+      "provider_checksum": "NOT_VERIFIED",
+      "recorded_official_size_bytes": 929043436,
+      "source_month": "2025-06",
+      "source_url": "https://s3.amazonaws.com/tripdata/202506-citibike-tripdata.zip"
+    },
+    {
+      "accepted_source": {
+        "manifest": {
+          "bytes": 2431,
+          "path": "C:\\Users\\BIT\\Documents\\Repo\\bike-share-project\\bike-share-demand-forecasting\\data\\v2\\stage1\\batch2_202507\\accepted\\manifest.json",
+          "sha256": "844f1bf6893e50ee3d03d026d816390849ea582f136d62346f9c21d83c1cbef6"
+        },
+        "member_count": 5,
+        "monthly_rows": 4988053,
+        "zip_sha256": "5c336f33986e229203308f1e177f42d46bce3c6a3a85aac7d412cd7109b3253b"
+      },
+      "cache_status": "ACCEPTED_SOURCE_SNAPSHOT_ONLY",
+      "calendar_window_complete": "NOT_VERIFIED",
+      "historical_station_validity": "NOT_VERIFIED",
+      "local_archive_bytes": 973875638,
+      "local_archive_path": "C:\\Users\\BIT\\Documents\\Repo\\bike-share-project\\bike-share-demand-forecasting\\data\\raw\\202507-citibike-tripdata.zip",
+      "metadata_refreshed_this_goal": false,
+      "production_admitted": false,
+      "provider_checksum": "NOT_VERIFIED",
+      "recorded_official_size_bytes": 973875638,
+      "source_month": "2025-07",
+      "source_url": "https://s3.amazonaws.com/tripdata/202507-citibike-tripdata.zip"
+    },
+    {
+      "accepted_source": {
+        "manifest": {
+          "bytes": 2461,
+          "path": "C:\\Users\\BIT\\Documents\\Repo\\bike-share-project\\bike-share-demand-forecasting\\data\\v2\\stage1\\batch2_202508_recovery1\\accepted\\manifest.json",
+          "sha256": "02d0ac93e3518b024f095b2fdbd8850d3a83bcb2f76265e85a64ebbc6462e6ba"
+        },
+        "member_count": 6,
+        "monthly_rows": 5121533,
+        "zip_sha256": "c15c6f1a3c3084fa03c012a20f88474907cca74119c31e58eb877b753dbc19b1"
+      },
+      "cache_status": "ACCEPTED_SOURCE_SNAPSHOT_ONLY",
+      "calendar_window_complete": "NOT_VERIFIED",
+      "historical_station_validity": "NOT_VERIFIED",
+      "local_archive_bytes": 1000258641,
+      "local_archive_path": "C:\\Users\\BIT\\Documents\\Repo\\bike-share-project\\bike-share-demand-forecasting\\data\\raw\\202508-citibike-tripdata.zip",
+      "metadata_refreshed_this_goal": false,
+      "production_admitted": false,
+      "provider_checksum": "NOT_VERIFIED",
+      "recorded_official_size_bytes": 1000258641,
+      "source_month": "2025-08",
+      "source_url": "https://s3.amazonaws.com/tripdata/202508-citibike-tripdata.zip"
+    },
+    {
+      "accepted_source": {
+        "manifest": {
+          "bytes": 2441,
+          "path": "C:\\Users\\BIT\\Documents\\Repo\\bike-share-project\\bike-share-demand-forecasting\\data\\v2\\stage1\\batch2_202509\\accepted\\manifest.json",
+          "sha256": "e315243001c1e17d36a281f43439371c9196d0466375fd5fe02049dcf788b584"
+        },
+        "member_count": 6,
+        "monthly_rows": 5287447,
+        "zip_sha256": "b1721f1f9306daf2ca5aa358efe64c70da7c58cda82ae595692bb2d7cf2d5e46"
+      },
+      "cache_status": "ACCEPTED_SOURCE_SNAPSHOT_ONLY",
+      "calendar_window_complete": "NOT_VERIFIED",
+      "historical_station_validity": "NOT_VERIFIED",
+      "local_archive_bytes": 1032411368,
+      "local_archive_path": "C:\\Users\\BIT\\Documents\\Repo\\bike-share-project\\bike-share-demand-forecasting\\data\\raw\\202509-citibike-tripdata.zip",
+      "metadata_refreshed_this_goal": false,
+      "production_admitted": false,
+      "provider_checksum": "NOT_VERIFIED",
+      "recorded_official_size_bytes": 1032411368,
+      "source_month": "2025-09",
+      "source_url": "https://s3.amazonaws.com/tripdata/202509-citibike-tripdata.zip"
+    },
+    {
+      "accepted_source": {
+        "manifest": {
+          "bytes": 2431,
+          "path": "C:\\Users\\BIT\\Documents\\Repo\\bike-share-project\\bike-share-demand-forecasting\\data\\v2\\stage1\\batch2_202510\\accepted\\manifest.json",
+          "sha256": "e26936ef32936f9d53233a8485ea3b359714269e8209c1d69a78e70f8487a259"
+        },
+        "member_count": 5,
+        "monthly_rows": 4731900,
+        "zip_sha256": "6a8ea3a973ed92caa6129795ff5e0cc758aa9d42c81af579b8f1ebf9f555a6be"
+      },
+      "cache_status": "ACCEPTED_SOURCE_SNAPSHOT_ONLY",
+      "calendar_window_complete": "NOT_VERIFIED",
+      "historical_station_validity": "NOT_VERIFIED",
+      "local_archive_bytes": 924115389,
+      "local_archive_path": "C:\\Users\\BIT\\Documents\\Repo\\bike-share-project\\bike-share-demand-forecasting\\data\\raw\\202510-citibike-tripdata.zip",
+      "metadata_refreshed_this_goal": false,
+      "production_admitted": false,
+      "provider_checksum": "NOT_VERIFIED",
+      "recorded_official_size_bytes": 924115389,
+      "source_month": "2025-10",
+      "source_url": "https://s3.amazonaws.com/tripdata/202510-citibike-tripdata.zip"
+    },
+    {
+      "accepted_source": {
+        "manifest": {
+          "bytes": 2412,
+          "path": "C:\\Users\\BIT\\Documents\\Repo\\bike-share-project\\bike-share-demand-forecasting\\data\\v2\\stage1\\batch3_202511\\accepted\\manifest.json",
+          "sha256": "407adc5973fcb2b05eb2e15d2e9265961bc9f809d2edcacedd4c2eff3f99e46f"
+        },
+        "member_count": 4,
+        "monthly_rows": 3417052,
+        "zip_sha256": "279fc68f6ebc06dec938c7574f843707b2e86c590b3126050672938ad0a8345f"
+      },
+      "cache_status": "ACCEPTED_SOURCE_SNAPSHOT_ONLY",
+      "calendar_window_complete": "NOT_VERIFIED",
+      "historical_station_validity": "NOT_VERIFIED",
+      "local_archive_bytes": 667113932,
+      "local_archive_path": "C:\\Users\\BIT\\Documents\\Repo\\bike-share-project\\bike-share-demand-forecasting\\data\\raw\\202511-citibike-tripdata.zip",
+      "metadata_refreshed_this_goal": true,
+      "production_admitted": false,
+      "provider_checksum": "NOT_VERIFIED",
+      "recorded_official_size_bytes": 667113932,
+      "source_month": "2025-11",
+      "source_url": "https://s3.amazonaws.com/tripdata/202511-citibike-tripdata.zip"
+    },
+    {
+      "accepted_source": {
+        "manifest": {
+          "bytes": 2431,
+          "path": "C:\\Users\\BIT\\Documents\\Repo\\bike-share-project\\bike-share-demand-forecasting\\data\\v2\\stage1\\batch3_202512\\accepted\\manifest.json",
+          "sha256": "bf8bbd17d8124174d0150a532289a4c72ccc927e4700fcdf23c9088fbb883d7a"
+        },
+        "member_count": 3,
+        "monthly_rows": 2091620,
+        "zip_sha256": "504448a1cd0b8a4630da880a861bc73bbd4d88fad59a66f18ec23a84e5747f45"
+      },
+      "cache_status": "ACCEPTED_SOURCE_SNAPSHOT_ONLY",
+      "calendar_window_complete": "NOT_VERIFIED",
+      "historical_station_validity": "NOT_VERIFIED",
+      "local_archive_bytes": 407790791,
+      "local_archive_path": "C:\\Users\\BIT\\Documents\\Repo\\bike-share-project\\bike-share-demand-forecasting\\data\\raw\\202512-citibike-tripdata.zip",
+      "metadata_refreshed_this_goal": true,
+      "production_admitted": false,
+      "provider_checksum": "NOT_VERIFIED",
+      "recorded_official_size_bytes": 407790791,
+      "source_month": "2025-12",
+      "source_url": "https://s3.amazonaws.com/tripdata/202512-citibike-tripdata.zip"
+    },
+    {
+      "accepted_source": {
+        "manifest": {
+          "bytes": 2431,
+          "path": "C:\\Users\\BIT\\Documents\\Repo\\bike-share-project\\bike-share-demand-forecasting\\data\\v2\\stage1\\batch3_202601\\accepted\\manifest.json",
+          "sha256": "1006a8e829c23e0ddccd2a9ea4cace025422bc40b35e10664c4b28ce207e89f6"
+        },
+        "member_count": 2,
+        "monthly_rows": 1816391,
+        "zip_sha256": "8d579be9515f797739f0ff907576da44f25413bc677e1286a876696a71ae9755"
+      },
+      "cache_status": "ACCEPTED_SOURCE_SNAPSHOT_ONLY",
+      "calendar_window_complete": "NOT_VERIFIED",
+      "historical_station_validity": "NOT_VERIFIED",
+      "local_archive_bytes": 353829139,
+      "local_archive_path": "C:\\Users\\BIT\\Documents\\Repo\\bike-share-project\\bike-share-demand-forecasting\\data\\raw\\202601-citibike-tripdata.zip",
+      "metadata_refreshed_this_goal": true,
+      "production_admitted": false,
+      "provider_checksum": "NOT_VERIFIED",
+      "recorded_official_size_bytes": 353829139,
+      "source_month": "2026-01",
+      "source_url": "https://s3.amazonaws.com/tripdata/202601-citibike-tripdata.zip"
+    },
+    {
+      "accepted_source": {
+        "manifest": {
+          "bytes": 2431,
+          "path": "C:\\Users\\BIT\\Documents\\Repo\\bike-share-project\\bike-share-demand-forecasting\\data\\v2\\stage1\\batch3_202602\\accepted\\manifest.json",
+          "sha256": "d13a3eb9b995a605b857502ec018758fce3cdbdff9a7474b1a1a4a1aa326b9f8"
+        },
+        "member_count": 2,
+        "monthly_rows": 1219444,
+        "zip_sha256": "c325264841a272799bee92c89401c6f6162406cc52a5e77283640b152a76a03c"
+      },
+      "cache_status": "ACCEPTED_SOURCE_SNAPSHOT_ONLY",
+      "calendar_window_complete": "NOT_VERIFIED",
+      "historical_station_validity": "NOT_VERIFIED",
+      "local_archive_bytes": 237639864,
+      "local_archive_path": "C:\\Users\\BIT\\Documents\\Repo\\bike-share-project\\bike-share-demand-forecasting\\data\\raw\\202602-citibike-tripdata.zip",
+      "metadata_refreshed_this_goal": true,
+      "production_admitted": false,
+      "provider_checksum": "NOT_VERIFIED",
+      "recorded_official_size_bytes": 237639864,
+      "source_month": "2026-02",
+      "source_url": "https://s3.amazonaws.com/tripdata/202602-citibike-tripdata.zip"
+    },
+    {
+      "accepted_source": {
+        "manifest": {
+          "bytes": 2431,
+          "path": "C:\\Users\\BIT\\Documents\\Repo\\bike-share-project\\bike-share-demand-forecasting\\data\\v2\\stage1\\batch3_202603\\accepted\\manifest.json",
+          "sha256": "64ea87ba7a85285b8546caf77d7360cd98e58b1c44c8c61754b9cf2fff70ffc2"
+        },
+        "member_count": 3,
+        "monthly_rows": 2945753,
+        "zip_sha256": "358bf569d44f5e69a5453e98ed813b3de2b93b4b1262867f49be72b80fa334ce"
+      },
+      "cache_status": "ACCEPTED_SOURCE_SNAPSHOT_ONLY",
+      "calendar_window_complete": "NOT_VERIFIED",
+      "historical_station_validity": "NOT_VERIFIED",
+      "local_archive_bytes": 574841304,
+      "local_archive_path": "C:\\Users\\BIT\\Documents\\Repo\\bike-share-project\\bike-share-demand-forecasting\\data\\raw\\202603-citibike-tripdata.zip",
+      "metadata_refreshed_this_goal": true,
+      "production_admitted": false,
+      "provider_checksum": "NOT_VERIFIED",
+      "recorded_official_size_bytes": 574841304,
+      "source_month": "2026-03",
+      "source_url": "https://s3.amazonaws.com/tripdata/202603-citibike-tripdata.zip"
+    },
+    {
+      "accepted_source": {
+        "manifest": {
+          "bytes": 2263,
+          "path": "C:\\Users\\BIT\\Documents\\Repo\\bike-share-project\\bike-share-demand-forecasting\\data\\v2\\stage1\\source_once_april_pilot_2\\accepted\\manifest.json",
+          "sha256": "1822faed5065670829026e6ee1aa99dcc92eb626bb486544778611982c1c4e06"
+        },
+        "member_count": 4,
+        "monthly_rows": 3860371,
+        "zip_sha256": "fefc1fca369818baeb9206792e02a098b71b59f263064b6627b42317965e2ffb"
+      },
+      "cache_status": "ACCEPTED_SOURCE_SNAPSHOT_ONLY",
+      "calendar_window_complete": "NOT_VERIFIED",
+      "historical_station_validity": "NOT_VERIFIED",
+      "local_archive_bytes": 164592563,
+      "local_archive_path": "C:\\Users\\BIT\\Documents\\Repo\\bike-share-project\\bike-share-demand-forecasting\\data\\raw\\202604-citibike-tripdata.zip",
+      "metadata_refreshed_this_goal": false,
+      "production_admitted": false,
+      "provider_checksum": "NOT_VERIFIED",
+      "recorded_official_size_bytes": 164592563,
+      "source_month": "2026-04",
+      "source_url": "https://s3.amazonaws.com/tripdata/202604-citibike-tripdata.zip"
+    },
+    {
+      "accepted_source": {
+        "manifest": {
+          "bytes": 2914,
+          "path": "C:\\Users\\BIT\\Documents\\Repo\\bike-share-project\\bike-share-demand-forecasting\\data\\v2\\stage1\\source_once_may_v2\\accepted\\manifest.json",
+          "sha256": "eb59fd468b669b09d96a67f0946f319c43f39d694268fb96f9c98b6c70598502"
+        },
+        "member_count": 5,
+        "monthly_rows": 4694878,
+        "zip_sha256": "b9461221fb7ce806d5274b046b4de46414a1d1116ba2bc46c6a870b7bda71adf"
+      },
+      "cache_status": "ACCEPTED_SOURCE_SNAPSHOT_ONLY",
+      "calendar_window_complete": "NOT_VERIFIED",
+      "historical_station_validity": "NOT_VERIFIED",
+      "local_archive_bytes": 916981226,
+      "local_archive_path": "C:\\Users\\BIT\\Documents\\Repo\\bike-share-project\\bike-share-demand-forecasting\\data\\raw\\202605-citibike-tripdata.zip",
+      "metadata_refreshed_this_goal": false,
+      "production_admitted": false,
+      "provider_checksum": "NOT_VERIFIED",
+      "recorded_official_size_bytes": 916981226,
+      "source_month": "2026-05",
+      "source_url": "https://s3.amazonaws.com/tripdata/202605-citibike-tripdata.zip"
+    },
+    {
+      "accepted_source": {
+        "manifest": {
+          "path": "C:\\Users\\BIT\\Documents\\Repo\\bike-share-project\\bike-share-demand-forecasting\\data\\v2\\stage1\\source_once_june_v2\\accepted\\manifest.json",
+          "sha256": "a577d839a48ba53f0cf3055942f94e4050eef179ee419587d285bbe280db0dc4"
+        },
+        "member_count": 6,
+        "monthly_rows": 5384468,
+        "zip_sha256": "4ba77e6422cee141041638f988281c13e5ebf72bd9e5ab89638eb5d7d3763f60"
+      },
+      "cache_status": "ACCEPTED_SOURCE_SNAPSHOT_ONLY",
+      "calendar_window_complete": "NOT_VERIFIED",
+      "historical_station_validity": "NOT_VERIFIED",
+      "local_archive_bytes": 1051241498,
+      "local_archive_path": "C:\\Users\\BIT\\Documents\\Repo\\bike-share-project\\bike-share-demand-forecasting\\data\\raw\\202606-citibike-tripdata.zip",
+      "metadata_refreshed_this_goal": false,
+      "production_admitted": false,
+      "provider_checksum": "NOT_VERIFIED",
+      "recorded_official_size_bytes": 1051241498,
+      "source_month": "2026-06",
+      "source_url": "https://s3.amazonaws.com/tripdata/202606-citibike-tripdata.zip"
+    },
+    {
+      "accepted_source": {
+        "manifest": {
+          "bytes": 2461,
+          "path": "C:\\Users\\BIT\\Documents\\Repo\\bike-share-project\\bike-share-demand-forecasting\\data\\v2\\stage1\\batch3_202607_recovery1\\accepted\\manifest.json",
+          "sha256": "d8d7c9b431597a9b9d4697011794acfd2fe60607b53d78c16d75e64bdcdbcbba"
+        },
+        "member_count": 5,
+        "monthly_rows": 4993137,
+        "zip_sha256": "9aeb4f2a1744ce4a81ab5a2bc999bb3e7794fc0a010415e64aeb80283a0c21c0"
+      },
+      "cache_status": "ACCEPTED_SOURCE_SNAPSHOT_ONLY",
+      "calendar_window_complete": "NOT_VERIFIED",
+      "historical_station_validity": "NOT_VERIFIED",
+      "local_archive_bytes": 974302094,
+      "local_archive_path": "C:\\Users\\BIT\\Documents\\Repo\\bike-share-project\\bike-share-demand-forecasting\\data\\raw\\202607-citibike-tripdata.zip",
+      "metadata_refreshed_this_goal": true,
+      "production_admitted": false,
+      "provider_checksum": "NOT_VERIFIED",
+      "recorded_official_size_bytes": 974302094,
+      "source_month": "2026-07",
+      "source_url": "https://s3.amazonaws.com/tripdata/202607-citibike-tripdata.zip"
+    },
+    {
+      "accepted_source": {
+        "manifest": {
+          "bytes": 2441,
+          "path": "C:\\Users\\BIT\\Documents\\Repo\\bike-share-project\\bike-share-demand-forecasting\\data\\v2\\stage1\\batch3_202608\\accepted\\manifest.json",
+          "sha256": "d6c17b4698653df41102ef190a8f9260f83d1548001279f036118193daea22a5"
+        },
+        "member_count": 6,
+        "monthly_rows": 5246236,
+        "zip_sha256": "048ecc43853b2c3a8855a3ed22b177fd110318e3df9478b4b6d018e960215610"
+      },
+      "cache_status": "ACCEPTED_SOURCE_SNAPSHOT_ONLY",
+      "calendar_window_complete": "NOT_VERIFIED",
+      "historical_station_validity": "NOT_VERIFIED",
+      "local_archive_bytes": 1024034405,
+      "local_archive_path": "C:\\Users\\BIT\\Documents\\Repo\\bike-share-project\\bike-share-demand-forecasting\\data\\raw\\202608-citibike-tripdata.zip",
+      "metadata_refreshed_this_goal": true,
+      "production_admitted": false,
+      "provider_checksum": "NOT_VERIFIED",
+      "recorded_official_size_bytes": 1024034405,
+      "source_month": "2026-08",
+      "source_url": "https://s3.amazonaws.com/tripdata/202608-citibike-tripdata.zip"
+    },
+    {
+      "accepted_source": {
+        "manifest": {
+          "bytes": 2461,
+          "path": "C:\\Users\\BIT\\Documents\\Repo\\bike-share-project\\bike-share-demand-forecasting\\data\\v2\\stage1\\batch3_202609_recovery1\\accepted\\manifest.json",
+          "sha256": "44f2733bb7c788813631eebe5b4834bc1ac0c5c5a3151f0a2fdc2bac1bd054dc"
+        },
+        "member_count": 5,
+        "monthly_rows": 4982855,
+        "zip_sha256": "81b5d756665ef7a69cc5189349511fb7ec973fcf20ab6ca7078732cb7e50537c"
+      },
+      "cache_status": "ACCEPTED_SOURCE_SNAPSHOT_ONLY",
+      "calendar_window_complete": "NOT_VERIFIED",
+      "historical_station_validity": "NOT_VERIFIED",
+      "local_archive_bytes": 972151835,
+      "local_archive_path": "C:\\Users\\BIT\\Documents\\Repo\\bike-share-project\\bike-share-demand-forecasting\\data\\raw\\202609-citibike-tripdata.zip",
+      "metadata_refreshed_this_goal": true,
+      "production_admitted": false,
+      "provider_checksum": "NOT_VERIFIED",
+      "recorded_official_size_bytes": 972151835,
+      "source_month": "2026-09",
+      "source_url": "https://s3.amazonaws.com/tripdata/202609-citibike-tripdata.zip"
+    }
+  ],
+  "forecasting_target": "KNOWN_ID_RECORDED_ENDPOINTS_V1",
+  "inventory_count_semantics": "Raw file presence is not integrity or collection admission; remaining_unaccepted_months counts collection gates. Inherited metadata is not a fresh Batch1 request.",
+  "observed_epoch": 1793187279.1868298,
+  "old_zip_hash_evidence": "Authenticated existing source proofs; accepted April-June ZIPs were not unnecessarily rehashed or downloaded",
+  "period": {
+    "first": "2024-10",
+    "last": "2026-09"
+  },
+  "policy_basis": "OWNER_APPROVED_PROVISIONAL",
+  "provider_timezone_verified": false,
+  "raw_full_archive_files_present": 24,
+  "remaining_full_archive_files_to_acquire": 0,
+  "remaining_full_archives": 0,
+  "remaining_size_metadata": "Historical official observations; only batch3 months were refreshed in this goal",
+  "remaining_unaccepted_months": 0,
+  "scope": "Full original monthly ZIPs; partial Stage 0 samples and V1 derived outputs are not ground truth",
+  "status": "BATCH_3_PASS_SOURCE_SNAPSHOT_ONLY",
+  "target_months": 24,
+  "timestamp_contract": "NY_WALL_PROVISIONAL_V1"
+}

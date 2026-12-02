@@ -1,0 +1,18 @@
+{
+  "cache": "ZERO_NEW_SOURCE_READS_SOLVES_OR_REPLAYS",
+  "capacity_violations": 0,
+  "cases": 18,
+  "conservation_violations": 0,
+  "native_statuses": {
+    "OPTIMAL": 54
+  },
+  "normal_reader": "PASS",
+  "policies": 54,
+  "proof_index": {
+    "bytes": 26743,
+    "path": "C:\\Users\\BIT\\Documents\\Repo\\bike-share-project\\bike-share-demand-forecasting\\data\\v2\\stage6\\batch3_grid_v1\\scientific_proof_index_v2.json",
+    "sha256": "128e15691636e65bf60c60bec1975fa4903a7c87db74515bb66315d0124da57d"
+  },
+  "status": "PASS",
+  "transfer_constraints": "INDEPENDENT_INTEGER_STOCK_CAPACITY_ALLOWED_ARC_BUDGET_FLEET_CHECKS"
+}

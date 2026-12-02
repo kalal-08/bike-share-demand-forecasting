@@ -1,0 +1,272 @@
+{
+  "date": "2026-10-22",
+  "status": "PARTIAL_MAY_PASS_JUNE_BLOCKED_RUNTIME",
+  "stage0": "CONDITIONAL_PASS",
+  "stage1": "IN_PROGRESS",
+  "full_stage1_pass": false,
+  "stage2_started": false,
+  "may": {
+    "status": "ACCEPTED_SOURCE_SNAPSHOT_ONLY",
+    "accepted_manifest_sha256": "9cdda66509fc0a768ff09b2873f30d857d5b6a0f00bee618577cd3c2aa31138e",
+    "charged_receipt_seconds": 7910.020591199864,
+    "conservative_charged_seconds": 7910.037829899928,
+    "extension_seconds": 1502.0266827000305,
+    "extension_cap_seconds": 1800,
+    "extension_csv_rows": 0,
+    "reserved_rows": 9398000,
+    "collection_metrics": {
+      "parsed_rows": 8555249,
+      "row_outcomes": {
+        "CANONICAL": 8554708,
+        "CONFLICTING_RIDE_ID": 58,
+        "EXACT_DUPLICATE": 483
+      },
+      "canonical_rows": 8554708,
+      "conflicting_ride_ids": 29,
+      "endpoint_summary": [
+        {
+          "denominator": 8555249,
+          "direction": "arrivals",
+          "endpoints": 8533202,
+          "identity_status": "HISTORICAL_VALIDITY_UNVERIFIED",
+          "rate": 0.9974229855846394
+        },
+        {
+          "denominator": 8555249,
+          "direction": "arrivals",
+          "endpoints": 22047,
+          "identity_status": "MISSING_STATION_ID",
+          "rate": 0.002577014415360675
+        },
+        {
+          "denominator": 8555249,
+          "direction": "departures",
+          "endpoints": 8550868,
+          "identity_status": "HISTORICAL_VALIDITY_UNVERIFIED",
+          "rate": 0.9994879167163925
+        },
+        {
+          "denominator": 8555249,
+          "direction": "departures",
+          "endpoints": 4381,
+          "identity_status": "MISSING_STATION_ID",
+          "rate": 0.0005120832836075256
+        }
+      ],
+      "timestamp_summary": [
+        {
+          "direction": "arrivals",
+          "endpoints": 8555249,
+          "time_status": "UNAMBIGUOUS"
+        },
+        {
+          "direction": "departures",
+          "endpoints": 8555249,
+          "time_status": "UNAMBIGUOUS"
+        }
+      ],
+      "logical_content_sha256": "25cc4de222ed3ac8785b176f71451f8f3bbf91f1d833b883b7f07125b2c183fa"
+    },
+    "resources": {
+      "minimum_available_ram_bytes": 9877045248,
+      "minimum_free_disk_bytes": 123944546304,
+      "peak_additional_disk_bytes": 4626270059,
+      "peak_rss_bytes": 1465036800,
+      "rss_includes_processing_children": true,
+      "runtime_seconds": 1502.0266827000305
+    },
+    "timings": {
+      "operations": [
+        {
+          "operation": "source_checkpoint_and_protected_file_authentication",
+          "seconds": 4.9238477000035346,
+          "started_monotonic": 661709.2466066,
+          "status": "PASS"
+        },
+        {
+          "operation": "recipe_and_accepted_parent_authentication",
+          "seconds": 19.07208209997043,
+          "started_monotonic": 661716.5070501,
+          "status": "PASS"
+        },
+        {
+          "operation": "retained_files_and_pinned_zip_authentication",
+          "seconds": 10.363881299970672,
+          "started_monotonic": 661735.610787,
+          "status": "PASS"
+        },
+        {
+          "operation": "independent_comparison_or_authenticated_checkpoint",
+          "seconds": 1227.8722132999683,
+          "started_monotonic": 661749.1519915,
+          "status": "PASS"
+        },
+        {
+          "operation": "typed_manifest_verification_or_authenticated_checkpoint",
+          "seconds": 110.55265269998927,
+          "started_monotonic": 662977.0742272,
+          "status": "PASS"
+        },
+        {
+          "operation": "post_verification_file_authentication",
+          "seconds": 8.114530500024557,
+          "started_monotonic": 663087.6721616,
+          "status": "PASS"
+        },
+        {
+          "operation": "zero_source_reparse_cache_verification",
+          "seconds": 113.17627779999748,
+          "started_monotonic": 663095.8294876,
+          "status": "PASS"
+        },
+        {
+          "operation": "atomic_manifest_publication",
+          "seconds": 0.019474799977615476,
+          "started_monotonic": 663209.0877452,
+          "status": "PASS"
+        }
+      ]
+    }
+  },
+  "june": {
+    "status": "BLOCKED_RUNTIME_UNACCEPTED",
+    "source_rows": 5384468,
+    "source_members": [
+      {
+        "bytes": 75256685,
+        "crc_status": "PASS",
+        "eof": true,
+        "member": "202606-citibike-tripdata_6.csv",
+        "parsed_rows": 384468,
+        "sha256": "53a4c9873f81aa4c792b515bafeb86e4151f5c601bfd91f0deb6c5f0f99baec6"
+      },
+      {
+        "bytes": 195251733,
+        "crc_status": "PASS",
+        "eof": true,
+        "member": "202606-citibike-tripdata_5.csv",
+        "parsed_rows": 1000000,
+        "sha256": "a27fb6d40126223e8dc76d1373bc645ef326611b5f9e8086b839ad24f5fe49a3"
+      },
+      {
+        "bytes": 194964600,
+        "crc_status": "PASS",
+        "eof": true,
+        "member": "202606-citibike-tripdata_4.csv",
+        "parsed_rows": 1000000,
+        "sha256": "3aab1cbf896d7db7caef4661c05f745a35d2b81254f113decdb174569e295016"
+      },
+      {
+        "bytes": 195286928,
+        "crc_status": "PASS",
+        "eof": true,
+        "member": "202606-citibike-tripdata_1.csv",
+        "parsed_rows": 1000000,
+        "sha256": "d7406c569e7761ce8261a8e65dd79982cbf3c14becb46dcd5534e47e9e20826d"
+      },
+      {
+        "bytes": 195416226,
+        "crc_status": "PASS",
+        "eof": true,
+        "member": "202606-citibike-tripdata_3.csv",
+        "parsed_rows": 1000000,
+        "sha256": "be9f57b16d392f3124c08c3137df1e6097137900a736ad64812289465f1f5e69"
+      },
+      {
+        "bytes": 195064488,
+        "crc_status": "PASS",
+        "eof": true,
+        "member": "202606-citibike-tripdata_2.csv",
+        "parsed_rows": 1000000,
+        "sha256": "98fabf318045f65f3b9b047e7c9073dd9fa118a406304f0b79493ad642f4acaf"
+      }
+    ],
+    "reserved_rows": 5390000,
+    "cumulative_reserved_rows": 22516000,
+    "last_durable_active_seconds": 2786.8570145000704,
+    "charged_seconds": 3600.1882486999966,
+    "nominal_seconds": 3600,
+    "source_checkpoint_sha256": "991316f38287e21780eb5a0b6ad08682c35b4b2f08a203dec145d3ce1954fd55",
+    "source_checkpoint_receipt_pin_matches": true,
+    "post_stop_source_cache_bytes_authenticated": false,
+    "accepted_manifest_exists": false,
+    "candidate_manifest_exists": false,
+    "source_cache_present": true,
+    "stale_writer_lock_preserved": true,
+    "resources": {
+      "minimum_available_ram_bytes": 7595003904,
+      "minimum_free_disk_bytes": 123130392576,
+      "peak_additional_disk_bytes": 4122736298,
+      "peak_rss_bytes": 1465036800,
+      "reason": "runtime ceiling",
+      "rss_includes_processing_children": true,
+      "runtime_seconds": 3600.1882486999966,
+      "source_snapshot_complete": false,
+      "status": "BLOCKED"
+    },
+    "timings": {
+      "operations": [
+        {
+          "operation": "accepted_parent_authentication",
+          "seconds": 108.38886049995199,
+          "started_monotonic": 663210.1362536,
+          "status": "PASS"
+        },
+        {
+          "operation": "cached_parent_identity_reconciliation",
+          "seconds": 1135.7303667999804,
+          "started_monotonic": 663318.5382792,
+          "status": "PASS"
+        },
+        {
+          "operation": "archive_csv_transform_and_identity_writes",
+          "seconds": 1540.7707030000165,
+          "started_monotonic": 664454.294548,
+          "status": "PASS"
+        },
+        {
+          "operation": "cross_month_finalization_and_output_writes",
+          "started_monotonic": 665999.4754571,
+          "status": "ACTIVE"
+        }
+      ]
+    },
+    "expected_collection_occurrences": 13939717,
+    "final_row_and_endpoint_reconciliation": "NOT_COMPLETED",
+    "current_disk_bytes": 4123921334
+  },
+  "stage1_charged_seconds": 14387.467934699846,
+  "current_retained_disk_bytes": 11526329634,
+  "workers": [],
+  "preserved_receipts_match": true,
+  "execution_code_matches_grant": true,
+  "downloads": 0,
+  "may_source_rows_reparsed": 0,
+  "other_months_processed": [],
+  "source_inventory": {
+    "unique_months": 24,
+    "cached_full_archives": 3,
+    "required_full_archives": 21
+  },
+  "git": {
+    "branch": "stage/0-admission",
+    "head": "f8b86c7141642e7b3f51451bd76b1e5b291ab07b",
+    "staged": false
+  },
+  "notes": [
+    "No source CSV/Parquet verification work after runtime stop; only small receipts and filesystem metadata inspected.",
+    "The stale ACTIVE June receipt/lock and inherited old OOM error in the combined receipt are preserved evidence, not current live execution or proof of a June OOM.",
+    "June finalization timer remained ACTIVE after watchdog termination; its live monotonic age includes downtime and is not actual processing time.",
+    "May maximum charge includes the later controller measurement; the accepted accounting itself is immutable."
+  ],
+  "receipt_hashes": {
+    "data/v2/stage1/june_initial/accounting.json": "c19498a76bd2762e7b417e96c42ebd42c0618939514704cdb5ce6a4de7a16ae1",
+    "data/v2/stage1/june_initial/resource_stop.json": "ac65aa201a7d1a4e43b4843c29fbae6663e8e1f5f6cfb5da657a1ff4f8d977ca",
+    "data/v2/stage1/june_initial/source_checkpoint.json": "991316f38287e21780eb5a0b6ad08682c35b4b2f08a203dec145d3ce1954fd55",
+    "data/v2/stage1/may_june_continuation.json": "3b7e956352ff03aac1b7522b84b3cd52ba7fe3900a242d9a3542bb36aa4bc939",
+    "data/v2/stage1/may_initial/acceptance_accounting.json": "3d283eec34ed1d4297e48712a73a40fb90d8cafe3db0c5a7ee471d7e9aca8102",
+    "data/v2/stage1/may_initial/comparison/accounting.json": "7dc3c7d25ad604c0c61161da1e7b89322ab99c275b33c7b3b673a29a5b0edd61",
+    "data/v2/stage1/may_initial/comparison/verification-003/independent_verification.json": "a47390ed847a26769661486fcd0004017d8b2fb473e85ed69ada477d04ecc7da",
+    "data/v2/stage1/may_initial/comparison/verification-003/output_verification.json": "df0a53a31d8ef21191f195c8345d6ba9c0187b64910cb2c3dc7da9f6ac0194a8"
+  }
+}

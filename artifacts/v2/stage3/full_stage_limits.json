@@ -1,0 +1,38 @@
+{
+  "status": "PROPOSED_NOT_AUTHORIZED",
+  "contract_hash": "872ebd86a4fd9021e423e9f8212c47bae4e66bb0f9b628ca1f41e7735eec03f3",
+  "limits": {
+    "runtime_seconds": 28800,
+    "max_rss": 2147483648,
+    "max_disk": 8589934592,
+    "min_free": 10737418240,
+    "min_before_ram": 1073741824,
+    "min_available_ram": 536870912,
+    "hash_bytes": 34359738368,
+    "input_rows": 2100000000,
+    "input_bytes": 8589934592,
+    "origin_rows": 2769600,
+    "lead_rows": 66470400,
+    "derived_rows": 2200000000,
+    "duckdb_memory_bytes": 512000000,
+    "duckdb_spill_bytes": 1073741824
+  },
+  "aggregate_limits_not_per_partition": true,
+  "grant_clock": "starts before controller implementation/tests; no reset",
+  "execution_code_hashes": {
+    "__init__.py": "06e8ea5c57e1368dc8a4567d7f10de1bb294f59444451cd3ba8fd9dcc48db748",
+    "artifacts.py": "8f43a95a3e93a9f38cd3a30fb824822baeae59183776ef442dd6556fcd86f863",
+    "baselines.py": "faddb07ea0ac2908a3769099d532be1d67dac0239e21401a0c92a8f420368b83",
+    "features.py": "2e0b8f5c9d9e392c2e3d2d94d8fd6c027d3e9b3bcae535a658daa5c5d80e0a12",
+    "folds.py": "e26d9fab00054466f5cf013a1c11ca921dc62ce6160303b6e643a5c87d98d63b",
+    "origins.py": "ae0fffb3acbbf02123ee51ed9958d1d156bca69ba80fa2a5ed8e946f01bfb1a2",
+    "pipeline.py": "73f45112d486197a3d2ec5247586ed4cf8db78fde2b88550a98e8c5308344dba"
+  },
+  "runtime_versions": {
+    "python": "3.13.7",
+    "duckdb": "1.5.6",
+    "pyarrow": "26.0.0"
+  },
+  "controller_status": "REQUIRES_SYNTHETIC_IMPLEMENTATION_AND_VERIFICATION",
+  "authentic_launch_authorized": false
+}

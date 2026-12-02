@@ -1,0 +1,46 @@
+{
+  "status": "OWNER_APPROVED",
+  "scope": "STAGE7_COORDINATES_SEPTEMBER_2026_V1",
+  "decision": "Owner approved the separately proposed one-pass September pilot in the current goal thread.",
+  "limits": {
+    "seconds": 2700,
+    "source_rows": 4982855,
+    "endpoint_projections": 9965710,
+    "authentication_bytes": 1073741824,
+    "rss_bytes": 2147483648,
+    "disk_bytes": 3221225472,
+    "free_disk_bytes": 10737418240
+  },
+  "policy": {
+    "min_occurrences": 3,
+    "min_utc_dates": 2,
+    "max_radius_metres": 75
+  },
+  "inputs": {
+    "stage1_manifest": {
+      "bytes": 2461,
+      "path": "C:\\Users\\BIT\\Documents\\Repo\\bike-share-project\\bike-share-demand-forecasting\\data\\v2\\stage1\\batch3_202609_recovery1\\accepted\\manifest.json",
+      "sha256": "44f2733bb7c788813631eebe5b4834bc1ac0c5c5a3151f0a2fdc2bac1bd054dc"
+    },
+    "source": {
+      "bytes": 880172595,
+      "path": "C:\\Users\\BIT\\Documents\\Repo\\bike-share-project\\bike-share-demand-forecasting\\data\\v2\\stage1\\batch3_202609\\source.parquet",
+      "sha256": "0d3ccf67e18c6c271f950bcb183936c5cfd18b701c6e4351af800165ba80b384"
+    },
+    "stage2_manifest": {
+      "bytes": 34347,
+      "path": "C:\\Users\\BIT\\Documents\\Repo\\bike-share-project\\bike-share-demand-forecasting\\data\\v2\\stage2\\full_stage_20261101_v3\\accepted\\manifest.json",
+      "sha256": "f0e5a684e4276b64ad705f5eaaa78fd584a95356273ac03e2747e82d01553648"
+    },
+    "stage2_budget": {
+      "bytes": 16849,
+      "path": "C:\\Users\\BIT\\Documents\\Repo\\bike-share-project\\bike-share-demand-forecasting\\data\\v2\\stage2\\full_stage_20261101_v3\\budget.json",
+      "sha256": "f94e0192625a8b17710dd867d2bac1766f8c91799c3a6384b5634141ac44cae4"
+    },
+    "identity_checkpoint": {
+      "bytes": 40517,
+      "path": "C:\\Users\\BIT\\Documents\\Repo\\bike-share-project\\bike-share-demand-forecasting\\data\\v2\\stage2\\full_stage_20261101_v3\\identity_proof.json",
+      "sha256": "8f1048c880a2e09cf08d8631b0a443b4d53451a40492c2d98270c36fa2a46d88"
+    }
+  }
+}

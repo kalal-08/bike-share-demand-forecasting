@@ -1,0 +1,103 @@
+{
+  "date": "2026-10-21",
+  "stage": 1,
+  "initial_batch_verdict": "BLOCKED",
+  "stage1_complete": false,
+  "stage0_verdict": "CONDITIONAL_PASS_UNCHANGED",
+  "source_attempt": {
+    "session_id": 37977,
+    "exit_code": 1,
+    "command_wall_seconds": 1319.224617,
+    "error": "DuckDB OutOfMemoryException: final exact-provenance join exhausted max_temp_directory_size 1GB before manifest publication.",
+    "source_retried": false
+  },
+  "accounting": {
+    "authorization": "Stage 1 initial batch; no automatic reparse retry",
+    "data_snapshot_hash": "8ee2944109fd661e16caac1702a4d7c627281ae6a77496a9c2df949b05202de8",
+    "elapsed_seconds": 1320.6988183999201,
+    "error": "OutOfMemoryException: Out of Memory Error: failed to offload data block of size 256.0 KiB (953.5 MiB/953.6 MiB used).\nThis limit was set by the 'max_temp_directory_size' setting.\nBy default, this setting utilizes the available disk space on the drive where the 'temp_directory' is located.\nYou can adjust this setting, by using (for example) PRAGMA max_temp_directory_size='10GiB'\n\nPossible solutions:\n* Reducing the number of threads (SET threads=X)\n* Disabling insertion-order preservation (SET preserve_insertion_order=false)\n* Increasing the memory limit (SET memory_limit='...GB')\n\nSee also https://duckdb.org/docs/stable/guides/performance/how_to_tune_workloads",
+    "limits": {
+      "batch_size": 1000,
+      "max_disk": 4294967296,
+      "max_member_bytes": 1073741824,
+      "max_ratio": 100,
+      "max_rows": 5000000,
+      "max_rss": 2147483648,
+      "max_seconds": 3600,
+      "max_uncompressed_bytes": 2147483648,
+      "min_available_runtime": 536870912,
+      "min_available_start": 1073741824,
+      "min_free": 10737418240
+    },
+    "operations": [],
+    "reserved_rows": 3864000,
+    "status": "FAILED_NO_RETRY"
+  },
+  "accounting_sha256": "2856448c1893e41cb4406a664c2e66150a1eec4bd556fd463929e2de0865b431",
+  "accepted_manifest_exists": false,
+  "authenticated_cache_hit": "NOT_EXECUTED_NO_ACCEPTED_MANIFEST",
+  "observed_last_stdout": {
+    "parsed_rows": 3800000,
+    "completed_member_checkpoints": 3
+  },
+  "terminal_member_row_counts": "NOT_DURABLY_RECORDED_FOR_STAGE1_ADMISSION",
+  "control_path_inference": "The traceback is inside final candidate provenance verification after the executed implementation's EOF/hash/CRC loops and candidate writes; this is not a persisted all-member receipt.",
+  "measured_resources": {
+    "worker_observed_peak_rss_bytes": 1398554624,
+    "exact_terminal_peaks": "NOT_RECORDED",
+    "retained_private_bytes_after_closure": 1974734826,
+    "source_command_wall_seconds": 1319.224617
+  },
+  "correction": {
+    "scope": "Synthetic-only bounded ordinal provenance verification and explicit structured DuckDB CLI errors",
+    "real_candidate_verified": false,
+    "resource_ceilings_changed": false,
+    "acceptance_gates_weakened": false
+  },
+  "transformation_lineage": {
+    "src/v2/cli.py": {
+      "executed_sha256": "e3bf84bc9f80a70424f1183b0804be4dcac054e8fb93b22e9f1bf0c48c3c5e1f",
+      "backed_up_sha256": "e3bf84bc9f80a70424f1183b0804be4dcac054e8fb93b22e9f1bf0c48c3c5e1f",
+      "current_sha256": "d597a9186b7de4d27e54e79d77e7d6d230a7fa5ec5bb14128b4cde412d9b5a8c",
+      "changed_after_source": true
+    },
+    "src/v2/data/ingest.py": {
+      "executed_sha256": "21ce78892283779d18748261685debcf6c46d10e1396f4efd92f125578a2494c",
+      "backed_up_sha256": "21ce78892283779d18748261685debcf6c46d10e1396f4efd92f125578a2494c",
+      "current_sha256": "a6e382cecc0dc27a915a740b4ee8eb5ff0b5fa7f0b1ab7c1e4b0b699461d6ed7",
+      "changed_after_source": true
+    },
+    "src/v2/data/canonical.py": {
+      "executed_sha256": "e7aec8de50f40ae203c884c33d93c41897fa2e65db5a0b921ee7ae11cce0bb37",
+      "backed_up_sha256": "e7aec8de50f40ae203c884c33d93c41897fa2e65db5a0b921ee7ae11cce0bb37",
+      "current_sha256": "e7aec8de50f40ae203c884c33d93c41897fa2e65db5a0b921ee7ae11cce0bb37",
+      "changed_after_source": false
+    },
+    "src/v2/contracts/trip.py": {
+      "executed_sha256": "88cd41450b3075028ba6085c1e1eb6e691e71ced911222d269c900ed1dd5307d",
+      "backed_up_sha256": "88cd41450b3075028ba6085c1e1eb6e691e71ced911222d269c900ed1dd5307d",
+      "current_sha256": "88cd41450b3075028ba6085c1e1eb6e691e71ced911222d269c900ed1dd5307d",
+      "changed_after_source": false
+    },
+    "src/v2/data/archive.py": {
+      "executed_sha256": "f9592fbfb4046efa223c9a02d0ade493bbdb7d2e8c7c9c61f59ec3a7329d3bce",
+      "backed_up_sha256": "f9592fbfb4046efa223c9a02d0ade493bbdb7d2e8c7c9c61f59ec3a7329d3bce",
+      "current_sha256": "f9592fbfb4046efa223c9a02d0ade493bbdb7d2e8c7c9c61f59ec3a7329d3bce",
+      "changed_after_source": false
+    },
+    "src/v2/contracts/archive.py": {
+      "executed_sha256": "52ca4e88589866bbe01640669a2b0b535d4f388ad8d2694e1b3a86cd692cdabc",
+      "backed_up_sha256": "52ca4e88589866bbe01640669a2b0b535d4f388ad8d2694e1b3a86cd692cdabc",
+      "current_sha256": "52ca4e88589866bbe01640669a2b0b535d4f388ad8d2694e1b3a86cd692cdabc",
+      "changed_after_source": false
+    },
+    "src/v2/data/zipstream.py": {
+      "executed_sha256": "e171ddde86767322e8ea75c866d14eec059b8b51fc89ccfeb365c883faa0aa17",
+      "backed_up_sha256": "e171ddde86767322e8ea75c866d14eec059b8b51fc89ccfeb365c883faa0aa17",
+      "current_sha256": "e171ddde86767322e8ea75c866d14eec059b8b51fc89ccfeb365c883faa0aa17",
+      "changed_after_source": false
+    }
+  },
+  "stop": "No reparse, recovery/publication or additional ingestion performed after closure. A separate local raw-cache integrity/header audit was authorized subsequently and is recorded independently.",
+  "next_proposed_authorization": "Verification-only recovery using preserved April candidate and executed transformation hashes, bounded exact output/source-integrity checks and an authenticated zero-reparse hit; preserve failure receipt and cumulative debt, no automatic reparse."
+}

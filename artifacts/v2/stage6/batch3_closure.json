@@ -1,0 +1,223 @@
+{
+  "accepted_interface": {
+    "bytes": 2684,
+    "path": "C:\\Users\\BIT\\Documents\\Repo\\bike-share-project\\bike-share-demand-forecasting\\data\\v2\\stage6\\batch3_grid_v1\\accepted_interface_v2\\manifest.json",
+    "sha256": "986be3f99381e30444d6723f4717933c32ef0d487b312fe600e555b8a93f1793"
+  },
+  "batch2_plus_batch3_and_closeout_reservations": {
+    "authentication_bytes": 13668633115,
+    "cached_input_bytes": 26194501,
+    "cached_input_rows": 7868,
+    "derived_rows": 46705386,
+    "extraction_attempts": 3,
+    "forecast_bytes": 11436048,
+    "forecast_rows": 460800,
+    "identity_keys": 7724,
+    "identity_probes": 14957,
+    "identity_selects": 31,
+    "outcome_rows": 140562,
+    "replay_evaluations": 54,
+    "solver_calls": 54,
+    "solver_milliseconds_reserved": 270000,
+    "source_bytes": 2677395660,
+    "source_rows": 15222228
+  },
+  "batch2_plus_batch3_reservations": {
+    "authentication_bytes": 13646497417,
+    "cached_input_bytes": 26194501,
+    "cached_input_rows": 7868,
+    "derived_rows": 46705386,
+    "extraction_attempts": 3,
+    "forecast_bytes": 11436048,
+    "forecast_rows": 460800,
+    "identity_keys": 7724,
+    "identity_probes": 14957,
+    "identity_selects": 31,
+    "outcome_rows": 140562,
+    "replay_evaluations": 54,
+    "solver_calls": 54,
+    "solver_milliseconds_reserved": 270000,
+    "source_bytes": 2677395660,
+    "source_rows": 15222228
+  },
+  "changed_files": {
+    "bytes": 1722,
+    "path": "C:\\Users\\BIT\\Documents\\Repo\\bike-share-project\\bike-share-demand-forecasting\\artifacts\\v2\\stage6\\batch3_changed_files.json",
+    "sha256": "2d88398d27974cfcda018bd11591cb092093a4a1b2b1b4a32ecf6442bcb08485"
+  },
+  "cleanup": {
+    "bytes": 126341,
+    "path": "C:\\Users\\BIT\\Documents\\Repo\\bike-share-project\\bike-share-demand-forecasting\\data\\v2\\stage6\\closeout_v1\\cleanup_result.json",
+    "sha256": "9bafbf47df68d7efa6284cedbcdce3323d7e418d807a2ccbc86727bd4553ec13"
+  },
+  "closeout_accounting": {
+    "bytes": 1832,
+    "path": "C:\\Users\\BIT\\Documents\\Repo\\bike-share-project\\bike-share-demand-forecasting\\data\\v2\\stage6\\closeout_v1\\budget.json",
+    "sha256": "5b2276ed1f48554720e0222f50ad19748df42fc805bda08b82282bab195d886a"
+  },
+  "closeout_elapsed_seconds": 553.1322927474976,
+  "closeout_status": "CLOSED_STAGE6_COMPLETE",
+  "expansion_accounting": {
+    "authorization_sha256": "554eff5c98331e79a07bcacc8069f0bb191b2694c09e09b60d322fdb50670816",
+    "elapsed_seconds": 560.7575061321259,
+    "phases": {
+      "finite_catalog_acceptance": {
+        "seconds": 0.12036149995401502,
+        "started_epoch": 1793964497.2006092,
+        "status": "COMPLETE"
+      },
+      "freeze_all_remaining_plans_before_new_events": {
+        "seconds": 4.74352939997334,
+        "started_epoch": 1793964405.320065,
+        "status": "COMPLETE"
+      },
+      "pinned_collection_and_forecast_inputs": {
+        "seconds": 1.1238912000553682,
+        "started_epoch": 1793964404.1755447,
+        "status": "COMPLETE"
+      },
+      "seventeen_cases_and_exact_views": {
+        "seconds": 54.29982920002658,
+        "started_epoch": 1793964442.866303,
+        "status": "COMPLETE"
+      },
+      "small_artifact_scientific_closure": {
+        "seconds": 2.392356700031087,
+        "started_epoch": 1793964780.9786172,
+        "status": "COMPLETE"
+      },
+      "two_projected_scans_and_scoped_identity": {
+        "seconds": 32.76090370002203,
+        "started_epoch": 1793964410.0830574,
+        "status": "COMPLETE"
+      }
+    },
+    "prior_charges_preserved": true,
+    "reservations": {
+      "authentication_bytes": 2300489788,
+      "cached_input_bytes": 26194501,
+      "cached_input_rows": 7868,
+      "derived_rows": 31453482,
+      "extraction_attempts": 2,
+      "forecast_bytes": 4571304,
+      "forecast_rows": 230400,
+      "identity_keys": 5346,
+      "identity_probes": 7823,
+      "identity_selects": 16,
+      "outcome_rows": 133362,
+      "replay_evaluations": 51,
+      "solver_calls": 51,
+      "solver_milliseconds_reserved": 255000,
+      "source_bytes": 1805530288,
+      "source_rows": 10229091
+    },
+    "resources": {
+      "minimum_available_ram_bytes": 6257283072,
+      "minimum_free_disk_bytes": 52233646080,
+      "peak_additional_disk_bytes": 253742219,
+      "peak_rss_bytes": 953057280,
+      "rss_includes_processing_children": true,
+      "runtime_seconds": 93.2860177999828
+    },
+    "status": "CLOSED_BATCH3_ACCEPTED"
+  },
+  "finalization_repairs": {
+    "bytes": 1477,
+    "path": "C:\\Users\\BIT\\Documents\\Repo\\bike-share-project\\bike-share-demand-forecasting\\data\\v2\\stage6\\closeout_v1\\finalization_repairs.json",
+    "sha256": "b5264e236d0060b1601585c0290893470adc12be94f9416201d95ad7fd2794a5"
+  },
+  "geographic_overlay": "PARTIAL_TWO_MAPPED_IDS_ONLY",
+  "post_cleanup": {
+    "bytes": 584,
+    "path": "C:\\Users\\BIT\\Documents\\Repo\\bike-share-project\\bike-share-demand-forecasting\\data\\v2\\stage6\\closeout_v1\\post_cleanup_verification.json",
+    "sha256": "56f472c7c01850174703c1d445ca729beae03415fb1d9cfe34e45f3027568265"
+  },
+  "prior_batch2_accounting": {
+    "bytes": 3746,
+    "path": "C:\\Users\\BIT\\Documents\\Repo\\bike-share-project\\bike-share-demand-forecasting\\data\\v2\\stage6\\batch2_july_v1\\budget.json",
+    "sha256": "3a7858c3799ea0d089decd68fcea9d4e22d65de974bf3197711c9769845e8ae2"
+  },
+  "proof_index": {
+    "bytes": 26743,
+    "path": "C:\\Users\\BIT\\Documents\\Repo\\bike-share-project\\bike-share-demand-forecasting\\data\\v2\\stage6\\batch3_grid_v1\\scientific_proof_index_v2.json",
+    "sha256": "128e15691636e65bf60c60bec1975fa4903a7c87db74515bb66315d0124da57d"
+  },
+  "public_export_rights": "NOT_VERIFIED",
+  "retained_bytes": {
+    "batch3": 254013691,
+    "closeout": 492367,
+    "stage6": 278469824
+  },
+  "scientific_acceptance": {
+    "bytes": 906,
+    "path": "C:\\Users\\BIT\\Documents\\Repo\\bike-share-project\\bike-share-demand-forecasting\\data\\v2\\stage6\\batch3_grid_v1\\scientific_acceptance_v2.json",
+    "sha256": "067a5578e06e845adb6fafc3c28d309a4464e58e9329db75f72a2e262cb44bb5"
+  },
+  "source_reconciliation": {
+    "2026-07": {
+      "geometry_columns_read": true,
+      "global_quality_flags": {
+        "end_id_unassigned": 15181,
+        "end_time_unresolved": 0,
+        "start_id_unassigned": 3028,
+        "start_time_unresolved": 0
+      },
+      "limitation": "Unassigned endpoints are diagnostic source counts, not invented flows or proven calendar totals.",
+      "outside_scope_rows": 4990759,
+      "scope": "SELECTED_NODE_EVENT_WINDOW_OR_UNRESOLVED_NODE_TIME",
+      "scoped_occurrences": 2378,
+      "source_rows": 4993137
+    },
+    "2026-08": {
+      "geometry_columns_read": true,
+      "global_quality_flags": {
+        "end_id_unassigned": 14767,
+        "end_time_unresolved": 0,
+        "start_id_unassigned": 2870,
+        "start_time_unresolved": 0
+      },
+      "limitation": "Unassigned endpoints are diagnostic source counts, not invented flows or proven calendar totals.",
+      "outside_scope_rows": 5243759,
+      "scope": "SELECTED_NODE_EVENT_WINDOW_OR_UNRESOLVED_NODE_TIME",
+      "scoped_occurrences": 2477,
+      "source_rows": 5246236
+    },
+    "2026-09": {
+      "geometry_columns_read": true,
+      "global_quality_flags": {
+        "end_id_unassigned": 14576,
+        "end_time_unresolved": 0,
+        "start_id_unassigned": 2917,
+        "start_time_unresolved": 0
+      },
+      "limitation": "Unassigned endpoints are diagnostic source counts, not invented flows or proven calendar totals.",
+      "outside_scope_rows": 4979986,
+      "scope": "SELECTED_NODE_EVENT_WINDOW_OR_UNRESOLVED_NODE_TIME",
+      "scoped_occurrences": 2869,
+      "source_rows": 4982855
+    }
+  },
+  "stage7": "NOT_STARTED",
+  "status": "PASS_RESEARCH_SCOPE",
+  "tests": {
+    "bytes": 874,
+    "path": "C:\\Users\\BIT\\Documents\\Repo\\bike-share-project\\bike-share-demand-forecasting\\artifacts\\v2\\stage6\\batch3_tests.json",
+    "sha256": "15622fafc7fc5283cfd252abfedbaa36ba7889e8bd6030f526f15db62040f9ed"
+  },
+  "tradeoffs": {
+    "cases": 18,
+    "full_return_delta_range": [
+      -8,
+      -2
+    ],
+    "full_returns_lower": 18,
+    "interpretation": "Paired synthetic-case trade-offs on three reused event windows; not independent samples or measured operational benefit.",
+    "rental_rejection_delta_range": [
+      0,
+      8
+    ],
+    "rental_rejections_equal": 10,
+    "rental_rejections_higher": 8,
+    "rental_rejections_lower": 0
+  }
+}

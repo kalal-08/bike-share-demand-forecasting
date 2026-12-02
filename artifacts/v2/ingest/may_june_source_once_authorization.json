@@ -1,0 +1,46 @@
+{
+  "date": "2026-10-23",
+  "status": "OWNER_APPROVED",
+  "scope": "MAY_THEN_JUNE_SOURCE_ONCE_INTEGRATION_V1",
+  "owner_prompt": "C:/Users/BIT/.codex/attachments/ab519da8-0c6c-4d08-964a-4539fb777a38/pasted-text-1.txt",
+  "prior_stage1_seconds": 28817.628142999834,
+  "cumulative_source_row_reservations": 22516000,
+  "new_csv_rows": 0,
+  "new_row_reservations": 0,
+  "downloads": 0,
+  "cleanup_authorized": false,
+  "initial_builds_per_month": 1,
+  "limits": {
+    "combined_seconds": 36000,
+    "combined_new_bytes": 19327352832,
+    "total_stage1_bytes": 38654705664,
+    "additional_stage1_bytes": 36507222016,
+    "original_baseline_bytes": 3123535560,
+    "max_rss": 2147483648,
+    "min_free": 10737418240,
+    "min_available_start": 1073741824,
+    "min_available_runtime": 536870912
+  },
+  "months": {
+    "2026-05": {
+      "max_seconds": 14400,
+      "new_bytes": 8589934592,
+      "identity_bytes": 1610612736,
+      "journal_bytes": 3221225472,
+      "spill_bytes": 1073741824,
+      "new_rows": 4694878,
+      "total_rows": 8555249,
+      "work": "data/v2/stage1/source_once_may_1"
+    },
+    "2026-06": {
+      "max_seconds": 21600,
+      "new_bytes": 10737418240,
+      "identity_bytes": 2147483648,
+      "journal_bytes": 4294967296,
+      "spill_bytes": 1073741824,
+      "new_rows": 5384468,
+      "total_rows": 13939717,
+      "work": "data/v2/stage1/source_once_june_1"
+    }
+  }
+}

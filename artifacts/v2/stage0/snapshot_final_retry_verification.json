@@ -1,0 +1,144 @@
+{
+  "private_evidence": "data\\v2\\stage0\\snapshot_final_retry-20261020T201543",
+  "run_id": "snapshot_final_retry-20261020T201543",
+  "runner_code_sha256": "ceaf7415f136891d294b858deb8baef94633053767e9ed9577d2a67ce3e7bd49",
+  "scope": "SOURCE_SNAPSHOT_ONLY",
+  "source_snapshot_complete": false,
+  "status": "BLOCKED_RESOURCE_GUARD_TERMINATION",
+  "timestamp_helper_sha256": "95f99a8d124fcc26fbd215e735c6a8384726495e531d89581eaab1063acc651b",
+  "diagnostic_status": "BLOCKED",
+  "error": {
+    "type": "LimitExceeded",
+    "reason": "available RAM reserve",
+    "evidence": "Private resource_stop.json; session 57236 is terminal; no Python worker remains",
+    "tool_reported_exit_code": 1
+  },
+  "resources": {
+    "minimum_available_ram_bytes": 16031744,
+    "minimum_free_disk_bytes": 139688161280,
+    "peak_additional_disk_bytes": 25907772,
+    "peak_rss_bytes": 58896384,
+    "reason": "available RAM reserve",
+    "rss_includes_processing_children": true,
+    "runtime_seconds": 28.339246499934234,
+    "source_snapshot_complete": false,
+    "status": "BLOCKED",
+    "accounted_processing_seconds": 30.339246499934234,
+    "shutdown_accounting_margin_seconds": 1,
+    "derived_reconciliation_charged_seconds": 1,
+    "derived_reconciliation_observed_seconds": 0.09211339999455959
+  },
+  "cumulative_reserved_rows": 4067001,
+  "prior_reserved_rows": 3894001,
+  "parsed_rows": null,
+  "parsed_rows_status": "NOT_VERIFIED_EXACT_PROCESS_TERMINATED; reservations are not parsed rows",
+  "calendar_window_complete": "NOT_VERIFIED",
+  "historical_identity_validity": "NOT_VERIFIED",
+  "production_complete_window_proof": "NOT_VERIFIED",
+  "provider_timezone_verified": false,
+  "eligible_origins": 0,
+  "origin_evaluation": "PARTIAL_SOURCE_ALL_SEVEN_EXCLUDED",
+  "origins": [
+    {
+      "origin_utc": "2026-04-15T04:00:00+00:00",
+      "eligible": false,
+      "history_exclusions_by_direction": {
+        "departures": 24,
+        "arrivals": 24
+      },
+      "target_exclusions_by_direction": {
+        "departures": 24,
+        "arrivals": 24
+      },
+      "reason": "SOURCE_SNAPSHOT_INCOMPLETE_AFTER_HOST_MEMORY_GUARD"
+    },
+    {
+      "origin_utc": "2026-04-16T04:00:00+00:00",
+      "eligible": false,
+      "history_exclusions_by_direction": {
+        "departures": 24,
+        "arrivals": 24
+      },
+      "target_exclusions_by_direction": {
+        "departures": 24,
+        "arrivals": 24
+      },
+      "reason": "SOURCE_SNAPSHOT_INCOMPLETE_AFTER_HOST_MEMORY_GUARD"
+    },
+    {
+      "origin_utc": "2026-04-17T04:00:00+00:00",
+      "eligible": false,
+      "history_exclusions_by_direction": {
+        "departures": 24,
+        "arrivals": 24
+      },
+      "target_exclusions_by_direction": {
+        "departures": 24,
+        "arrivals": 24
+      },
+      "reason": "SOURCE_SNAPSHOT_INCOMPLETE_AFTER_HOST_MEMORY_GUARD"
+    },
+    {
+      "origin_utc": "2026-04-18T04:00:00+00:00",
+      "eligible": false,
+      "history_exclusions_by_direction": {
+        "departures": 24,
+        "arrivals": 24
+      },
+      "target_exclusions_by_direction": {
+        "departures": 24,
+        "arrivals": 24
+      },
+      "reason": "SOURCE_SNAPSHOT_INCOMPLETE_AFTER_HOST_MEMORY_GUARD"
+    },
+    {
+      "origin_utc": "2026-04-19T04:00:00+00:00",
+      "eligible": false,
+      "history_exclusions_by_direction": {
+        "departures": 24,
+        "arrivals": 24
+      },
+      "target_exclusions_by_direction": {
+        "departures": 24,
+        "arrivals": 24
+      },
+      "reason": "SOURCE_SNAPSHOT_INCOMPLETE_AFTER_HOST_MEMORY_GUARD"
+    },
+    {
+      "origin_utc": "2026-04-20T04:00:00+00:00",
+      "eligible": false,
+      "history_exclusions_by_direction": {
+        "departures": 24,
+        "arrivals": 24
+      },
+      "target_exclusions_by_direction": {
+        "departures": 24,
+        "arrivals": 24
+      },
+      "reason": "SOURCE_SNAPSHOT_INCOMPLETE_AFTER_HOST_MEMORY_GUARD"
+    },
+    {
+      "origin_utc": "2026-04-21T04:00:00+00:00",
+      "eligible": false,
+      "history_exclusions_by_direction": {
+        "departures": 24,
+        "arrivals": 24
+      },
+      "target_exclusions_by_direction": {
+        "departures": 24,
+        "arrivals": 24
+      },
+      "reason": "SOURCE_SNAPSHOT_INCOMPLETE_AFTER_HOST_MEMORY_GUARD"
+    }
+  ],
+  "diagnostic_grid_cells": 672,
+  "diagnostic_non_null_counts": 0,
+  "production_non_null_counts": 0,
+  "eligible_prediction_label_pairs": 0,
+  "potential_prediction_label_pairs": 336,
+  "future_label_mutation_invariant": null,
+  "future_label_mutation_status": "NOT_VERIFIED_NO_ELIGIBLE_ORIGIN",
+  "derived_diagnostic_sha256": "03753d3dc8e40cdd979319b7bfd0d836100d1e4917e7a890ba9463643c932382",
+  "stdout_verified_member_eofs": [],
+  "closure_note": "Private derived diagnostic, SQLite/journal and resource stop retained. All partial counts remain NULL. Exact duplicate/endpoint reconciliation unavailable after termination; no complete-window claim. All reservations charged; no third attempt authorized."
+}

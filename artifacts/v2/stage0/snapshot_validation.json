@@ -1,0 +1,149 @@
+{
+  "date": "2026-10-20",
+  "files_changed": [
+    "artifacts/v2/stage0/parse_budget.json",
+    "artifacts/v2/stage0/snapshot_parse_exception.json",
+    "artifacts/v2/stage0/snapshot_validation.json",
+    "artifacts/v2/stage0/snapshot_verification.json",
+    "artifacts/v2/stage0/stage0_verdict-before-snapshot.json",
+    "artifacts/v2/stage0/stage0_verdict.json",
+    "docs/BIKE_V2_MASTER_IMPLEMENTATION_PLAN.md",
+    "docs/HANDOFF.md",
+    "docs/PHASE2_CONTRACT_AMENDMENTS.md",
+    "docs/PROJECT_STATUS.md",
+    "docs/VERIFICATION_LOG.md",
+    "docs/adr/0007-known-id-recorded-endpoints.md",
+    "docs/adr/0008-stage0-source-snapshot-admission.md",
+    "scripts/stage0_snapshot.py",
+    "tests/test_stage0_snapshot.py"
+  ],
+  "scope_verification": "Compared 84 pre-edit files: 15 changed/new paths, zero removals, 75 unchanged. Existing source modules, scripts, tests, SQL, CI, source-byte budget and historical April/November evidence remained unchanged. Only the new diagnostic/test files add executable behavior.",
+  "scope": "ADR-0008 implementation, synthetic fixtures and one authorized cached-April attempt",
+  "branch": "stage/0-admission",
+  "head": "f8b86c7141642e7b3f51451bd76b1e5b291ab07b",
+  "stage0_decision": "BLOCKED",
+  "stage1_can_begin": false,
+  "tests": [
+    {
+      "command": ".venv-v2/Scripts/python.exe -B -m pytest tests/test_stage0_snapshot.py tests/test_stage0_followup.py tests/test_stage0_audit.py -q -p no:cacheprovider --tb=short",
+      "phase": "before real source",
+      "passed": 74,
+      "seconds": 3.01,
+      "exit_code": 0
+    },
+    {
+      "command": ".venv/Scripts/python.exe -B -m pytest -q -p no:cacheprovider --tb=short",
+      "phase": "before real source",
+      "passed": 87,
+      "seconds": 6.79,
+      "exit_code": 0
+    },
+    {
+      "command": ".venv-v2/Scripts/python.exe -B -m pytest tests/test_stage0_snapshot.py tests/test_stage0_followup.py tests/test_stage0_audit.py -q -p no:cacheprovider --tb=short",
+      "phase": "final after synthetic Windows-lock and evidence-scope corrections",
+      "passed": 77,
+      "seconds": 4.55,
+      "exit_code": 0
+    },
+    {
+      "command": ".venv/Scripts/python.exe -B -m pytest -q -p no:cacheprovider --tb=short",
+      "phase": "final",
+      "passed": 90,
+      "seconds": 8.62,
+      "exit_code": 0
+    }
+  ],
+  "new_snapshot_test_cases": 25,
+  "real_source_command": ".venv-v2/Scripts/python.exe -B -m scripts.stage0_snapshot --execute-approved-cached-april",
+  "real_source_exit_code": 1,
+  "real_source_attempts": 1,
+  "real_source_retries": 0,
+  "real_source_evidence": "snapshot_verification.json",
+  "private_evidence": "data/v2/stage0/snapshot-20261020T144651",
+  "root_cause": "Windows denied atomic replacement of the live exception receipt after the authoritative row budget had already persisted the next reservation.",
+  "root_cause_evidence": "Synthetic test held the receipt open for reading and reproduced WinError 5 at the same replacement. The precise process holding the real file was not instrumented.",
+  "correction": "parse_budget.json is the only live reservation authority; no per-batch receipt replacement. The receipt is reconciled at closure. A locked authoritative budget still fails closed before additional decoding; do not hold it open during a future scan.",
+  "code_status": "Implemented and synthetic tests PASS; corrected code has not been rerun on real source.",
+  "runner_code_sha256": "086e0bd5d9f7d6cf56c31b00f3ca984242fd526df5055cb3d09c4ccbcfbf1595",
+  "test_code_sha256": "d9011acb5b2f07ecf2a6658ca313a910ba723c0ca1687652f9060a7df3d55d8b",
+  "original_runtime_code_hash": "NOT_CAPTURED; future runner now pins its code before source processing",
+  "snapshot_report_sha256": "1323a5422cd24faa21a6285b2272fc564d27abc14a8d6966871cad5b2419d6f3",
+  "private_ledger_sha256": "c3cbf5bf944172f5a0d36c909931832bd17a51db2b12d9048c9ef625ff1275bb",
+  "closed_parse_budget_sha256": "fc3b9bc9c9059e7d21314f47ae8984ad76daf7b82bc22cd8d5f36d7824c86f53",
+  "budget": {
+    "general_limit_unchanged": 500000,
+    "check_specific_ceiling": 5000000,
+    "prior_reserved": 440001,
+    "additional_reserved": 238000,
+    "cumulative_reserved": 678001,
+    "real_rows_parsed": 237000,
+    "unconsumed_reserved_batch": 1000,
+    "remaining_under_ceiling": 4321999,
+    "exception_status": "CLOSED_NO_RETRY",
+    "remaining_is_processing_permission": false
+  },
+  "coverage": {
+    "expected_csv_members": 4,
+    "verified_member_eofs_this_attempt": 0,
+    "source_snapshot_complete": false,
+    "calendar_window_complete": "NOT_VERIFIED",
+    "historical_identity_validity": "NOT_VERIFIED",
+    "positive_real_source_baseline": "NOT_VERIFIED",
+    "eligible_origins": 0,
+    "candidate_origins": 7,
+    "rejected_history_cells_per_origin": 48,
+    "rejected_target_cells_per_origin": 48,
+    "rejection_reason": "SOURCE_SNAPSHOT_INCOMPLETE_FROM_INTERRUPTED_SCAN; not an observed station-data disqualification"
+  },
+  "quality": {
+    "basis": "Partial first-member unique rows only; not full-month estimates",
+    "unique_rows": 237000,
+    "exact_duplicates": 0,
+    "conflicting_duplicates": 0,
+    "malformed_rows": 0,
+    "missing_ride_ids": 0,
+    "departures": {
+      "unassigned": 121,
+      "denominator": 237000,
+      "rate": 0.000510548523206751,
+      "selected_raw_id": 596,
+      "other_raw_id": 236283
+    },
+    "arrivals": {
+      "unassigned": 37,
+      "denominator": 237000,
+      "rate": 0.00015611814345991562,
+      "selected_raw_id": 3774,
+      "other_raw_id": 233189
+    },
+    "private_time_type_category_groups": 2341,
+    "private_unassigned_ledger_records": 158,
+    "private_ledger_row_reconciliation": "PASS_FOR_PROCESSED_PREFIX_ONLY"
+  },
+  "resources": {
+    "runtime_seconds": 70.61660109995864,
+    "peak_rss_bytes": 68804608,
+    "peak_additional_disk_bytes": 33955701,
+    "minimum_free_disk_bytes": 136786157568,
+    "hard_limits_breached": false,
+    "scope": "Interrupted prefix only; no complete-member throughput or backfill adequacy claim"
+  },
+  "real_future_mutation_proof": "NOT_VERIFIED_NO_ELIGIBLE_ORIGIN; initial null-path equality annotated, not a positive proof",
+  "source_download_bytes": 0,
+  "models_trained": 0,
+  "postgresql_writes": 0,
+  "dependencies_changed": false,
+  "preservation": {
+    "production_probe_changed": false,
+    "prior_verdict": "stage0_verdict-before-snapshot.json",
+    "prior_April_and_November_evidence": "RETAINED_WITH_ORIGINAL_SCOPE",
+    "private_SQLite_and_detail_outputs": "RETAINED_IGNORED_NOT_FOR_PUBLICATION"
+  },
+  "remaining_conditions": [
+    "A separately authorized retry is required; no retry performed.",
+    "A complete snapshot and at least one positive both-direction 24-lead diagnostic remain unverified.",
+    "Historical validity, contributing-source coverage and production complete-window baseline remain full-PASS/pre-modeling requirements.",
+    "Unresolved owner approval entries for ADR-0001..0004 must be checked explicitly; this diagnostic authorization does not accept them."
+  ],
+  "next_approval": "Authorize one separately identified cached-April retry after the tested Windows receipt fix, using new receipt/report names, preserving the failed run and 678001 cumulative reservations, under the same total 5000000 ceiling and all original resource/no-download/no-Stage-1 restrictions."
+}

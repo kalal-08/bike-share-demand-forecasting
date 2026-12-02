@@ -1,0 +1,34 @@
+{
+  "starting_commit": "f8b86c7",
+  "baseline_tests": "24 accepted by owner; not rerun",
+  "focused_tests": {
+    "command": [
+      ".venv/Scripts/python.exe",
+      "-m",
+      "pytest",
+      "tests/test_stage0_followup.py",
+      "-q"
+    ],
+    "exit_code": 0,
+    "output": "followup_test_result.txt",
+    "seconds": 0.9163491000072099
+  },
+  "commands_executed": [
+    "git status --short --branch",
+    "git log -1 --oneline",
+    "wsl --list --quiet",
+    "python -m scripts.stage0_followup --source-probe",
+    "python -m scripts.stage0_followup --source-probe --early-members",
+    "python -m scripts.stage0_followup --spike",
+    "pip install --dry-run --ignore-installed --only-binary=:all: (full target flags in VERIFICATION_LOG.md)"
+  ],
+  "source_requests": {
+    "method": "ETag-pinned ranges after HEAD",
+    "new_bytes": 7173960,
+    "additional_attempts_per_archive": 2
+  },
+  "models_trained": 0,
+  "commit": "NOT_RUN",
+  "push": "NOT_RUN",
+  "linux_execution": "NOT_VERIFIED"
+}

@@ -1,0 +1,9 @@
+{
+  "private_evidence": "data\\v2\\stage0\\snapshot_final_retry-20261020T201543",
+  "run_id": "snapshot_final_retry-20261020T201543",
+  "runner_code_sha256": "ceaf7415f136891d294b858deb8baef94633053767e9ed9577d2a67ce3e7bd49",
+  "scope": "SOURCE_SNAPSHOT_ONLY",
+  "source_snapshot_complete": false,
+  "status": "RUNNING_NOT_COMPLETE",
+  "timestamp_helper_sha256": "95f99a8d124fcc26fbd215e735c6a8384726495e531d89581eaab1063acc651b"
+}

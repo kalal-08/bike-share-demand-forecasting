@@ -1,0 +1,12 @@
+{
+  "ceiling": 5000000,
+  "diagnostic_status": "BLOCKED",
+  "prior_reserved_rows": 440001,
+  "reserved_rows": 678001,
+  "receipt_reserved_rows_before_reconciliation": 677001,
+  "accounting_authority": "parse_budget.json",
+  "reconciliation_note": "The main budget durably reserved 678001 before the receipt replacement failed. Preserve all 238000 additional reservations, including the final unused batch; no refund or retry. The failed run parsed 237000 rows. This closure correction does not authorize another attempt.",
+  "run_id": "snapshot-20261020T144651",
+  "scope": "ADR-0008 single cached-April experiment",
+  "status": "CLOSED_NO_RETRY"
+}

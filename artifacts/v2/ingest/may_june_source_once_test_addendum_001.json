@@ -1,0 +1,10 @@
+{
+  "scope": "PREALLOCATION_GUARD_FIX_REGRESSION",
+  "authority": "Routine scoped fixes and tests within the existing May grant",
+  "charged_to_month": "2026-05",
+  "additional_reserved_seconds_without_refund": 300,
+  "total_synthetic_reserved_seconds": 900,
+  "may_total_seconds_unchanged": 14400,
+  "combined_total_seconds_unchanged": 36000,
+  "note": "Reallocate 300 remaining May seconds to testing; no resource expansion or refund."
+}

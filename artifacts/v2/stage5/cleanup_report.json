@@ -1,0 +1,11 @@
+{
+  "accepted_reader_after_cleanup": "PASS",
+  "allowlist": "C:\\Users\\BIT\\Documents\\Repo\\bike-share-project\\bike-share-demand-forecasting\\data\\v2\\stage5\\batch3_closeout_v1\\cleanup_allowlist.json",
+  "bytes_freed": 1630225.0,
+  "code_deleted": 0,
+  "directories_considered": 497,
+  "files_deleted": 1412,
+  "results": "C:\\Users\\BIT\\Documents\\Repo\\bike-share-project\\bike-share-demand-forecasting\\data\\v2\\stage5\\batch3_closeout_v1\\cleanup_results.json",
+  "retained": "All source data, event caches, accepted cases, grants, failed accounting and executed revisions.",
+  "status": "PASS"
+}

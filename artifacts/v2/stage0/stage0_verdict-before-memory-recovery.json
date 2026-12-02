@@ -1,0 +1,114 @@
+{
+  "stage": 0,
+  "date": "2026-10-21",
+  "decision": "BLOCKED",
+  "stage1_can_begin": false,
+  "modeling_can_begin": false,
+  "branch": "stage/0-admission",
+  "starting_followup_commit": "f8b86c7",
+  "historical_verdict": "stage0_verdict-before-final-verification.json; stage0_verdict-before-snapshot.json; stage0_verdict-before-admission-final.json",
+  "target_definition_version": "KNOWN_ID_RECORDED_ENDPOINTS_V1",
+  "diagnostic_scope": "SOURCE_SNAPSHOT_ONLY",
+  "source_time_policy_version": "NY_WALL_PROVISIONAL_V1",
+  "policy_basis": "OWNER_APPROVED_PROVISIONAL",
+  "provider_timezone_verified": false,
+  "approval": "ADR-0009: owner-authorized final cached-April verification, cumulative 8000000 rows/3600 seconds including prior debt; exact architectural directions reaffirmed. Stage 1 and Git mutations remain unauthorized.",
+  "gates": {
+    "v1_preservation_and_regression": {
+      "status": "PASS",
+      "evidence": "99 focused and 112 full-suite tests; protected V1 paths unchanged"
+    },
+    "candidate_months_and_representative_schema": {
+      "status": "PASS_REPRESENTATIVE_ONLY",
+      "evidence": "24 listed candidates in month_inventory.csv; existing manifests; one new member EOF/hash/CRC, not complete April"
+    },
+    "provisional_timestamp_and_uncertainty": {
+      "status": "PASS_STAGE0_PROBE",
+      "evidence": "ADRs 0006/0007; authentic November/March evidence retained; focused synthetic DST/missingness/NULL/leakage tests",
+      "provider_timezone_verified": false
+    },
+    "cached_april_snapshot": {
+      "status": "BLOCKED",
+      "verified_members_best_observed": 2,
+      "expected_members": 4,
+      "evidence": "snapshot_final_verification.json / snapshot_final_retry_verification.json; both private memory stops; no complete snapshot"
+    },
+    "positive_snapshot_baseline": {
+      "status": "BLOCKED_INCOMPLETE_SOURCE",
+      "eligible_origins": 0,
+      "candidate_origins": 7,
+      "eligible_prediction_label_pairs": 0,
+      "potential_prediction_label_pairs": 336,
+      "evidence": "Second-attempt private derived diagnostic hash 03753d3dc8e40cdd979319b7bfd0d836100d1e4917e7a890ba9463643c932382; 672 NULL grid cells; each origin/direction excludes 24 history and 24 target cells"
+    },
+    "production_complete_window_baseline": {
+      "status": "BLOCKED",
+      "evidence": "No eligible production-origin labels or forecasts; identity/calendar coverage unverified"
+    },
+    "historical_station_validity": {
+      "status": "NOT_VERIFIED",
+      "evidence": "final_metadata_review.md; no qualifying time-valid record established",
+      "required_for": "Full PASS and affected Stage 3/4 production admission"
+    },
+    "calendar_partition_coverage": {
+      "status": "NOT_VERIFIED",
+      "evidence": "final_metadata_review.md; no established archive assignment or cross-month coverage",
+      "required_for": "Full PASS and affected Stage 3/4 production admission"
+    },
+    "sample_cohort_and_local_strategy": {
+      "status": "RETAINED_SAMPLE_EVIDENCE_ONLY",
+      "evidence": "followup_spike.json; runtime_memory_disk_benchmark.json; 20 provisional training-only November candidates, not frozen full-history cohort"
+    },
+    "resource_guards": {
+      "status": "PASS_BOUNDED_INTERRUPTED_RUN_ONLY",
+      "evidence": "snapshot_retry_verification.json; no resource ceiling breached; not complete monthly/backfill benchmark"
+    },
+    "artifact_specific_rights": {
+      "status": "RETAINED_WITH_RELEASE_RESTRICTIONS",
+      "evidence": "cost_and_rights.md; raw data private; public packs require rights review"
+    },
+    "remaining_owner_decisions": {
+      "status": "ACCEPTED_EXACT_DIRECTIONS",
+      "evidence": "ADR-0009 and canonical R2; benchmarks/rights/release not implied"
+    },
+    "exhaustive_history_cohort_linux_and_release": {
+      "status": "NOT_VERIFIED_LATER_STAGE_GATES",
+      "evidence": "Exhaustive integrity, full-history cohort, actual Linux execution, hosting/tile accounts and release retain approved later gates"
+    },
+    "budget_writer_correction": {
+      "status": "PASS_TESTS_AND_REAL_PREFIX_ONLY",
+      "evidence": "99 focused /112 full-suite before last attempt; real reservations advanced from 1906001 to 4067001 without observed Windows replacement denial",
+      "real_source_rerun": "TWO_RESOURCE_STOPPED_ATTEMPTS_NOT_COMPLETE",
+      "exact_original_external_denial_cause": "NOT_VERIFIED"
+    },
+    "local_resources": {
+      "status": "BLOCKED_UNSTABLE_AVAILABLE_HOST_RAM",
+      "evidence": "Resource stops at 41586688 and 16031744 available bytes; worker RSS below 128 MiB cap. Guards stopped correctly, complete-run feasibility not proved."
+    }
+  },
+  "parsed_rows_reserved": 4067001,
+  "general_parse_limit": 500000,
+  "check_specific_ceiling": 8000000,
+  "check_specific_exception_status": "CLOSED_BOTH_FINAL_ATTEMPTS_NO_THIRD_AUTHORIZED",
+  "source_budget_unchanged": true,
+  "remaining_stage0_blockers": [
+    "Both permitted final-check attempts stopped on host available-RAM reserve. Stable memory headroom and separately authorized additional experiment are required; remaining budget alone is not permission.",
+    "Complete four-member integrity/row/endpoint reconciliation and a positive all-lead/both-direction snapshot baseline remain unproved. Exact interrupted parsed counts are NOT_VERIFIED, not equated with reservations.",
+    "Full PASS additionally requires authentic historical station validity, contributing-source/calendar coverage and a positive production-target baseline."
+  ],
+  "next_single_action": "Stop source processing. Owner stabilizes host memory and explicitly authorizes a further bounded experiment only after remaining budgets are rechecked. Do not terminate user apps, weaken guards, reopen outputs or infer resumability. Stage 1 remains unauthorized.",
+  "latest_evidence": "admission_final_execution.md; admission_final_validation.json; both snapshot_final* terminal closures, preserved headers/private resource stops; final_metadata_review.md; ADR-0009",
+  "stage1_authorization": "NOT_GRANTED",
+  "runtime_authoritative_reserved_rows": 4067001,
+  "remaining_under_check_ceiling": 3932999,
+  "remaining_budget_is_authorization": false,
+  "stage1_admission_requirements_satisfied": false,
+  "real_source_rows_this_task": null,
+  "real_source_rows_exact_status": "NOT_VERIFIED_PROCESS_TERMINATED",
+  "new_row_reservations_this_authorization": 2161000,
+  "final_authorization_attempts_used": 2,
+  "final_authorization_attempts_remaining": 0,
+  "accounted_processing_seconds": 1392.537214400014,
+  "remaining_processing_seconds": 2207.462785599986,
+  "second_attempt_authorized_but_not_started": false
+}

@@ -1,0 +1,18 @@
+{
+  "accepted_interface": {
+    "bytes": 2684,
+    "path": "C:\\Users\\BIT\\Documents\\Repo\\bike-share-project\\bike-share-demand-forecasting\\data\\v2\\stage6\\batch3_grid_v1\\accepted_interface_v2\\manifest.json",
+    "sha256": "986be3f99381e30444d6723f4717933c32ef0d487b312fe600e555b8a93f1793"
+  },
+  "cases": 18,
+  "forecast_only_planning": true,
+  "frozen_before_new_evaluation": true,
+  "policies": 54,
+  "scientific_acceptance": {
+    "bytes": 906,
+    "path": "C:\\Users\\BIT\\Documents\\Repo\\bike-share-project\\bike-share-demand-forecasting\\data\\v2\\stage6\\batch3_grid_v1\\scientific_acceptance_v2.json",
+    "sha256": "067a5578e06e845adb6fafc3c28d309a4464e58e9329db75f72a2e262cb44bb5"
+  },
+  "stage7": "NOT_STARTED",
+  "status": "PASS"
+}

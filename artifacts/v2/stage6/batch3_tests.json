@@ -1,0 +1,16 @@
+{
+  "command": ".venv-v2/Scripts/python.exe -B -m pytest tests/v2/test_stage6_catalog.py tests/v2/test_simulation_cleanup.py -q -p no:cacheprovider --tb=short",
+  "coverage": [
+    "directional node reconciliation and nullable rates",
+    "quiet-node preservation",
+    "unknown outcomes fail closed",
+    "normal reader admission/configuration lineage and tampering",
+    "Stage5/6 cleanup ownership/protected dependencies/reparse handling",
+    "Immutable authentication proof survives subsequent live-journal updates; repeated publication refused"
+  ],
+  "passed": 9,
+  "prior_regressions": "Batch1 49 tests and Batch2 focused evidence retained; unchanged suites not rerun.",
+  "pytest_seconds": 3.26,
+  "red_green": "Observed failures for missing catalog module, Stage6 cleanup ownership, admission and configuration fields before implementation.",
+  "status": "PASS"
+}

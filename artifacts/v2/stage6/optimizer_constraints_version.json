@@ -1,0 +1,31 @@
+{
+  "budgets": [
+    5,
+    10
+  ],
+  "capacities": "SYNTHETIC_20",
+  "costs": "SYNTHETIC_EDGE_COST_1",
+  "feasibility": "INSTANTANEOUS_TRANSFER_NOT_TRUCK_ROUTING",
+  "graph": "COMPLETE_DIRECTED_THREE_ID_GRAPH",
+  "owner_policy_receipt": {
+    "bytes": 1187,
+    "path": "C:\\Users\\BIT\\Documents\\Repo\\bike-share-project\\bike-share-demand-forecasting\\artifacts\\v2\\stage6\\policy_decision_receipt.json",
+    "sha256": "8d96d0a1d0daeb501163ec3c95f040bedeba49cc06d998372742a082aa1aebf6"
+  },
+  "seed": 42,
+  "solver_limit_seconds": 5,
+  "solver_version": "9.15.6755",
+  "stocks": [
+    6,
+    10,
+    14
+  ],
+  "tie_order": "RETURNS_FIRST",
+  "version": "C7_HOURLY_HALF_UP_V1",
+  "weights": {
+    "movement": 1,
+    "overflow": 100,
+    "shortage": 100
+  },
+  "workers": 1
+}

@@ -1,0 +1,21 @@
+{
+  "active_worker": false,
+  "all_counters_within_effective_grant": true,
+  "batch3": "NOT_STARTED",
+  "eligible_trips": 2372,
+  "full_stage6_pass": false,
+  "native_solves": 3,
+  "offered_events_per_policy": 2400,
+  "policies": 3,
+  "prior_accepted_manifests_unchanged": true,
+  "replays": 3,
+  "row_amendment_preserved": true,
+  "scoped_rows": 2378,
+  "source_auth_proof_anchored": true,
+  "source_extractions": 1,
+  "source_rows": 4993137,
+  "source_rows_at_plan_freeze": 0,
+  "stage7": "NOT_STARTED",
+  "status": "PASS_JULY_PILOT_CLOSURE_CONSISTENCY",
+  "verification": "Metadata/receipt/pin/lineage consistency only; no additional source reads/solves/replays/tests."
+}

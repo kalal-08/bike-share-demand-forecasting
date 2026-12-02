@@ -1,0 +1,803 @@
+{
+  "date": "2026-10-21",
+  "scope": "ADR-0009 final bounded Stage 0 verification",
+  "state": "COMPLETED_SOURCE_SNAPSHOT_VERIFICATION_CONDITIONAL_ADMISSION",
+  "stage0_decision": "CONDITIONAL_PASS",
+  "stage1_authorization": "NOT_GRANTED",
+  "branch": "stage/0-admission",
+  "head": "f8b86c7141642e7b3f51451bd76b1e5b291ab07b",
+  "strategy": "Fresh isolated scan of existing pinned April ZIP, not unverified checkpoint continuation",
+  "source_command": ".venv-v2/Scripts/python.exe -B -m scripts.stage0_snapshot --execute-approved-stage0-memory-recovery",
+  "process_session_id": null,
+  "authorization": {
+    "cumulative_reserved_row_ceiling": 8000000,
+    "cumulative_processing_seconds": 3600,
+    "prior_reserved_rows": 1906001,
+    "prior_processing_seconds": 529.048914300045,
+    "general_limit_unchanged": 500000,
+    "max_attempts": 2,
+    "automatic_restart": false,
+    "original_max_rss_bytes": 2147483648,
+    "actual_run_max_rss_bytes": 134217728,
+    "min_available_ram_bytes": 67108864,
+    "cumulative_additional_disk_limit_bytes": 2147483648,
+    "min_free_disk_bytes": 10737418240,
+    "attempts_used": 2,
+    "attempts_remaining": 0,
+    "prior_reserved_rows_for_second_attempt": 3894001,
+    "prior_accounted_processing_seconds_for_second_attempt": 1362.1979679000797
+  },
+  "tests": [
+    {
+      "phase": "RED preflight receipt-activation regression",
+      "command": ".venv-v2/Scripts/python.exe -B -m pytest tests/test_stage0_snapshot.py -k failed_preflight -q -p no:cacheprovider --tb=short",
+      "failed": 2,
+      "deselected": 44,
+      "exit_code": 1
+    },
+    {
+      "phase": "GREEN before real-source execution",
+      "command": ".venv-v2/Scripts/python.exe -B -m pytest tests/test_stage0_snapshot.py tests/test_stage0_followup.py tests/test_stage0_audit.py -q -p no:cacheprovider --tb=short",
+      "passed": 98,
+      "seconds": 8.3,
+      "exit_code": 0
+    },
+    {
+      "phase": "Full regression before real-source execution",
+      "command": ".venv/Scripts/python.exe -B -m pytest -q -p no:cacheprovider --tb=short",
+      "passed": 111,
+      "seconds": 11.45,
+      "exit_code": 0
+    },
+    {
+      "phase": "RED final retry opt-in and three-prior-run accounting",
+      "command": ".venv-v2/Scripts/python.exe -B -m pytest tests/test_stage0_snapshot.py -k explicit_retry -q -p no:cacheprovider --tb=short",
+      "failed": 1,
+      "passed": 2,
+      "deselected": 44,
+      "exit_code": 1
+    },
+    {
+      "phase": "GREEN before second source attempt",
+      "command": ".venv-v2/Scripts/python.exe -B -m pytest tests/test_stage0_snapshot.py tests/test_stage0_followup.py tests/test_stage0_audit.py -q -p no:cacheprovider --tb=short",
+      "passed": 99,
+      "seconds": 9.37,
+      "exit_code": 0
+    },
+    {
+      "phase": "Full regression before second source attempt",
+      "command": ".venv/Scripts/python.exe -B -m pytest -q -p no:cacheprovider --tb=short",
+      "passed": 112,
+      "seconds": 13.42,
+      "exit_code": 0
+    },
+    {
+      "phase": "FINAL after source attempts",
+      "command": ".venv-v2/Scripts/python.exe -B -m pytest tests/test_stage0_snapshot.py tests/test_stage0_followup.py tests/test_stage0_audit.py -q -p no:cacheprovider --tb=short",
+      "passed": 99,
+      "seconds": 8.59,
+      "exit_code": 0
+    },
+    {
+      "phase": "FINAL full V1 and Stage0 regression after source attempts",
+      "command": ".venv/Scripts/python.exe -B -m pytest -q -p no:cacheprovider --tb=short",
+      "passed": 112,
+      "seconds": 11.37,
+      "exit_code": 0
+    },
+    {
+      "phase": "RED memory-recovery explicit opt-in",
+      "command": ".venv-v2/Scripts/python.exe -B -m pytest tests/test_stage0_snapshot.py -k explicit_retry -q -p no:cacheprovider --tb=short",
+      "failed": 1,
+      "passed": 3,
+      "deselected": 44,
+      "exit_code": 1
+    },
+    {
+      "phase": "GREEN before memory-recovery source run",
+      "command": ".venv-v2/Scripts/python.exe -B -m pytest tests/test_stage0_snapshot.py tests/test_stage0_followup.py tests/test_stage0_audit.py -q -p no:cacheprovider --tb=short",
+      "passed": 100,
+      "seconds": 8.44,
+      "exit_code": 0
+    },
+    {
+      "phase": "Full regression before memory-recovery source run",
+      "command": ".venv/Scripts/python.exe -B -m pytest -q -p no:cacheprovider --tb=short",
+      "passed": 113,
+      "seconds": 11.31,
+      "exit_code": 0
+    },
+    {
+      "phase": "FINAL after complete source snapshot",
+      "command": ".venv-v2/Scripts/python.exe -B -m pytest tests/test_stage0_snapshot.py tests/test_stage0_followup.py tests/test_stage0_audit.py -q -p no:cacheprovider --tb=short",
+      "passed": 100,
+      "seconds": 8.43,
+      "exit_code": 0
+    },
+    {
+      "phase": "FINAL full V1 and Stage0 regression after complete snapshot",
+      "command": ".venv/Scripts/python.exe -B -m pytest -q -p no:cacheprovider --tb=short",
+      "passed": 113,
+      "seconds": 10.53,
+      "exit_code": 0
+    }
+  ],
+  "preflight": {
+    "same_directory_disposable_budget_writer": "PASS",
+    "seconds": 0.03886259999126196,
+    "available_ram_bytes": 216584192,
+    "free_disk_bytes": 140005937152,
+    "dependency_check": "No broken requirements found.",
+    "existing_live_source_writer_before_start": false,
+    "source_archive_rehash": "PERFORMED_WITHIN_COUNTED_WORKER_NOT_EXTRA_READ"
+  },
+  "production_contracts_unchanged": [
+    "KNOWN_ID_RECORDED_ENDPOINTS_V1",
+    "NY_WALL_PROVISIONAL_V1",
+    "OWNER_APPROVED_PROVISIONAL"
+  ],
+  "provider_timezone_verified": false,
+  "architecture_direction_acceptance": "ADR-0009; exact choices accepted, benchmarks and release not implied",
+  "production_identity_and_calendar_coverage": "NOT_VERIFIED; existing bounded final_metadata_review.md reused; no continuous-operation gate added",
+  "new_download_bytes": 0,
+  "models_trained": 0,
+  "postgresql_writes": 0,
+  "dependency_changes": false,
+  "git_mutations": false,
+  "preservation_checkpoint_files": 118,
+  "source_result": "PASS_SOURCE_SNAPSHOT_ONLY",
+  "completion_claim": false,
+  "first_final_attempt": {
+    "private_evidence": "data\\v2\\stage0\\snapshot_final-20261020T195514",
+    "run_id": "snapshot_final-20261020T195514",
+    "runner_code_sha256": "d7dd5954848b970a8fff451412cd48ee133680fe1da67aa06c09f0f157d4c8a7",
+    "scope": "SOURCE_SNAPSHOT_ONLY",
+    "source_snapshot_complete": false,
+    "status": "BLOCKED_RESOURCE_GUARD_TERMINATION",
+    "timestamp_helper_sha256": "95f99a8d124fcc26fbd215e735c6a8384726495e531d89581eaab1063acc651b",
+    "diagnostic_status": "BLOCKED",
+    "error": {
+      "type": "LimitExceeded",
+      "reason": "available RAM reserve",
+      "evidence": "private resource_stop.json; tool session 54311 terminal, no Python worker remains",
+      "tool_reported_exit_code": 1
+    },
+    "resources": {
+      "minimum_available_ram_bytes": 41586688,
+      "minimum_free_disk_bytes": 139766071296,
+      "peak_additional_disk_bytes": 229750661,
+      "peak_rss_bytes": 73039872,
+      "reason": "available RAM reserve",
+      "rss_includes_processing_children": true,
+      "runtime_seconds": 832.1490536000347,
+      "source_snapshot_complete": false,
+      "status": "BLOCKED",
+      "accounted_processing_seconds": 833.1490536000347,
+      "shutdown_accounting_margin_seconds": 1
+    },
+    "cumulative_reserved_rows": 3894001,
+    "prior_reserved_rows": 1906001,
+    "parsed_rows": null,
+    "parsed_rows_status": "NOT_VERIFIED_EXACT_PROCESS_TERMINATED; reservations are not parsed counts",
+    "calendar_window_complete": "NOT_VERIFIED",
+    "eligible_origins": 0,
+    "origin_evaluation": "NOT_RUN_INTERRUPTED_SOURCE",
+    "stdout_verified_member_eofs": [
+      {
+        "member": "202604-citibike-tripdata-part1.csv",
+        "parsed_rows": 965093
+      },
+      {
+        "member": "202604-citibike-tripdata-part2.csv",
+        "parsed_rows": 965093
+      }
+    ],
+    "stdout_verified_member_eofs_basis": "Pinned worker emitted member_complete only after EOF, SHA-256 and byte-count validation; final worker report was interrupted",
+    "unverified_members": [
+      "202604-citibike-tripdata-part3.csv",
+      "202604-citibike-tripdata-part4.csv"
+    ],
+    "production_complete_window_proof": "NOT_VERIFIED",
+    "closure_note": "Interrupted header and private SQLite/journal/resource-stop files retained. No partial ledger recovery or completeness claim; all reserved rows remain charged."
+  },
+  "second_attempt_preflight": {
+    "owner_response": "check now",
+    "available_ram_bytes": 1262444544,
+    "min_start_available_ram_bytes": 536870912,
+    "free_disk_bytes": 139715248128,
+    "existing_python_workers": 0,
+    "passed": true
+  },
+  "source_exit_codes": [
+    1,
+    1
+  ],
+  "second_final_attempt": {
+    "private_evidence": "data\\v2\\stage0\\snapshot_final_retry-20261020T201543",
+    "run_id": "snapshot_final_retry-20261020T201543",
+    "runner_code_sha256": "ceaf7415f136891d294b858deb8baef94633053767e9ed9577d2a67ce3e7bd49",
+    "scope": "SOURCE_SNAPSHOT_ONLY",
+    "source_snapshot_complete": false,
+    "status": "BLOCKED_RESOURCE_GUARD_TERMINATION",
+    "timestamp_helper_sha256": "95f99a8d124fcc26fbd215e735c6a8384726495e531d89581eaab1063acc651b",
+    "diagnostic_status": "BLOCKED",
+    "error": {
+      "type": "LimitExceeded",
+      "reason": "available RAM reserve",
+      "evidence": "Private resource_stop.json; session 57236 is terminal; no Python worker remains",
+      "tool_reported_exit_code": 1
+    },
+    "resources": {
+      "minimum_available_ram_bytes": 16031744,
+      "minimum_free_disk_bytes": 139688161280,
+      "peak_additional_disk_bytes": 25907772,
+      "peak_rss_bytes": 58896384,
+      "reason": "available RAM reserve",
+      "rss_includes_processing_children": true,
+      "runtime_seconds": 28.339246499934234,
+      "source_snapshot_complete": false,
+      "status": "BLOCKED",
+      "accounted_processing_seconds": 30.339246499934234,
+      "shutdown_accounting_margin_seconds": 1,
+      "derived_reconciliation_charged_seconds": 1,
+      "derived_reconciliation_observed_seconds": 0.09211339999455959
+    },
+    "cumulative_reserved_rows": 4067001,
+    "prior_reserved_rows": 3894001,
+    "parsed_rows": null,
+    "parsed_rows_status": "NOT_VERIFIED_EXACT_PROCESS_TERMINATED; reservations are not parsed rows",
+    "calendar_window_complete": "NOT_VERIFIED",
+    "historical_identity_validity": "NOT_VERIFIED",
+    "production_complete_window_proof": "NOT_VERIFIED",
+    "provider_timezone_verified": false,
+    "eligible_origins": 0,
+    "origin_evaluation": "PARTIAL_SOURCE_ALL_SEVEN_EXCLUDED",
+    "origins": [
+      {
+        "origin_utc": "2026-04-15T04:00:00+00:00",
+        "eligible": false,
+        "history_exclusions_by_direction": {
+          "departures": 24,
+          "arrivals": 24
+        },
+        "target_exclusions_by_direction": {
+          "departures": 24,
+          "arrivals": 24
+        },
+        "reason": "SOURCE_SNAPSHOT_INCOMPLETE_AFTER_HOST_MEMORY_GUARD"
+      },
+      {
+        "origin_utc": "2026-04-16T04:00:00+00:00",
+        "eligible": false,
+        "history_exclusions_by_direction": {
+          "departures": 24,
+          "arrivals": 24
+        },
+        "target_exclusions_by_direction": {
+          "departures": 24,
+          "arrivals": 24
+        },
+        "reason": "SOURCE_SNAPSHOT_INCOMPLETE_AFTER_HOST_MEMORY_GUARD"
+      },
+      {
+        "origin_utc": "2026-04-17T04:00:00+00:00",
+        "eligible": false,
+        "history_exclusions_by_direction": {
+          "departures": 24,
+          "arrivals": 24
+        },
+        "target_exclusions_by_direction": {
+          "departures": 24,
+          "arrivals": 24
+        },
+        "reason": "SOURCE_SNAPSHOT_INCOMPLETE_AFTER_HOST_MEMORY_GUARD"
+      },
+      {
+        "origin_utc": "2026-04-18T04:00:00+00:00",
+        "eligible": false,
+        "history_exclusions_by_direction": {
+          "departures": 24,
+          "arrivals": 24
+        },
+        "target_exclusions_by_direction": {
+          "departures": 24,
+          "arrivals": 24
+        },
+        "reason": "SOURCE_SNAPSHOT_INCOMPLETE_AFTER_HOST_MEMORY_GUARD"
+      },
+      {
+        "origin_utc": "2026-04-19T04:00:00+00:00",
+        "eligible": false,
+        "history_exclusions_by_direction": {
+          "departures": 24,
+          "arrivals": 24
+        },
+        "target_exclusions_by_direction": {
+          "departures": 24,
+          "arrivals": 24
+        },
+        "reason": "SOURCE_SNAPSHOT_INCOMPLETE_AFTER_HOST_MEMORY_GUARD"
+      },
+      {
+        "origin_utc": "2026-04-20T04:00:00+00:00",
+        "eligible": false,
+        "history_exclusions_by_direction": {
+          "departures": 24,
+          "arrivals": 24
+        },
+        "target_exclusions_by_direction": {
+          "departures": 24,
+          "arrivals": 24
+        },
+        "reason": "SOURCE_SNAPSHOT_INCOMPLETE_AFTER_HOST_MEMORY_GUARD"
+      },
+      {
+        "origin_utc": "2026-04-21T04:00:00+00:00",
+        "eligible": false,
+        "history_exclusions_by_direction": {
+          "departures": 24,
+          "arrivals": 24
+        },
+        "target_exclusions_by_direction": {
+          "departures": 24,
+          "arrivals": 24
+        },
+        "reason": "SOURCE_SNAPSHOT_INCOMPLETE_AFTER_HOST_MEMORY_GUARD"
+      }
+    ],
+    "diagnostic_grid_cells": 672,
+    "diagnostic_non_null_counts": 0,
+    "production_non_null_counts": 0,
+    "eligible_prediction_label_pairs": 0,
+    "potential_prediction_label_pairs": 336,
+    "future_label_mutation_invariant": null,
+    "future_label_mutation_status": "NOT_VERIFIED_NO_ELIGIBLE_ORIGIN",
+    "derived_diagnostic_sha256": "03753d3dc8e40cdd979319b7bfd0d836100d1e4917e7a890ba9463643c932382",
+    "stdout_verified_member_eofs": [],
+    "closure_note": "Private derived diagnostic, SQLite/journal and resource stop retained. All partial counts remain NULL. Exact duplicate/endpoint reconciliation unavailable after termination; no complete-window claim. All reservations charged; no third attempt authorized."
+  },
+  "final_source_accounting": {
+    "reserved_rows": 7931001,
+    "general_limit": 500000,
+    "check_specific_ceiling": 8000000,
+    "remaining_row_budget": 68999,
+    "latest_reserved_rows": 3864000,
+    "latest_parsed_rows": 3860371,
+    "latest_unused_reservations_charged": 3629,
+    "accounted_processing_seconds": 2354.0145677999826,
+    "remaining_processing_seconds": 1245.9854322000174,
+    "source_worker_cumulative_seconds": 2352.0145677999826,
+    "independent_verification_charged_seconds": 2,
+    "independent_verification_observed_seconds": 1.0963281999574974,
+    "source_output_cumulative_disk_bound_bytes": 875727190,
+    "closure_artifact_allowance_bytes": 1048576,
+    "remaining_attempts": 0,
+    "remaining_budget_is_permission": false
+  },
+  "origin_rejections": [],
+  "final_derived_check": {
+    "status": "PASS_INDEPENDENT_SOURCE_SNAPSHOT_RECONCILIATION",
+    "scope": "SOURCE_SNAPSHOT_ONLY",
+    "members_verified": 4,
+    "parsed_rows": 3860371,
+    "unique_rows": 3860371,
+    "grid_cells": 672,
+    "production_non_null_counts": 0,
+    "eligible_origins": 7,
+    "eligible_prediction_label_pairs": 336,
+    "future_mutated_label_cells": 336,
+    "origin_matrix": [
+      {
+        "origin_utc": "2026-04-15T04:00:00+00:00",
+        "eligible": true,
+        "prediction_label_pairs": 48,
+        "rejections": 0
+      },
+      {
+        "origin_utc": "2026-04-16T04:00:00+00:00",
+        "eligible": true,
+        "prediction_label_pairs": 48,
+        "rejections": 0
+      },
+      {
+        "origin_utc": "2026-04-17T04:00:00+00:00",
+        "eligible": true,
+        "prediction_label_pairs": 48,
+        "rejections": 0
+      },
+      {
+        "origin_utc": "2026-04-18T04:00:00+00:00",
+        "eligible": true,
+        "prediction_label_pairs": 48,
+        "rejections": 0
+      },
+      {
+        "origin_utc": "2026-04-19T04:00:00+00:00",
+        "eligible": true,
+        "prediction_label_pairs": 48,
+        "rejections": 0
+      },
+      {
+        "origin_utc": "2026-04-20T04:00:00+00:00",
+        "eligible": true,
+        "prediction_label_pairs": 48,
+        "rejections": 0
+      },
+      {
+        "origin_utc": "2026-04-21T04:00:00+00:00",
+        "eligible": true,
+        "prediction_label_pairs": 48,
+        "rejections": 0
+      }
+    ],
+    "endpoint_categories": {
+      "arrivals": {
+        "other_raw_id": 3841899,
+        "quarantined": 0,
+        "selected_raw_id": 7974,
+        "source_endpoints": 3860371,
+        "unassigned": 10498
+      },
+      "departures": {
+        "other_raw_id": 3850504,
+        "quarantined": 0,
+        "selected_raw_id": 7928,
+        "source_endpoints": 3860371,
+        "unassigned": 1939
+      }
+    },
+    "quality_ledger_counts": {
+      "SELECTED_RAW_ID": 15902,
+      "UNASSIGNED": 12437
+    },
+    "quality_ledger_timestamp_status_counts": [
+      {
+        "direction": "arrivals",
+        "status": "UNAMBIGUOUS",
+        "count": 18472
+      },
+      {
+        "direction": "departures",
+        "status": "UNAMBIGUOUS",
+        "count": 9867
+      }
+    ],
+    "source_csv_rows_reparsed": 0,
+    "historical_identity": "NOT_VERIFIED",
+    "calendar_coverage": "NOT_VERIFIED",
+    "runtime_seconds": 1.0963281999574974,
+    "resources": {
+      "runtime_seconds": 0.7958532000193372,
+      "peak_rss_bytes": 38670336,
+      "peak_additional_disk_bytes": 437246528,
+      "minimum_free_disk_bytes": 139341516800,
+      "minimum_available_ram_bytes": 14576078848,
+      "rss_includes_processing_children": true
+    },
+    "source_report_sha256": "1f4daa8d24def8ebabcd1d78ae455249ba24c9246f0e541dca005834cda66e10"
+  },
+  "code_hashes": {
+    "runner_sha256": "6be5b2adf0e8a1aa363952d488407b1667ab7b0c444a6ebeb539884b2c469130",
+    "tests_sha256": "d687ea607296c1f9e34287c7c28dee37757fdb56ed902f963e8ffb58dcb80775",
+    "unchanged_production_probe_sha256": "95f99a8d124fcc26fbd215e735c6a8384726495e531d89581eaab1063acc651b",
+    "execution_source_hash_matches_current": true
+  },
+  "preservation": {
+    "v1_protected_paths_unchanged": true,
+    "original_stage0_audit_unchanged": true,
+    "production_target_probe_unchanged": true,
+    "source_byte_budget_unchanged": true,
+    "prior_failed_reports_unchanged": true,
+    "no_refunds": true,
+    "no_raw_data_published": true,
+    "no_git_mutations": true
+  },
+  "independent_review": {
+    "status": "COMPLETED_NO_CRITICAL_IMPORTANT_OR_ACTIONABLE_MINOR_FINDINGS",
+    "reviewer": "memory_recovery_gate_review",
+    "scope": "Read-only inspection of current runner/tests, immutable source proof, accounting, ADRs and conditional admission.",
+    "findings": [],
+    "reviewer_checks": [
+      "Fresh runner/helper/test/source-report hashes match recorded execution evidence.",
+      "Five closed receipts; cumulative reservations, processing and disk bounds reconcile.",
+      "ADR-0008 conditional admission supported; full production PASS unsupported; Stage 1 unauthorized."
+    ],
+    "declined_to_judge": [
+      "No independent source, SQL or test rerun by reviewer.",
+      "Historical identity, calendar completeness, production baseline, full-history resources, Linux execution and release clearance remain unverified.",
+      "Git/process preservation and final checksum-index checks performed by main thread, not reviewer."
+    ],
+    "main_thread_rulings": [
+      "Accepted: independent read-only source reconciliation and 100 focused / 113 full-suite post-source tests are recorded above.",
+      "Accepted limits: no production/release claims are made; unresolved conditions retain approved later gates.",
+      "No further source execution or architecture amendment is justified."
+    ],
+    "previous_review_preserved_in": "admission_final_execution.md; prior goal checkpoint"
+  },
+  "files_changed": {
+    "checkpoint_files": 126,
+    "current_files": 129,
+    "modified": [
+      "artifacts/v2/stage0/admission_final_execution.md",
+      "artifacts/v2/stage0/admission_final_validation.json",
+      "artifacts/v2/stage0/artifact_hashes.json",
+      "artifacts/v2/stage0/month_inventory.csv",
+      "artifacts/v2/stage0/month_inventory.json",
+      "artifacts/v2/stage0/parse_budget.json",
+      "artifacts/v2/stage0/runtime_memory_disk_benchmark.json",
+      "artifacts/v2/stage0/source_schema_matrix.csv",
+      "artifacts/v2/stage0/stage0_verdict.json",
+      "artifacts/v2/stage0/zip_member_manifest.jsonl",
+      "docs/BIKE_V2_MASTER_IMPLEMENTATION_PLAN.md",
+      "docs/HANDOFF.md",
+      "docs/PHASE2_CONTRACT_AMENDMENTS.md",
+      "docs/PROJECT_STATUS.md",
+      "docs/VERIFICATION_LOG.md",
+      "docs/adr/0005-stage0-admission-corrections.md",
+      "docs/adr/0007-known-id-recorded-endpoints.md",
+      "docs/adr/0008-stage0-source-snapshot-admission.md",
+      "docs/adr/0009-stage0-final-verification-authorization.md",
+      "scripts/stage0_snapshot.py",
+      "tests/test_stage0_snapshot.py"
+    ],
+    "created": [
+      "artifacts/v2/stage0/snapshot_memory_recovery_parse_exception.json",
+      "artifacts/v2/stage0/snapshot_memory_recovery_verification.json",
+      "artifacts/v2/stage0/stage0_verdict-before-memory-recovery.json"
+    ],
+    "deleted": []
+  },
+  "final_checks": {
+    "source_snapshot_complete": true,
+    "historical_identity": "NOT_VERIFIED",
+    "calendar_coverage": "NOT_VERIFIED",
+    "production_complete_window_proof": "NOT_VERIFIED",
+    "eligible_snapshot_origins": 7,
+    "eligible_snapshot_pairs": 336,
+    "full_pass": false,
+    "review_pending": false,
+    "stage1_started": false,
+    "five_receipts_closed": true,
+    "budgets_reconciled": true,
+    "source_and_code_hashes_match": true,
+    "april_manifest_schema_inventory_reconcile": true,
+    "candidate_months": 24,
+    "only_april_promoted": true,
+    "no_python_or_winzip_worker": true,
+    "no_pending_file": true,
+    "index_empty": true,
+    "git_diff_check": "PASS (existing LF-to-CRLF notices only)",
+    "private_paths_ignored": true,
+    "protected_v1_paths_unchanged": true,
+    "artifact_hash_index": {
+      "status": "PASS",
+      "entries": 77,
+      "self_excluded": true
+    },
+    "json_files_parsed": 53
+  },
+  "required_next_action": "Stop after Stage0 conditional handoff. Stage1 requires separate owner authorization; production conditions and later gates remain.",
+  "memory_recovery": {
+    "owner_authorization": "resume the goal then after WinZip closure and explicit request for one additional bounded scan",
+    "attempts_allowed": 1,
+    "attempts_used": 1,
+    "automatic_retry": false,
+    "source_command": ".venv-v2/Scripts/python.exe -B -m scripts.stage0_snapshot --execute-approved-stage0-memory-recovery",
+    "process_session_id": 79656,
+    "prior_reserved_rows": 4067001,
+    "prior_accounted_processing_seconds": 1392.537214400014,
+    "ceiling_rows": 8000000,
+    "ceiling_processing_seconds": 3600,
+    "start_available_ram_bytes": 14389821440,
+    "start_free_disk_bytes": 139772919808,
+    "winzip_running": false,
+    "new_downloads": 0,
+    "preflight_writer_seconds": 0.027807199978269637,
+    "status": "PASS_SOURCE_SNAPSHOT_ONLY_CLOSED_NO_RETRY",
+    "source_exit_code": 0,
+    "run_id": "snapshot_memory_recovery-20261020T203348",
+    "source_report": "snapshot_memory_recovery_verification.json",
+    "source_report_sha256": "1f4daa8d24def8ebabcd1d78ae455249ba24c9246f0e541dca005834cda66e10",
+    "current_report": {
+      "accounting_basis": "Raw rows reconcile to unique + exact duplicates + conflicting duplicates + missing ride IDs + malformed rows; endpoint categories use unique rows",
+      "calendar_window_complete": "NOT_VERIFIED",
+      "check_specific_row_ceiling": 8000000,
+      "compressed_bytes_hashed": 164592563,
+      "conflicting_duplicates": 0,
+      "cumulative_reserved_rows": 7931001,
+      "database_writes": "PRIVATE_SQLITE_SCRATCH_ONLY_NO_POSTGRESQL",
+      "diagnostic_details_sha256": "d2ee8fa3d2756794ae1031a6a8d93ab2446d2d3d07e64610ae9304d39f6e16b9",
+      "diagnostic_status": "PASS_SOURCE_SNAPSHOT_ONLY",
+      "eligible_origins": 7,
+      "endpoint_categories": {
+        "arrivals": {
+          "other_raw_id": 3841899,
+          "quarantined": 0,
+          "selected_raw_id": 7974,
+          "source_endpoints": 3860371,
+          "unassigned": 10498
+        },
+        "departures": {
+          "other_raw_id": 3850504,
+          "quarantined": 0,
+          "selected_raw_id": 7928,
+          "source_endpoints": 3860371,
+          "unassigned": 1939
+        }
+      },
+      "error": null,
+      "exact_duplicates": 0,
+      "future_label_mutation_invariant": true,
+      "future_label_mutation_status": "PASS_POSITIVE_SNAPSHOT_ORIGINS",
+      "general_row_limit_unchanged": 500000,
+      "historical_identity_validity": "NOT_VERIFIED",
+      "malformed_rows": 0,
+      "members": [
+        {
+          "bytes": 188712300,
+          "crc_status": "PASS",
+          "eof": true,
+          "member": "202604-citibike-tripdata-part1.csv",
+          "parsed_rows": 965093,
+          "sha256": "4708425c8614ffc956e18e99fe888f4408ef00fe1431c133f0b6f96eceda83d6"
+        },
+        {
+          "bytes": 188279572,
+          "crc_status": "PASS",
+          "eof": true,
+          "member": "202604-citibike-tripdata-part2.csv",
+          "parsed_rows": 965093,
+          "sha256": "28850681a43eabf1ab54c3c81c2c9c920217d98f82e946cefaf9de601c4559c1"
+        },
+        {
+          "bytes": 187986980,
+          "crc_status": "PASS",
+          "eof": true,
+          "member": "202604-citibike-tripdata-part3.csv",
+          "parsed_rows": 965093,
+          "sha256": "b9c4f16179497ae3a998b22c0e2d8bbfd997bdba02831bcd429ffc3e2b8a0024"
+        },
+        {
+          "bytes": 188564748,
+          "crc_status": "PASS",
+          "eof": true,
+          "member": "202604-citibike-tripdata-part4.csv",
+          "parsed_rows": 965092,
+          "sha256": "50aeff55d9d690f467831956c6b55fa203149e5b7b98fceba6a80a09fa357879"
+        }
+      ],
+      "missing_ride_ids": 0,
+      "models_trained": 0,
+      "origins": [
+        {
+          "eligible": true,
+          "origin_utc": "2026-04-15T04:00:00+00:00",
+          "rejections": [],
+          "scope": "SOURCE_SNAPSHOT_ONLY"
+        },
+        {
+          "eligible": true,
+          "origin_utc": "2026-04-16T04:00:00+00:00",
+          "rejections": [],
+          "scope": "SOURCE_SNAPSHOT_ONLY"
+        },
+        {
+          "eligible": true,
+          "origin_utc": "2026-04-17T04:00:00+00:00",
+          "rejections": [],
+          "scope": "SOURCE_SNAPSHOT_ONLY"
+        },
+        {
+          "eligible": true,
+          "origin_utc": "2026-04-18T04:00:00+00:00",
+          "rejections": [],
+          "scope": "SOURCE_SNAPSHOT_ONLY"
+        },
+        {
+          "eligible": true,
+          "origin_utc": "2026-04-19T04:00:00+00:00",
+          "rejections": [],
+          "scope": "SOURCE_SNAPSHOT_ONLY"
+        },
+        {
+          "eligible": true,
+          "origin_utc": "2026-04-20T04:00:00+00:00",
+          "rejections": [],
+          "scope": "SOURCE_SNAPSHOT_ONLY"
+        },
+        {
+          "eligible": true,
+          "origin_utc": "2026-04-21T04:00:00+00:00",
+          "rejections": [],
+          "scope": "SOURCE_SNAPSHOT_ONLY"
+        }
+      ],
+      "parsed_rows": 3860371,
+      "policy_basis": "OWNER_APPROVED_PROVISIONAL",
+      "prior_reserved_rows": 4067001,
+      "private_evidence": "data\\v2\\stage0\\snapshot_memory_recovery-20261020T203348",
+      "production_complete_window_proof": "NOT_VERIFIED",
+      "provider_timezone_verified": false,
+      "replay_eligibility": "NOT_EVALUATED_NO_EXTERNAL_FLOW_INFERENCE",
+      "reservation_note": "Unused portions of pre-reserved batches remain charged; no refunds",
+      "resources": {
+        "cumulative_peak_additional_disk_bound_bytes": 875727190,
+        "cumulative_processing_ceiling_seconds": 3600,
+        "experiment_total_runtime_seconds": 2352.0145677999826,
+        "minimum_available_ram_bytes": 14158327808,
+        "minimum_free_disk_bytes": 139342815232,
+        "peak_additional_disk_bytes": 442833299,
+        "peak_rss_bytes": 75059200,
+        "retained_previous_disk_charge_bytes": 432893891,
+        "rss_includes_processing_children": true,
+        "runtime_seconds": 959.4773533999687
+      },
+      "run_id": "snapshot_memory_recovery-20261020T203348",
+      "runner_code_sha256": "6be5b2adf0e8a1aa363952d488407b1667ab7b0c444a6ebeb539884b2c469130",
+      "scope": "SOURCE_SNAPSHOT_ONLY",
+      "source_download_bytes": 0,
+      "source_snapshot_complete": true,
+      "source_time_policy_version": "NY_WALL_PROVISIONAL_V1",
+      "station_service_state": "NOT_VERIFIED",
+      "timestamp_helper_sha256": "95f99a8d124fcc26fbd215e735c6a8384726495e531d89581eaab1063acc651b",
+      "unique_rows": 3860371,
+      "zip_sha256": "fefc1fca369818baeb9206792e02a098b71b59f263064b6627b42317965e2ffb"
+    }
+  },
+  "full_production_pass": false,
+  "final_origin_matrix": [
+    {
+      "origin_utc": "2026-04-15T04:00:00+00:00",
+      "eligible": true,
+      "prediction_label_pairs": 48,
+      "rejections": 0
+    },
+    {
+      "origin_utc": "2026-04-16T04:00:00+00:00",
+      "eligible": true,
+      "prediction_label_pairs": 48,
+      "rejections": 0
+    },
+    {
+      "origin_utc": "2026-04-17T04:00:00+00:00",
+      "eligible": true,
+      "prediction_label_pairs": 48,
+      "rejections": 0
+    },
+    {
+      "origin_utc": "2026-04-18T04:00:00+00:00",
+      "eligible": true,
+      "prediction_label_pairs": 48,
+      "rejections": 0
+    },
+    {
+      "origin_utc": "2026-04-19T04:00:00+00:00",
+      "eligible": true,
+      "prediction_label_pairs": 48,
+      "rejections": 0
+    },
+    {
+      "origin_utc": "2026-04-20T04:00:00+00:00",
+      "eligible": true,
+      "prediction_label_pairs": 48,
+      "rejections": 0
+    },
+    {
+      "origin_utc": "2026-04-21T04:00:00+00:00",
+      "eligible": true,
+      "prediction_label_pairs": 48,
+      "rejections": 0
+    }
+  ],
+  "independent_verification_command": "import time\nstarted=time.monotonic()\nimport json,hashlib,sqlite3\nfrom pathlib import Path\nfrom datetime import datetime,timedelta\nfrom scripts.stage0_snapshot import ResourceGuard, seasonal_prediction\nroot=Path('.')\nbase=root/'artifacts/v2/stage0'\nreport_path=base/'snapshot_memory_recovery_verification.json'\nr=json.loads(report_path.read_text())\nassert r['diagnostic_status']=='PASS_SOURCE_SNAPSHOT_ONLY' and r['source_snapshot_complete']\nassert r['error'] is None and r['provider_timezone_verified'] is False\nwork=root/r['private_evidence']\naudit_work=work/'reconciliation'\naudit_work.mkdir(exist_ok=False)\nguard=ResourceGuard(audit_work,max_seconds=60,max_rss=128*1024**2,max_disk=2*1024**3-r['resources']['retained_previous_disk_charge_bytes'],min_available_ram=64*1024**2,extra_files=[work/'ledger.sqlite',work/'diagnostic_origins.json',report_path])\nguard.start()\ntry:\n    manifest=[json.loads(line) for line in (base/'zip_member_manifest.jsonl').read_text().splitlines()]\n    assert len(r['members'])==len(manifest)==4\n    expected={m['member_path']:m for m in manifest}\n    for m in r['members']:\n        e=expected[m['member']]\n        assert m['eof'] and m['crc_status']=='PASS'\n        assert m['sha256']==e['member_sha256'] and m['bytes']==e['size_bytes']\n    assert sum(m['parsed_rows'] for m in r['members'])==r['parsed_rows']==3860371\n    assert r['parsed_rows']==sum(r[k] for k in ('unique_rows','exact_duplicates','conflicting_duplicates','missing_ride_ids','malformed_rows'))\n    assert r['zip_sha256']==manifest[0]['zip_sha256']\n    assert hashlib.sha256((root/'scripts/stage0_snapshot.py').read_bytes()).hexdigest()==r['runner_code_sha256']\n    assert hashlib.sha256((root/'scripts/stage0_followup.py').read_bytes()).hexdigest()==r['timestamp_helper_sha256']\n    details=work/'diagnostic_origins.json'\n    assert hashlib.sha256(details.read_bytes()).hexdigest()==r['diagnostic_details_sha256']\n    d=json.loads(details.read_text())\n    grid={(x['station'],x['direction'],x['hour_utc']):x for x in d['grid']}\n    assert len(grid)==672 and all(c['production_count'] is None for c in grid.values())\n    assert [o['origin_utc'] for o in d['origins']]==[f'2026-04-{day}T04:00:00+00:00' for day in range(15,22)]\n    eligible_pairs=0\n    origin_matrix=[]\n    mutated_label_cells=0\n    for o in d['origins']:\n        origin=datetime.fromisoformat(o['origin_utc'])\n        rows=o['predictions']\n        assert len(rows)==48 and {(p['direction'],p['lead']) for p in rows}=={(side,lead) for side in ('departures','arrivals') for lead in range(1,25)}\n        altered={key:dict(cell,count=999999) if key[2]>=o['origin_utc'] and cell['state']=='COMPLETE' else dict(cell) for key,cell in grid.items()}\n        if o['eligible']:\n            assert not o['rejections']\n            for p in rows:\n                history=origin+timedelta(hours=p['lead']-169)\n                target=origin+timedelta(hours=p['lead']-1)\n                assert history<origin\n                h=grid['5276.04',p['direction'],history.isoformat()]\n                t=grid['5276.04',p['direction'],target.isoformat()]\n                assert h['state']==t['state']=='COMPLETE'\n                assert p['prediction']==h['count'] and p['label']==t['count']\n                assert p['prediction'] is not None and p['label'] is not None\n                assert seasonal_prediction(altered,'5276.04',p['direction'],origin,p['lead'])==p['prediction']\n                mutated_label_cells+=int(t['count']!=999999)\n                eligible_pairs+=1\n        origin_matrix.append({'origin_utc':o['origin_utc'],'eligible':o['eligible'],'prediction_label_pairs':48 if o['eligible'] else 0,'rejections':len(o['rejections'])})\n    assert eligible_pairs==336 and mutated_label_cells==336 and r['future_label_mutation_invariant']\n    guard.check()\n    db=sqlite3.connect((work/'ledger.sqlite').resolve().as_uri()+'?mode=ro',uri=True)\n    db.execute('PRAGMA query_only=ON')\n    assert db.execute('SELECT count(*) FROM rides').fetchone()[0]==r['unique_rows']\n    grouped=db.execute('SELECT direction,category,sum(n) FROM time_quality GROUP BY direction,category').fetchall()\n    for side in ('departures','arrivals'):\n        actual={category:n for direction,category,n in grouped if direction==side}\n        for category in ('selected_raw_id','other_raw_id','unassigned','quarantined'):\n            assert actual.get(category,0)==r['endpoint_categories'][side][category]\n        assert sum(actual.values())==r['unique_rows']\n    quality_counts=dict(db.execute('SELECT reason,count(*) FROM quality GROUP BY reason').fetchall())\n    quality_status=db.execute(\"SELECT json_extract(payload,'$.direction'),json_extract(payload,'$.timestamp.status'),count(*) FROM quality GROUP BY 1,2\").fetchall()\n    assert db.execute(\"SELECT count(*) FROM quality WHERE coalesce(json_extract(payload,'$.replay_eligible'),0)<>0\").fetchone()[0]==0\n    db.close()\n    guard.check()\n    result={'status':'PASS_INDEPENDENT_SOURCE_SNAPSHOT_RECONCILIATION','scope':'SOURCE_SNAPSHOT_ONLY','members_verified':4,'parsed_rows':r['parsed_rows'],'unique_rows':r['unique_rows'],'grid_cells':len(grid),'production_non_null_counts':0,'eligible_origins':7,'eligible_prediction_label_pairs':eligible_pairs,'future_mutated_label_cells':mutated_label_cells,'origin_matrix':origin_matrix,'endpoint_categories':r['endpoint_categories'],'quality_ledger_counts':quality_counts,'quality_ledger_timestamp_status_counts':[{'direction':a,'status':b,'count':c} for a,b,c in quality_status],'source_csv_rows_reparsed':0,'historical_identity':'NOT_VERIFIED','calendar_coverage':'NOT_VERIFIED','runtime_seconds':time.monotonic()-started,'resources':guard.measurements(),'source_report_sha256':hashlib.sha256(report_path.read_bytes()).hexdigest()}\nfinally:\n    guard.stop()\nprint(json.dumps(result))\n",
+  "full_pass_conditions_remaining": [
+    "Authentic time-valid historical station identity for the required buckets.",
+    "Contributing-source/archive partition and calendar-window completeness evidence.",
+    "A positive complete-window production-target baseline after those data gates pass."
+  ],
+  "stage1_technical_readiness": "CONDITIONALLY_READY_FOR_SEPARATELY_AUTHORIZED_BOUNDED_STAGE1",
+  "modeling_can_begin": false,
+  "authorized_verification_complete": true,
+  "full_stage0_pass": false,
+  "completion_claim_scope": "Authorized Stage 0 verification and conditional handoff only; not full production PASS or Stage 1 authorization."
+}

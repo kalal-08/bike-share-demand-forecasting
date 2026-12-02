@@ -1,0 +1,15 @@
+{
+  "allowlist": [],
+  "bytes_freed": 0,
+  "deleted_paths": [],
+  "elapsed_seconds": 273.4696309566498,
+  "note": "The 12,859,224,064-byte original database and 9,044,354-byte WAL are explicit anchors in recovery_verified.json and remain protected.",
+  "post_cleanup_reader_rows": 1024,
+  "protected_outputs_unchanged": 215,
+  "reparse_points": [],
+  "retained_bytes": 13716920770,
+  "scope": "Stage 4 owned data only; no V1, raw archive or Stage 1-3 mutation.",
+  "source_reparse_rows": 0,
+  "status": "COMPLETE_NO_ELIGIBLE_DELETIONS",
+  "worker_terminal": true
+}

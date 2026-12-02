@@ -1,0 +1,37 @@
+{
+  "status": "PROPOSED_NOT_AUTHORIZED",
+  "scope": "ONE_AUTHENTIC_PILOT_ONLY",
+  "contract_hash": "79fccc8350a63679dd0f26b1af45d686e9f91f30d91aa2818f4e8481794d5c71",
+  "limits": {
+    "runtime_seconds": 1800,
+    "max_rss": 2147483648,
+    "max_disk": 2147483648,
+    "min_free": 10737418240,
+    "min_before_ram": 1073741824,
+    "min_available_ram": 536870912,
+    "hash_bytes": 6442450944,
+    "input_rows": 3600000,
+    "input_bytes": 16777216,
+    "origin_rows": 96,
+    "lead_rows": 2304,
+    "derived_rows": 200000,
+    "duckdb_memory_bytes": 512000000,
+    "duckdb_spill_bytes": 1073741824
+  },
+  "execution_code_hashes": {
+    "__init__.py": "06e8ea5c57e1368dc8a4567d7f10de1bb294f59444451cd3ba8fd9dcc48db748",
+    "artifacts.py": "8f43a95a3e93a9f38cd3a30fb824822baeae59183776ef442dd6556fcd86f863",
+    "baselines.py": "faddb07ea0ac2908a3769099d532be1d67dac0239e21401a0c92a8f420368b83",
+    "features.py": "2e0b8f5c9d9e392c2e3d2d94d8fd6c027d3e9b3bcae535a658daa5c5d80e0a12",
+    "folds.py": "e26d9fab00054466f5cf013a1c11ca921dc62ce6160303b6e643a5c87d98d63b",
+    "origins.py": "ae0fffb3acbbf02123ee51ed9958d1d156bca69ba80fa2a5ed8e946f01bfb1a2",
+    "pipeline.py": "73f45112d486197a3d2ec5247586ed4cf8db78fde2b88550a98e8c5308344dba"
+  },
+  "runtime_versions": {
+    "python": "3.13.7",
+    "duckdb": "1.5.6",
+    "pyarrow": "26.0.0"
+  },
+  "attempts": 1,
+  "automatic_expansion": false
+}

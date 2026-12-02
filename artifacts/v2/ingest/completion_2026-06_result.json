@@ -1,0 +1,46 @@
+{
+  "accepted": {
+    "bytes": 2475,
+    "path": "C:\\Users\\BIT\\Documents\\Repo\\bike-share-project\\bike-share-demand-forecasting\\data\\v2\\stage1\\source_once_june_v2\\accepted\\manifest.json",
+    "sha256": "a577d839a48ba53f0cf3055942f94e4050eef179ee419587d285bbe280db0dc4"
+  },
+  "authority": {
+    "bytes": 2325,
+    "path": "C:\\Users\\BIT\\Documents\\Repo\\bike-share-project\\bike-share-demand-forecasting\\artifacts\\v2\\ingest\\may_june_completion_authorization_v2.json",
+    "sha256": "80e8f32f7f24bb76f670080a0e88a6241f14d8ee853476ea7ef11d715148d518"
+  },
+  "cache_hit_zero_csv_reparse": true,
+  "equivalence": {
+    "canonical": 13939176,
+    "logical_content_sha256": "bcc0651c04a17fb8299a82b711c74bbcd1e8686327dea27f12181d888fdf95f3",
+    "missing_station_assignments": {
+      "arrivals": 36258,
+      "departures": 7535
+    },
+    "occurrences": 13939717,
+    "quality": 27879434,
+    "quarantine": 58,
+    "ranges": 851,
+    "row_outcomes": {
+      "CANONICAL": 13939176,
+      "CONFLICTING_RIDE_ID": 58,
+      "EXACT_DUPLICATE": 483
+    },
+    "status": "PASS"
+  },
+  "month": "2026-06",
+  "new_row_reservations": 0,
+  "resources": {
+    "minimum_available_ram_bytes": 8541237248,
+    "minimum_free_disk_bytes": 117103775744,
+    "peak_additional_disk_bytes": 19748803449,
+    "peak_rss_bytes": 1506623488,
+    "rss_includes_processing_children": true,
+    "runtime_seconds": 7560.508843300049,
+    "sampled_peak_owned_bytes": 2383296797,
+    "sampled_peak_temporary_bytes": 23284821,
+    "sampled_peak_total_stage1_bytes": 19748803449
+  },
+  "source_csv_rows_parsed": 0,
+  "status": "SOURCE_ONCE_INTEGRATION_PASS"
+}

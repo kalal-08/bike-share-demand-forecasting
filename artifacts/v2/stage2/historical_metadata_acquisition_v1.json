@@ -1,0 +1,49 @@
+{
+  "status": "CLOSED_NO_MATCHING_CAPTURES",
+  "authorization_utc": "2026-10-28T17:27:52.458648+00:00",
+  "limits": {
+    "cdx_queries": 1,
+    "cdx_entries": 100,
+    "cdx_bytes": 65536,
+    "captures": 2,
+    "per_capture_bytes": 4194304,
+    "total_capture_bytes": 8388608,
+    "runtime_seconds": 600,
+    "timeout_seconds": 15,
+    "retries": 0,
+    "additional_disk_bytes": 16777216
+  },
+  "requests": [
+    {
+      "url": "https://web.archive.org/cdx/search/cdx?url=gbfs.citibikenyc.com%2Fgbfs%2Fen%2Fstation_information.json&from=20260414&to=20260502&output=json&filter=statuscode%3A200&fl=timestamp%2Coriginal%2Cmimetype%2Cstatuscode%2Cdigest&limit=100",
+      "kind": "CDX_INDEX",
+      "reserved_bytes": 65536,
+      "attempt": 1,
+      "started_utc": "2026-10-28T17:27:52.487387+00:00",
+      "http_status": 200,
+      "content_type": "application/json",
+      "response_bytes": 3,
+      "response_sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570"
+    }
+  ],
+  "station_id": "5276.04",
+  "official_source_url": "https://gbfs.citibikenyc.com/gbfs/en/station_information.json",
+  "pilot_started": false,
+  "rights": "NOT_VERIFIED_NO_PUBLIC_PAYLOAD_RELEASE",
+  "historical_mapping": "NOT_VERIFIED",
+  "contributing_archive_contract": "NOT_VERIFIED",
+  "elapsed_seconds": 1.1450325999758206,
+  "entry_count": 0,
+  "index_records": [],
+  "retained_disk_bytes": 30753,
+  "closed_utc": "2026-10-28T17:30:31.793479+00:00",
+  "capture_requests": 0,
+  "capture_bytes": 0,
+  "verified_capture_times": [],
+  "station_capture_hashes": [],
+  "station_id_semantics": "NOT_VERIFIED_NO_CAPTURE",
+  "index_interpretation": "No matching entries returned for this exact URL/date query; not proof of global archive absence",
+  "no_further_requests_authorized": true,
+  "network_execution_seconds": 1.1450325999758206,
+  "grant_elapsed_seconds": 159.334831
+}

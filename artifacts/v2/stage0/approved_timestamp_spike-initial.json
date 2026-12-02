@@ -1,0 +1,74 @@
+{
+  "status": "CONDITIONAL_PASS",
+  "executed_at_utc": "2026-10-20T08:14:17.970257+00:00",
+  "source_time_policy_version": "NY_WALL_PROVISIONAL_V1",
+  "policy_basis": "OWNER_APPROVED_PROVISIONAL",
+  "provider_timezone_verified": false,
+  "source_complete": false,
+  "real_source_rows": 5000,
+  "models_trained": 0,
+  "source_download_bytes_this_run": 0,
+  "provenance": {
+    "sample_sha256": "b3eadddbc7712fd3ebd8b57b0e3df5f70716258cd3aa136691c25f3eafcf8b62",
+    "archive_url": "https://s3.amazonaws.com/tripdata/202511-citibike-tripdata.zip",
+    "member": "202511-citibike-tripdata_1.csv",
+    "whole_archive_integrity": "NOT_VERIFIED"
+  },
+  "endpoint_classification": {
+    "UNAMBIGUOUS": 9976,
+    "AMBIGUOUS_LOCAL_DST": 24
+  },
+  "ambiguous_endpoint_denominator": 10000,
+  "ambiguous_endpoint_percent_sample_only": 0.24,
+  "candidate_station_direction_hour_keys": 46,
+  "candidate_keys_inside_cohort": 8,
+  "ambiguous_assigned_offsets": 0,
+  "trips_excluded_from_timestamp_endpoint_replay": 14,
+  "replay_run": false,
+  "grid": {
+    "start_utc": "2025-11-01T04:00:00+00:00",
+    "end_exclusive_utc": "2025-11-15T04:00:00+00:00",
+    "physical_hours": 336,
+    "stations": 20,
+    "directions": 2,
+    "station_direction_hours": 13440,
+    "complete_buckets": 0,
+    "known_counts": 0,
+    "reason": "All counts NULL because the pinned sample is not complete-source coverage"
+  },
+  "origin_baseline": {
+    "origin_utc": "2025-11-10T04:00:00+00:00",
+    "horizons": "1..24 physical UTC hours",
+    "method": "target UTC bucket minus 168 physical hours; complete pre-origin input only",
+    "attempted_predictions": 960,
+    "eligible_predictions": 0,
+    "evaluation_denominator": 0,
+    "metric": null,
+    "positive_real_source_baseline": "NOT_VERIFIED",
+    "reason": "Partial-source history and labels are excluded, not zero-filled"
+  },
+  "cohort": {
+    "selection": "November training-period sample activity >=10 endpoints; maximum 20",
+    "frozen": false,
+    "full_history_adequacy": "NOT_VERIFIED"
+  },
+  "resource": {
+    "seconds_excluding_imports": 3.1629157999996096,
+    "rss_bytes_at_end_not_peak": 167268352,
+    "private_output_bytes": 397419,
+    "free_disk_before": 138230427648,
+    "free_disk_after": 138230026240,
+    "full_member_throughput": "NOT_VERIFIED"
+  },
+  "private_outputs": [
+    {
+      "path": "data/v2/stage0/approved_timestamp_rows.parquet",
+      "sha256": "e50c80eccb3cccaa08fe4a79e7ac4bf04b26945a549c1d2a8f19d8830e838e22"
+    },
+    {
+      "path": "data/v2/stage0/approved_station_hours.parquet",
+      "sha256": "9c7152db1c9bbfe63d531fd895d361bed185dd4c0b125bfd8818ccdd38fa77a0"
+    }
+  ],
+  "remaining_stage0_condition": "Positive eligible real-source seasonal baseline needs verified complete source hours; no such coverage is established by these samples"
+}

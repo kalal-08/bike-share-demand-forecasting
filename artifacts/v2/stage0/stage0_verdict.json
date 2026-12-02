@@ -1,29 +1,174 @@
 {
   "stage": 0,
-  "date": "2026-10-20",
-  "decision": "BLOCKED",
-  "stage1_can_begin": false,
-  "modeling_can_begin": false,
+  "date": "2026-10-21",
+  "decision": "CONDITIONAL_PASS",
+  "full_pass": false,
+  "decision_basis": "ADR-0008 owner-approved positive source-snapshot route; full production admission remains unverified",
   "branch": "stage/0-admission",
-  "base_sha": "89fa8ff7f5b5b2fe4e03be536cbbb890596a9772",
-  "approval": "Owner approved the ten contract corrections and bounded Stage 0 execution only. No Stage 1 execution or push is authorized.",
+  "starting_followup_commit": "f8b86c7",
+  "stage1_can_begin": false,
+  "stage1_admission_requirements_satisfied": true,
+  "stage1_technical_readiness": "CONDITIONALLY_READY_FOR_SEPARATELY_APPROVED_BOUNDED_STAGE1_WORK",
+  "stage1_authorization": "NOT_GRANTED",
+  "modeling_can_begin": false,
+  "target_definition_version": "KNOWN_ID_RECORDED_ENDPOINTS_V1",
+  "diagnostic_scope": "SOURCE_SNAPSHOT_ONLY",
+  "source_time_policy_version": "NY_WALL_PROVISIONAL_V1",
+  "policy_basis": "OWNER_APPROVED_PROVISIONAL",
+  "provider_timezone_verified": false,
+  "approval": "ADR-0009 memory-recovery addendum: owner closed WinZip and requested resumption after explicit one-additional-attempt request. Ceilings unchanged; no Stage1/Git authorization.",
+  "source_report": "snapshot_memory_recovery_verification.json",
+  "source_report_sha256": "1f4daa8d24def8ebabcd1d78ae455249ba24c9246f0e541dca005834cda66e10",
+  "private_diagnostic": "data\\v2\\stage0\\snapshot_memory_recovery-20261020T203348\\diagnostic_origins.json",
+  "private_diagnostic_sha256": "d2ee8fa3d2756794ae1031a6a8d93ab2446d2d3d07e64610ae9304d39f6e16b9",
+  "review_status": "COMPLETED_NO_CRITICAL_IMPORTANT_OR_ACTIONABLE_MINOR_FINDINGS",
   "gates": {
-    "v1_preservation_and_regression": {"status": "PASS", "evidence": "v1_git_snapshot.json; v1_test_result.txt"},
-    "candidate_month_enumeration": {"status": "PASS", "evidence": "month_inventory.csv; 24 official listing results; not 24 archive integrity passes"},
-    "representative_local_archive_integrity": {"status": "PASS", "evidence": "zip_member_manifest.jsonl; cached April ZIP/member hashes and CRC; remote byte identity NOT_VERIFIED"},
-    "authentic_dst_source_samples": {"status": "BLOCKED", "evidence": "source_run.json; November transfer timed out; March not downloaded"},
-    "source_timezone_policy": {"status": "BLOCKED", "evidence": "dst_raw_sample_audit.md; naive timestamp semantics not authenticated"},
-    "station_history_and_training_cohort_adequacy": {"status": "NOT_VERIFIED", "evidence": "station_identity_audit.csv; sample is not full training coverage"},
-    "windows_dependency_integration": {"status": "PASS", "evidence": "dependency_compatibility.json; Windows Python 3.13 lock; v2_pip_check.txt"},
-    "v2_linux_ci": {"status": "NOT_VERIFIED", "evidence": "No V2 CI workflows created or triggered"},
-    "database_inspection": {"status": "PASS", "evidence": "database_inspection.json; read-only PostgreSQL inspection"},
-    "resource_slice_feasibility": {"status": "PASS", "evidence": "runtime_memory_disk_benchmark.json; 20000-row repeated sample only"},
-    "full_member_and_window_resource_adequacy": {"status": "NOT_VERIFIED", "evidence": "resource_assessment.json; estimates are not a full backfill benchmark"},
-    "artifact_rights_assessment": {"status": "PASS", "evidence": "cost_and_rights.md; public V2 pack release remains blocked"},
-    "hosting_account_and_tiles": {"status": "NOT_VERIFIED", "evidence": "Published limits checked; account access and final tile provider untested"},
-    "real_source_end_to_end_spike": {"status": "BLOCKED", "evidence": "feasibility_spike.json; dependency toy is not a substitute"},
-    "exhaustive_admitted_archive_integrity": {"status": "NOT_VERIFIED", "evidence": "Explicit Stage 1-to-modeling gate; never closed by representative sample"}
+    "v1_preservation_and_regression": {
+      "status": "PASS",
+      "evidence": "100 focused /113 full-suite tests after source run; no V1 source/SQL/dependency/CI change"
+    },
+    "candidate_months_and_representative_schema": {
+      "status": "PASS_REPRESENTATIVE_ONLY",
+      "evidence": "24 listed candidate months; April four complete member headers/bytes/SHA/CRC/full row counts verified. Other months' exhaustive integrity remains Stage1."
+    },
+    "provisional_timestamp_and_uncertainty": {
+      "status": "PASS_STAGE0_PROBE",
+      "evidence": "ADR-0006/0007; authentic November/March evidence retained; current DST/23-hour/25-hour/NULL/ledger/leakage fixtures pass. Provider timezone verification remains false."
+    },
+    "cached_april_snapshot": {
+      "status": "PASS_SOURCE_SNAPSHOT_ONLY",
+      "source_snapshot_complete": true,
+      "verified_members": 4,
+      "expected_members": 4,
+      "parsed_rows": 3860371,
+      "unique_rows": 3860371,
+      "exact_duplicates": 0,
+      "conflicting_duplicates": 0,
+      "missing_ride_ids": 0,
+      "malformed_rows": 0,
+      "evidence": "Pinned report; independent read-only SQLite and manifest reconciliation"
+    },
+    "positive_snapshot_baseline": {
+      "status": "PASS_SOURCE_SNAPSHOT_ONLY",
+      "eligible_origins": 7,
+      "candidate_origins": 7,
+      "eligible_prediction_label_pairs": 336,
+      "potential_prediction_label_pairs": 336,
+      "leads_per_direction": 24,
+      "directions": 2,
+      "rejected_origins": 0,
+      "future_label_mutation": "PASS_NON_VACUOUS_336_LABEL_CELLS",
+      "evidence": "Source report, private trajectory/grid hash and independent hand-derived UTC-week checks"
+    },
+    "historical_station_validity": {
+      "status": "NOT_VERIFIED",
+      "required_for": "Full PASS and affected Stage3/4 production admission",
+      "evidence": "Existing bounded final_metadata_review.md; raw source IDs do not establish historical station versions"
+    },
+    "source_partition_and_calendar_coverage": {
+      "status": "NOT_VERIFIED",
+      "required_for": "Full PASS and affected Stage3/4 production admission",
+      "evidence": "Complete April snapshot is not proof of all contributing archives/calendar-window coverage"
+    },
+    "production_complete_window_baseline": {
+      "status": "NOT_VERIFIED",
+      "production_non_null_counts": 0,
+      "required_for": "Full PASS and affected Stage3/4 production admission",
+      "evidence": "All 672 production grid counts remain NULL; snapshot predictions are not production evaluation"
+    },
+    "local_resources": {
+      "status": "PASS_BOUNDED_STREAMING_ONLY",
+      "evidence": "Full 3860371-row source snapshot; worker peak RSS 75059200 bytes, cumulative source-output bound 875727190 bytes, source clock plus post-check charge within3600s; full-history engine/backfill suitability not established"
+    },
+    "artifact_specific_rights": {
+      "status": "PASS_LOCAL_ANALYSIS_WITH_RELEASE_RESTRICTIONS",
+      "evidence": "Existing cost_and_rights.md; raw/private outputs ignored; MIT does not cover third-party data; public packs retain rights review"
+    },
+    "remaining_owner_decisions": {
+      "status": "ACCEPTED_EXACT_DIRECTIONS",
+      "evidence": "ADR-0009 and canonical R2; exact ADR-0001–0004 directions accepted, benchmarks/public rights/deployment not implied"
+    },
+    "budget_writer_correction": {
+      "status": "PASS_TESTS_AND_COMPLETE_REAL_SNAPSHOT",
+      "evidence": "No observed sharing denial during the complete newly authorized scan; durable counters and all five receipts reconcile. Original historical denial cause still unverified."
+    },
+    "exhaustive_history_cohort_linux_and_release": {
+      "status": "NOT_VERIFIED_LATER_STAGE_GATES",
+      "evidence": "All-history integrity/cohort before modeling, engine/resource proof before large backfill, actual Linux runtime/CI before portability claims, hosting/tile/public-pack checks before release"
+    }
   },
-  "next_single_action": "Obtain complete authorized DST-source bytes within a reviewed remaining budget and establish the provider timezone convention; rerun only the blocked Stage 0 checks and bounded spike.",
-  "no_unverified_claims": ["No full 24-month integrity", "No accepted frozen cohort", "No historical observed inventory", "No V2 forecast gain", "No real operational savings", "No deployment"]
+  "hard_pass_criteria": {
+    "a_v1": {
+      "status": "PASS",
+      "evidence": "V1 base SHA recorded; 113 full-suite tests passed; preserved protected paths"
+    },
+    "b_source": {
+      "status": "PASS_REPRESENTATIVE",
+      "evidence": "24 candidate months and four pinned April members verified; Stage1 exhaustive history outstanding"
+    },
+    "c_time": {
+      "status": "PASS_OWNER_APPROVED_PROVISIONAL",
+      "evidence": "NY_WALL_PROVISIONAL_V1, retained authentic DST examples and passing 23/25-hour/quarantine fixtures"
+    },
+    "d_directions": {
+      "status": "PASS_SNAPSHOT_SCOPE",
+      "evidence": "Header/row/endpoint category and quality-ledger reconciliation; production qualification separately unverified"
+    },
+    "e_training_cohort": {
+      "status": "PASS_SAMPLE_FEASIBILITY_ONLY",
+      "evidence": "20 provisional November training-sample candidates; fixed predeclared raw ID has complete snapshot origins. No full-history freeze or identity claim."
+    },
+    "f_synthetic_inventory": {
+      "status": "PASS_APPROVED_DISCLOSURE",
+      "evidence": "ADR-0009 acceptance of exact ADR-0002 direction and capacity_inventory_rights.md; no observed historical stock or real ROI claim"
+    },
+    "g_resources": {
+      "status": "PASS_BOUNDED_INCREMENTAL_PATH",
+      "evidence": "Complete streaming monthly source path within row/time/RSS/disk guards; full-history engine/backfill benchmarking retained before expansion"
+    },
+    "h_rights_and_cost": {
+      "status": "PASS_PLAN_WITH_RELEASE_GATES",
+      "evidence": "Artifact-specific local-analysis restrictions; accepted finite zero-recurring-cost static direction and accessible no-paid-basemap fallback; real accounts/release checks later"
+    },
+    "i_access": {
+      "status": "PASS_NO_OBSERVED_VIOLATION",
+      "evidence": "Existing cached archive only, no new downloads or access/security bypass"
+    }
+  },
+  "parsed_rows_reserved": 7931001,
+  "general_parse_limit": 500000,
+  "check_specific_ceiling": 8000000,
+  "remaining_under_check_ceiling": 68999,
+  "check_specific_exception_status": "MEMORY_RECOVERY_CLOSED_NO_RETRY",
+  "accounted_processing_seconds": 2354.0145677999826,
+  "remaining_processing_seconds": 1245.9854322000174,
+  "post_source_reconciliation_charged_seconds": 2,
+  "post_source_reconciliation_observed_seconds": 1.0963281999574974,
+  "source_output_cumulative_peak_bound_bytes": 875727190,
+  "source_budget_unchanged": true,
+  "final_authorization_attempts_remaining": 0,
+  "memory_recovery_authorization": {
+    "attempts_allowed": 1,
+    "attempts_used": 1,
+    "status": "CLOSED_NO_RETRY",
+    "new_reserved_rows": 3864000,
+    "parsed_rows": 3860371,
+    "unused_reservations_charged": 3629
+  },
+  "remaining_stage0_blockers": [],
+  "remaining_full_pass_conditions": [
+    "Authentic time-valid historical station identity for the required buckets.",
+    "Contributing-source/archive partition and calendar-window completeness evidence.",
+    "A positive complete-window production-target baseline after those data gates pass."
+  ],
+  "later_stage_gates_not_waived": [
+    "Exhaustive admitted history/member integrity and full-history cohort adequacy.",
+    "Full-history resource/engine proof before broad backfill.",
+    "Actual Linux/CI runtime execution before portability claims.",
+    "Public-artifact rights, hosting accounts, map/tile terms and release smoke tests."
+  ],
+  "next_single_action": "Stop after Stage0. Owner may separately authorize bounded Stage1 work under these explicit production restrictions; do not begin it automatically.",
+  "latest_evidence": "snapshot_memory_recovery_verification.json; admission_final_validation.json; admission_final_execution.md; updated inventories; ADR-0009",
+  "historical_verdict": "stage0_verdict-before-memory-recovery.json; stage0_verdict-before-admission-final.json and older preserved verdicts",
+  "remaining_budget_is_authorization": false
 }

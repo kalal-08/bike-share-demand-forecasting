@@ -1,0 +1,129 @@
+{
+  "stage": 0,
+  "date": "2026-10-20",
+  "decision": "BLOCKED",
+  "stage1_can_begin": false,
+  "modeling_can_begin": false,
+  "branch": "stage/0-admission",
+  "base_sha": "89fa8ff7f5b5b2fe4e03be536cbbb890596a9772",
+  "approval": "Owner approved cached-April verification only: station 5276.04, both directions, April 15-21 daily origins at 04:00Z; precheck <=100000 retained rows; stop if all disqualified. Conditional 5000000-row ceiling for this check only was not needed. No downloads/training/PostgreSQL writes/Stage 1 or Git mutations.",
+  "source_time_policy_version": "NY_WALL_PROVISIONAL_V1",
+  "policy_basis": "OWNER_APPROVED_PROVISIONAL",
+  "provider_timezone_verified": false,
+  "gates": {
+    "v1_preservation_and_regression": {
+      "status": "PASS",
+      "evidence": "v1_git_snapshot.json; v1_test_result.txt; april_precheck_report.md; full current suite 42 passed with V1 protected paths unchanged"
+    },
+    "candidate_month_enumeration": {
+      "status": "PASS",
+      "evidence": "month_inventory.csv; 24 official listing results; not 24 archive integrity passes"
+    },
+    "representative_local_archive_integrity": {
+      "status": "PASS",
+      "evidence": "zip_member_manifest.jsonl; cached April ZIP/member hashes and CRC; remote byte identity NOT_VERIFIED"
+    },
+    "authentic_dst_source_samples": {
+      "status": "PASS",
+      "scope": "Partial examples only; full archive/member integrity NOT_VERIFIED",
+      "evidence": "dst_range_probe.json; November 2 naive 01:xx and March 8 naive 01:xx/03:xx from pinned official ranges"
+    },
+    "source_timezone_policy": {
+      "status": "PASS",
+      "basis": "OWNER_APPROVED_PROVISIONAL",
+      "provider_timezone_verified": false,
+      "evidence": "ADR-0006; timestamp_comparison_evidence.json; approved_timestamp_spike.json; unambiguous conversion only, no ambiguous offset assigned"
+    },
+    "station_history_and_training_cohort_adequacy": {
+      "status": "NOT_VERIFIED",
+      "classification": "LATER_STAGE_FULL_HISTORY_GATE",
+      "evidence": "Full training coverage and station history required before Stages 1/2 cohort freeze; sample is not proof"
+    },
+    "windows_dependency_integration": {
+      "status": "PASS",
+      "evidence": "dependency_compatibility.json; Windows Python 3.13 lock; v2_pip_check.txt"
+    },
+    "v2_linux_ci": {
+      "status": "NOT_VERIFIED",
+      "classification": "LATER_STAGE_EXECUTION_GATE",
+      "evidence": "linux_compatibility.json; exact wheels resolve, WSL absent, Docker unavailable; no actual Linux/CI test"
+    },
+    "database_inspection": {
+      "status": "PASS",
+      "evidence": "database_inspection.json; read-only PostgreSQL inspection"
+    },
+    "resource_slice_feasibility": {
+      "status": "PASS",
+      "evidence": "runtime_memory_disk_benchmark.json; 20000-row repeated sample only"
+    },
+    "full_member_and_window_resource_adequacy": {
+      "status": "NOT_VERIFIED",
+      "evidence": "resource_assessment.json; estimates are not a full backfill benchmark",
+      "classification": "LATER_STAGE_BACKFILL_GATE"
+    },
+    "artifact_rights_assessment": {
+      "status": "PASS",
+      "evidence": "cost_and_rights.md; public V2 pack release remains blocked"
+    },
+    "hosting_account_and_tiles": {
+      "status": "NOT_VERIFIED",
+      "evidence": "Published limits checked; account access and final tile provider untested",
+      "classification": "LATER_STAGE_RELEASE_GATE",
+      "required_before": "Stage 7 public deployment"
+    },
+    "real_source_end_to_end_spike": {
+      "status": "BLOCKED",
+      "evidence": "approved_timestamp_spike.json retains the historical partial UTC path; april_precheck.json rejects all seven approved April origins before full archive scan",
+      "unverified_condition": "Positive eligible real-source baseline remains NOT_VERIFIED. Missing station endpoints taint 30 required historical cells and 7 target cells across the seven fixed origins. No prediction issued."
+    },
+    "cached_april_complete_window_check": {
+      "status": "BLOCKED",
+      "evidence": "april_precheck.json; april_precheck_report.md",
+      "station_id": "5276.04",
+      "candidate_origins": 7,
+      "disqualified_origins": 7,
+      "sample_rows_examined": 100000,
+      "missing_start_station_fields": 46,
+      "missing_end_station_fields": 17,
+      "source_completeness": "NOT_VERIFIED",
+      "source_partition_coverage": "NOT_VERIFIED",
+      "full_archive_scan": "NOT_RUN_OWNER_STOP_CONDITION"
+    },
+    "exhaustive_admitted_archive_integrity": {
+      "status": "NOT_VERIFIED",
+      "evidence": "Explicit Stage 1-to-modeling gate; never closed by representative sample",
+      "classification": "LATER_STAGE_SOURCE_GATE"
+    },
+    "training_cohort_sample_feasibility": {
+      "status": "PASS",
+      "evidence": "followup_spike.json; November-only sample supplies 20 provisional candidates; cohort not frozen"
+    },
+    "uncertainty_propagation_probe": {
+      "status": "PASS",
+      "evidence": "tests/test_stage0_followup.py; approved_timestamp_spike.json; 24 actual ambiguous endpoints, 46 candidate keys (8 inside cohort), no assigned folds; all partial counts NULL; feature/evaluation exclusion checks",
+      "scope": "Stage 0 prototype, not Stage 1 pipeline"
+    }
+  },
+  "next_single_action": "Stop for owner direction. All approved fixed April origins are disqualified by observed endpoint uncertainty. Do not automatically scan the archive, change station/origins, weaken quality rules, use the unused larger row authorization for another check, download or begin Stage 1.",
+  "no_unverified_claims": [
+    "No full 24-month integrity",
+    "No accepted frozen cohort",
+    "No historical observed inventory",
+    "No V2 forecast gain",
+    "No real operational savings",
+    "No deployment",
+    "No provider-confirmed timezone",
+    "No positive eligible real-source baseline or metric from partial samples"
+  ],
+  "starting_followup_commit": "f8b86c7",
+  "remaining_stage0_blockers": [
+    "All seven approved April origins fail required history/label quality under the accepted missing-endpoint propagation rule. Positive real-source complete-trajectory baseline remains NOT_VERIFIED; no broader eligibility claim is made."
+  ],
+  "provider_confirmation_followup": "NOT_VERIFIED; no longer a sole Stage 0 blocker under ADR-0006",
+  "stage1_authorization": "NOT_GRANTED; stop after Stage 0 verdict",
+  "latest_evidence": "april_precheck.json; april_precheck_report.md",
+  "previous_decision": "CONDITIONAL_PASS; retained historical timestamp/columnar evidence is not invalidated",
+  "parsed_rows_reserved": 440001,
+  "active_parse_limit": 500000,
+  "check_only_authorized_ceiling_unused": 5000000
+}

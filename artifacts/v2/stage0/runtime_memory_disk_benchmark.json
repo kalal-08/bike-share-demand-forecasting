@@ -20,5 +20,23 @@
   "peak_rss_bytes_process": 280055808,
   "full_member_benchmark": "NOT_VERIFIED",
   "postgres_ingestion_benchmark": "NOT_RUN",
-  "strategy": "Local Parquet plus Polars/DuckDB feasible on slice; Spark not justified"
+  "strategy": "Local Parquet plus Polars/DuckDB feasible on slice; Spark not justified",
+  "full_archive_streaming_verification": {
+    "source": "2026-04 cached ZIP, four CSV members",
+    "report": "snapshot_memory_recovery_verification.json",
+    "scope": "SOURCE_SNAPSHOT_ONLY",
+    "parsed_rows": 3860371,
+    "cumulative_peak_additional_disk_bound_bytes": 875727190,
+    "cumulative_processing_ceiling_seconds": 3600,
+    "experiment_total_runtime_seconds": 2352.0145677999826,
+    "minimum_available_ram_bytes": 14158327808,
+    "minimum_free_disk_bytes": 139342815232,
+    "peak_additional_disk_bytes": 442833299,
+    "peak_rss_bytes": 75059200,
+    "retained_previous_disk_charge_bytes": 432893891,
+    "rss_includes_processing_children": true,
+    "runtime_seconds": 959.4773533999687
+  },
+  "full_member_engine_comparison": "NOT_VERIFIED; current full_archive_streaming_verification is not Pandas-versus-Polars/DuckDB throughput",
+  "backfill_gate": "Full-history engine/resource/cohort proof remains before unbounded or full-history ingestion/modeling"
 }

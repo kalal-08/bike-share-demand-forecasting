@@ -1,0 +1,73 @@
+{
+  "date": "2026-10-21",
+  "status": "BLOCKED_TERMINAL_PRESERVED",
+  "stage0": "CONDITIONAL_PASS",
+  "stage1": "IN_PROGRESS",
+  "may": "FAILED_NO_RETRY_UNACCEPTED",
+  "june": "NOT_STARTED_MAY_ADMISSION_REQUIRED",
+  "source_csv_rows_reparsed_after_failure": 0,
+  "verification_only_recovery_executed": false,
+  "new_reserved_rows": 4699000,
+  "cumulative_reserved_rows": 12427000,
+  "may_row_ceiling": 5500000,
+  "may_remaining_rows": 801000,
+  "closed_combined_elapsed_seconds": 2747.9408685999224,
+  "post_failure_metadata_audit_reserved_seconds": 30,
+  "preservation_verification_reserved_seconds": 30,
+  "post_failure_total_reserved_seconds": 60,
+  "charged_may_and_new_combined_seconds": 2807.9408685999224,
+  "remaining_may_seconds": 792.0591314000776,
+  "failure_resource_peaks": "NOT_DURABLY_RECORDED",
+  "original_failure_pins": {
+    "data/v2/stage1/may_initial/accounting.json": "75a1b1b26d3c64b026d4cda0468d966f46b650548f26d9cb9f5a19cec6785ec1",
+    "data/v2/stage1/may_june_accounting.json": "6ea1e9033698a9827becfd95bced0a6cb8df81ee79359396d37ad23165ba9907",
+    "artifacts/v2/ingest/may_june_failure.json": "6ea1e9033698a9827becfd95bced0a6cb8df81ee79359396d37ad23165ba9907",
+    "artifacts/v2/ingest/may_june_authorization.json": "718a05936a87f3f4a4a134f2d81028653e88a3e2739e73ef31d3155713e93abd"
+  },
+  "blockers": [
+    "The full May parse reached output finalization, then an archive-wide logical sort exhausted the unchanged 1 GB DuckDB spill cap.",
+    "The executed version did not persist an original source-cache hash checkpoint before failing. A current cache hash, recipe key or fresh ZIP byte EOF cannot prove retained row correspondence.",
+    "A full fresh source comparison requires more than the remaining 801000 May row reservations. June cannot start before May admission."
+  ],
+  "preservation_verification": {
+    "exit_code": 0,
+    "runtime_seconds": 29.337587099988014,
+    "all_14_original_receipt_and_april_output_hashes_match": true,
+    "preexisting_files_checked": 169,
+    "preexisting_files_missing": [],
+    "preexisting_files_changed_before_final_handoff": [
+      "docs/HANDOFF.md", "docs/PROJECT_STATUS.md", "src/v2/data/recovery.py",
+      "src/v2/data/source_verify.py", "src/v2/data/ingest.py", "docs/BIKE_V2_MASTER_IMPLEMENTATION_PLAN.md"
+    ],
+    "may_disk_bytes": 3996020100,
+    "all_stage1_disk_bytes": 7119613374,
+    "may_manifest_exists": false,
+    "may_original_source_checkpoint_exists": false,
+    "june_namespace_exists": false,
+    "source_workers": [],
+    "peak_rss_bytes_this_check_only": 266936320,
+    "minimum_available_ram_bytes_this_check_only": 11899523072,
+    "minimum_free_disk_bytes_this_check_only": 125332914176
+  },
+  "unaccepted_parquet_footer_counts": {
+    "may_source_rows": 4694878,
+    "collection_occurrences": 8555249,
+    "collection_quality_rows": 17110498,
+    "collection_quarantine_rows": 58,
+    "collection_april_canonical_rows": 3860342,
+    "collection_may_canonical_rows": 4694366,
+    "exact_duplicate_and_endpoint_reconciliation": "NOT_VERIFIED_FOR_ADMISSION",
+    "basis": "Parquet metadata only; not independent source-to-output verification."
+  },
+  "validation": {
+    "focused_tests": {"passed": 10, "seconds": 25.53},
+    "v2_tests": {"passed": 83, "seconds": 73.94},
+    "prior_regressions_separate_environment": {"passed": 113, "seconds": 11.12},
+    "independent_static_review": "No remaining Critical/Important correction finding; fail-closed BLOCKED decision confirmed. No real data independently examined by reviewer."
+  },
+  "automatic_retry": false,
+  "downloads": 0,
+  "stage2_started": false,
+  "budget_reset_or_refund": false,
+  "acceptance_criteria_changed": false
+}

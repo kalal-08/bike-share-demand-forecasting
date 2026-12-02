@@ -1,5 +1,11 @@
 {
+  "check_specific_exception": {
+    "ceiling": 8000000,
+    "receipt": "snapshot_memory_recovery_parse_exception.json",
+    "scope": "ADR-0008 cached April only; general limit unchanged; no automatic retry"
+  },
+  "closure_reconciliation": "After the retry stopped, conservatively charge the additional 1000-row candidate left in the failed atomic replacement. No row from that failed batch was decoded. The runtime report retains its original 1905001 authoritative reservations; the preserved candidate and final validation explain the upward-only closure to 1906001. No refund or retry is authorized.",
   "limit": 500000,
   "note": "Initial cached April audit retained 250000 rows; conservatively charge one extra decoded row from the pre-review iterator bug. The fixed iterator now checks the cap before requesting the next record. Repeated parsing and failed batches consume durable reservations.",
-  "reserved_rows": 290001
+  "reserved_rows": 7931001
 }

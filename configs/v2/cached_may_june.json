@@ -1,0 +1,241 @@
+{
+  "scope": "CACHED_MAY_JUNE_ONLY_V1",
+  "archives": [
+    {
+      "source_month": "2026-05",
+      "path": "data/raw/202605-citibike-tripdata.zip",
+      "source_url": "https://s3.amazonaws.com/tripdata/202605-citibike-tripdata.zip",
+      "sha256": "b9461221fb7ce806d5274b046b4de46414a1d1116ba2bc46c6a870b7bda71adf",
+      "members": [
+        {
+          "name": "202605-citibike-tripdata_3.csv",
+          "size_bytes": 195494608,
+          "sha256": "6cfaa1a752222eadabdb8e47236cdc3549f016a74707c90c9beb3221723b4241",
+          "header": [
+            "ride_id",
+            "rideable_type",
+            "started_at",
+            "ended_at",
+            "start_station_name",
+            "start_station_id",
+            "end_station_name",
+            "end_station_id",
+            "start_lat",
+            "start_lng",
+            "end_lat",
+            "end_lng",
+            "member_casual"
+          ]
+        },
+        {
+          "name": "202605-citibike-tripdata_2.csv",
+          "size_bytes": 195312557,
+          "sha256": "bc6b3fafb6a65f9589e70136b13eb0aac93886f8d67927a85861eca920b4f20a",
+          "header": [
+            "ride_id",
+            "rideable_type",
+            "started_at",
+            "ended_at",
+            "start_station_name",
+            "start_station_id",
+            "end_station_name",
+            "end_station_id",
+            "start_lat",
+            "start_lng",
+            "end_lat",
+            "end_lng",
+            "member_casual"
+          ]
+        },
+        {
+          "name": "202605-citibike-tripdata_1.csv",
+          "size_bytes": 195154599,
+          "sha256": "6b418240f547d342c68695cdb38e1619adca985f234166b957c115a62348d774",
+          "header": [
+            "ride_id",
+            "rideable_type",
+            "started_at",
+            "ended_at",
+            "start_station_name",
+            "start_station_id",
+            "end_station_name",
+            "end_station_id",
+            "start_lat",
+            "start_lng",
+            "end_lat",
+            "end_lng",
+            "member_casual"
+          ]
+        },
+        {
+          "name": "202605-citibike-tripdata_5.csv",
+          "size_bytes": 136038148,
+          "sha256": "750af4dc9b9800912701ea3aedf9b340759e7ac591aeb2aa4a699982bd93927c",
+          "header": [
+            "ride_id",
+            "rideable_type",
+            "started_at",
+            "ended_at",
+            "start_station_name",
+            "start_station_id",
+            "end_station_name",
+            "end_station_id",
+            "start_lat",
+            "start_lng",
+            "end_lat",
+            "end_lng",
+            "member_casual"
+          ]
+        },
+        {
+          "name": "202605-citibike-tripdata_4.csv",
+          "size_bytes": 194980612,
+          "sha256": "6b6053800f33a3105e6e75ee0b953bb78151d772254daf3cfd752771a436d9d4",
+          "header": [
+            "ride_id",
+            "rideable_type",
+            "started_at",
+            "ended_at",
+            "start_station_name",
+            "start_station_id",
+            "end_station_name",
+            "end_station_id",
+            "start_lat",
+            "start_lng",
+            "end_lat",
+            "end_lng",
+            "member_casual"
+          ]
+        }
+      ]
+    },
+    {
+      "source_month": "2026-06",
+      "path": "data/raw/202606-citibike-tripdata.zip",
+      "source_url": "https://s3.amazonaws.com/tripdata/202606-citibike-tripdata.zip",
+      "sha256": "4ba77e6422cee141041638f988281c13e5ebf72bd9e5ab89638eb5d7d3763f60",
+      "members": [
+        {
+          "name": "202606-citibike-tripdata_6.csv",
+          "size_bytes": 75256685,
+          "sha256": "53a4c9873f81aa4c792b515bafeb86e4151f5c601bfd91f0deb6c5f0f99baec6",
+          "header": [
+            "ride_id",
+            "rideable_type",
+            "started_at",
+            "ended_at",
+            "start_station_name",
+            "start_station_id",
+            "end_station_name",
+            "end_station_id",
+            "start_lat",
+            "start_lng",
+            "end_lat",
+            "end_lng",
+            "member_casual"
+          ]
+        },
+        {
+          "name": "202606-citibike-tripdata_5.csv",
+          "size_bytes": 195251733,
+          "sha256": "a27fb6d40126223e8dc76d1373bc645ef326611b5f9e8086b839ad24f5fe49a3",
+          "header": [
+            "ride_id",
+            "rideable_type",
+            "started_at",
+            "ended_at",
+            "start_station_name",
+            "start_station_id",
+            "end_station_name",
+            "end_station_id",
+            "start_lat",
+            "start_lng",
+            "end_lat",
+            "end_lng",
+            "member_casual"
+          ]
+        },
+        {
+          "name": "202606-citibike-tripdata_4.csv",
+          "size_bytes": 194964600,
+          "sha256": "3aab1cbf896d7db7caef4661c05f745a35d2b81254f113decdb174569e295016",
+          "header": [
+            "ride_id",
+            "rideable_type",
+            "started_at",
+            "ended_at",
+            "start_station_name",
+            "start_station_id",
+            "end_station_name",
+            "end_station_id",
+            "start_lat",
+            "start_lng",
+            "end_lat",
+            "end_lng",
+            "member_casual"
+          ]
+        },
+        {
+          "name": "202606-citibike-tripdata_1.csv",
+          "size_bytes": 195286928,
+          "sha256": "d7406c569e7761ce8261a8e65dd79982cbf3c14becb46dcd5534e47e9e20826d",
+          "header": [
+            "ride_id",
+            "rideable_type",
+            "started_at",
+            "ended_at",
+            "start_station_name",
+            "start_station_id",
+            "end_station_name",
+            "end_station_id",
+            "start_lat",
+            "start_lng",
+            "end_lat",
+            "end_lng",
+            "member_casual"
+          ]
+        },
+        {
+          "name": "202606-citibike-tripdata_3.csv",
+          "size_bytes": 195416226,
+          "sha256": "be9f57b16d392f3124c08c3137df1e6097137900a736ad64812289465f1f5e69",
+          "header": [
+            "ride_id",
+            "rideable_type",
+            "started_at",
+            "ended_at",
+            "start_station_name",
+            "start_station_id",
+            "end_station_name",
+            "end_station_id",
+            "start_lat",
+            "start_lng",
+            "end_lat",
+            "end_lng",
+            "member_casual"
+          ]
+        },
+        {
+          "name": "202606-citibike-tripdata_2.csv",
+          "size_bytes": 195064488,
+          "sha256": "98fabf318045f65f3b9b047e7c9073dd9fa118a406304f0b79493ad642f4acaf",
+          "header": [
+            "ride_id",
+            "rideable_type",
+            "started_at",
+            "ended_at",
+            "start_station_name",
+            "start_station_id",
+            "end_station_name",
+            "end_station_id",
+            "start_lat",
+            "start_lng",
+            "end_lat",
+            "end_lng",
+            "member_casual"
+          ]
+        }
+      ]
+    }
+  ]
+}

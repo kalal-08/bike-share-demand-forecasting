@@ -1,0 +1,212 @@
+{
+  "status": "BATCH2_PASS_RESEARCH_SCOPE",
+  "full_stage5_pass": false,
+  "accepted_manifest": {
+    "path": "C:\\Users\\BIT\\Documents\\Repo\\bike-share-project\\bike-share-demand-forecasting\\data\\v2\\stage5\\batch2_february_v1\\accepted_manifest.json",
+    "sha256": "601f5ecceb331ae00a979449a7749f5df9b3b09c4816b9a3109d6e6bccc5464e"
+  },
+  "event_cache": {
+    "bytes": 1807,
+    "path": "C:\\Users\\BIT\\Documents\\Repo\\bike-share-project\\bike-share-demand-forecasting\\data\\v2\\stage5\\batch2_february_v1\\event_cache\\event_cache_manifest.json",
+    "sha256": "b2bbfb636ada10a3befc579cc7415a0d85d9ac2d39741598f7358040eb7c044b"
+  },
+  "replay_manifest": {
+    "bytes": 1481,
+    "path": "C:\\Users\\BIT\\Documents\\Repo\\bike-share-project\\bike-share-demand-forecasting\\data\\v2\\stage5\\batch2_february_v1\\runs\\no_move_v1\\manifest.json",
+    "sha256": "e7b217ac07ddcf23bddc6487fbf519c5649111d3e01b887491544d63f000a608"
+  },
+  "source_counts": {
+    "global_quality_flags": {
+      "end_id_unassigned": 8058,
+      "end_time_unresolved": 0,
+      "start_id_unassigned": 1119,
+      "start_time_unresolved": 0
+    },
+    "limitation": "Unassigned endpoints are diagnostic source counts, not invented flows or proven calendar totals.",
+    "outside_scope_rows": 1218399,
+    "scope": "SELECTED_NODE_EVENT_WINDOW_OR_UNRESOLVED_NODE_TIME",
+    "scoped_dispositions": {
+      "calendar_total_coverage": "NOT_VERIFIED",
+      "considered_trips": 1045,
+      "eligible_trips": 1043,
+      "excluded_directional_endpoints": {
+        "arrivals": 1,
+        "departures": 1
+      },
+      "exclusions": {
+        "ELIGIBLE_INFLOW": 509,
+        "ELIGIBLE_INTERNAL": 12,
+        "ELIGIBLE_OUTFLOW": 522,
+        "PRE_ORIGIN_UNDERWAY": 1,
+        "UNRESOLVED_ENDPOINT": 1
+      },
+      "ongoing_arrival_exclusion_rate": 0.0019157088122605363,
+      "ongoing_excluded_arrivals": 1,
+      "otherwise_eligible_arrivals": 522,
+      "physical_identity": "NOT_VERIFIED",
+      "unresolved_time_records": 0
+    },
+    "scoped_occurrences": 1045,
+    "source_disposition_counts": {
+      "ELIGIBLE_INFLOW": 509,
+      "ELIGIBLE_INTERNAL": 12,
+      "ELIGIBLE_OUTFLOW": 522,
+      "OUTSIDE_SELECTED_SCOPE": 1218399,
+      "PRE_ORIGIN_UNDERWAY": 1,
+      "UNRESOLVED_ENDPOINT": 1
+    },
+    "source_rows": 1219444
+  },
+  "outcomes": {
+    "accepted_departures": 498,
+    "external_returns_rejected": 44,
+    "full_dock_return_rate": 0.08445297504798464,
+    "full_dock_returns": 44,
+    "internal_diversions": 0,
+    "offered_events": 1055,
+    "outstanding_internal_trips": 0,
+    "queue_status": "NOT_APPLICABLE",
+    "rejected_departures": 36,
+    "rental_rejection_rate": 0.06741573033707865,
+    "successful_returns": 477,
+    "suppressed_returns": 0
+  },
+  "validation": {
+    "capacity_violations": 0,
+    "claim": "Synthetic replay mechanics, not observed service failures",
+    "conservation_violations": 0,
+    "events_checked": 1055,
+    "planning_hash": "7117b84faf9831137ccc1a8647535af6133095b9e84e68876a12c254f8de45df",
+    "replay_hash": "0a94b4bb1663c986d8f695eb83a1d43f8ae299ebf6653baaf142c0a901849322",
+    "result_hash": "793428d945320f6c4a4518e19234ad147e977b7d093f0742fe23988c6151ad11",
+    "status": "PASS_SYNTHETIC_REPLAY"
+  },
+  "zero_source_reparse_cache": true,
+  "owner_trace_review": "OWNER_ACCEPTED_BOTH_TRACES",
+  "compatibility_scope": "24_MONTHS_METADATA_ONLY",
+  "replayed_source_months": [
+    "2026-02"
+  ],
+  "accounting": {
+    "authorization_sha256": "a84aaccdde5c7cdd3e7434189648542320973c23f6246d35999dc6439150ec39",
+    "elapsed_seconds": 511.2932734489441,
+    "phases": {
+      "cache_and_acceptance": {
+        "seconds": 0.22974249999970198,
+        "started_epoch": 1793953871.8408816,
+        "status": "COMPLETE"
+      },
+      "event_cache_publication": {
+        "seconds": 0.28548780002165586,
+        "started_epoch": 1793953870.8438256,
+        "status": "COMPLETE"
+      },
+      "input_authentication": {
+        "seconds": 43.7081509999698,
+        "started_epoch": 1793953821.0629613,
+        "status": "COMPLETE"
+      },
+      "no_move_replay_and_independent_validation": {
+        "seconds": 0.6733631000388414,
+        "started_epoch": 1793953871.1480057,
+        "status": "COMPLETE"
+      },
+      "pinned_identity_classification": {
+        "seconds": 1.9492028000531718,
+        "started_epoch": 1793953868.8756926,
+        "status": "COMPLETE"
+      },
+      "single_source_extraction": {
+        "seconds": 4.0624887000303715,
+        "started_epoch": 1793953864.7937527,
+        "status": "COMPLETE"
+      }
+    },
+    "prior_charges_preserved": true,
+    "prior_phase_attempts": [
+      {
+        "name": "input_authentication",
+        "started_epoch": 1793953532.7669098,
+        "status": "STARTED"
+      }
+    ],
+    "reservations": {
+      "authentication_bytes": 11257717874,
+      "derived_rows": 3664632,
+      "extraction_attempts": 1,
+      "identity_keys": 1045,
+      "identity_probes": 5225,
+      "identity_selects": 15,
+      "outcome_rows": 1055,
+      "source_bytes": 218250169,
+      "source_rows": 1219444
+    },
+    "resources": {
+      "minimum_available_ram_bytes": 8898723840,
+      "minimum_free_disk_bytes": 50655834112,
+      "peak_additional_disk_bytes": 8634947,
+      "peak_rss_bytes": 306479104,
+      "rss_includes_processing_children": true,
+      "runtime_seconds": 51.12320119992364
+    },
+    "status": "BATCH2_CLOSED_ACCEPTED",
+    "closure_authentication_bytes": 6819574,
+    "accepted_at_elapsed_seconds": 339.6004548072815
+  },
+  "phase_times": {
+    "cache_and_acceptance": {
+      "seconds": 0.22974249999970198,
+      "started_epoch": 1793953871.8408816,
+      "status": "COMPLETE"
+    },
+    "event_cache_publication": {
+      "seconds": 0.28548780002165586,
+      "started_epoch": 1793953870.8438256,
+      "status": "COMPLETE"
+    },
+    "input_authentication": {
+      "seconds": 43.7081509999698,
+      "started_epoch": 1793953821.0629613,
+      "status": "COMPLETE"
+    },
+    "no_move_replay_and_independent_validation": {
+      "seconds": 0.6733631000388414,
+      "started_epoch": 1793953871.1480057,
+      "status": "COMPLETE"
+    },
+    "pinned_identity_classification": {
+      "seconds": 1.9492028000531718,
+      "started_epoch": 1793953868.8756926,
+      "status": "COMPLETE"
+    },
+    "single_source_extraction": {
+      "seconds": 4.0624887000303715,
+      "started_epoch": 1793953864.7937527,
+      "status": "COMPLETE"
+    }
+  },
+  "retained_stage5_bytes": 9534832,
+  "event_cache_bytes": 3524839,
+  "telemetry_limitations": [
+    "Original interrupted authentication peak RSS was not durably preserved; resumed worker peak is recorded.",
+    "Source-byte reservations are logical whole-file charges, not measured device I/O.",
+    "SQLite lookup work is bounded by keys/probes/SELECTs; device I/O is not separately established.",
+    "Resource sampling does not prove an unsampled instantaneous maximum."
+  ],
+  "tests": {
+    "reused_batch1": 37,
+    "adapter_publication_run": "13 passed in 2.03s",
+    "post_guard_revision": "8 passed in 1.23s",
+    "broader_suite": "NOT_RERUN"
+  },
+  "recovery": {
+    "original_observation": "data/v2/stage5/batch2_february_v1/authentication_recovery_observation.json",
+    "guard_revision": "data/v2/stage5/batch2_february_v1/guard_revision.json",
+    "incomplete_authentication_charge_preserved": true,
+    "source_reextractions": 0,
+    "runtime_reset": false,
+    "budget_increase": false
+  },
+  "batch3": "NOT_STARTED",
+  "stage6": "NOT_STARTED"
+}

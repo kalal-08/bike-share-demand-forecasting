@@ -1,0 +1,15 @@
+{
+  "date": "2026-10-23",
+  "scope": "ISOLATED_REGRESSION_ONLY_ACTIVE_MAY_BUILD_UNCHANGED",
+  "test": "tests/v2/test_source_once_integration.py::test_watchdog_and_row_checks_do_not_run_overlapping_censuses",
+  "command": ".venv-v2/Scripts/python.exe -B -m pytest tests/v2/test_source_once_integration.py::test_watchdog_and_row_checks_do_not_run_overlapping_censuses -q -p no:cacheprovider --tb=short --basetemp=data/v2/stage1/source_once_may_1/synthetic-sampler-red-018",
+  "returncode": 1,
+  "pytest_seconds": 0.58,
+  "result": "EXPECTED_RED_SECOND_CENSUS_RETURNED_TRUE_WHILE_FIRST_CENSUS_WAS_ACTIVE",
+  "production_module_modified": false,
+  "source_csv_rows": 0,
+  "identity_builds_started_by_test": 0,
+  "isolated_test_peak_rss": "NOT_CAPTURED",
+  "charge": "Within existing unrefunded 1200-second May synthetic reservation; live worker wall time remains chargeable.",
+  "next_action": "Apply and verify a sampler-only fix at an authenticated identity checkpoint, never by restarting the current uncheckpointed build."
+}

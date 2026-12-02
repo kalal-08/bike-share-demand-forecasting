@@ -1,0 +1,10 @@
+{
+  "check_specific_exception": {
+    "ceiling": 5000000,
+    "receipt": "snapshot_retry_parse_exception.json",
+    "scope": "ADR-0008 cached April only; general limit unchanged; no automatic retry"
+  },
+  "limit": 500000,
+  "note": "Initial cached April audit retained 250000 rows; conservatively charge one extra decoded row from the pre-review iterator bug. The fixed iterator now checks the cap before requesting the next record. Repeated parsing and failed batches consume durable reservations.",
+  "reserved_rows": 1906001
+}

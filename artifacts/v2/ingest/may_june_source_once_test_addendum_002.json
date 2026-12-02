@@ -1,0 +1,12 @@
+{
+  "scope": "WINDOWS_ABRUPT_EXIT_HARNESS_REGRESSION",
+  "authority": "Routine scoped fixes and testing within the existing May grant",
+  "charged_to_month": "2026-05",
+  "additional_reserved_seconds_without_refund": 300,
+  "total_synthetic_reserved_seconds": 1200,
+  "may_total_seconds_unchanged": 14400,
+  "combined_total_seconds_unchanged": 36000,
+  "expected_exit_code_unchanged": 83,
+  "native_failure_preserved": "3221225477 (Windows access violation); exact native DLL cause NOT_VERIFIED",
+  "note": "Windows hard termination tests the same checkpoint boundaries without invoking process DLL-detach cleanup. All recovery and fail-closed assertions remain required."
+}

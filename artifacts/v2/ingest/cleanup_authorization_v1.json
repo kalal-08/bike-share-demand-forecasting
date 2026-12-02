@@ -1,0 +1,16 @@
+{
+  "date": "2026-10-24",
+  "status": "OWNER_APPROVED_SCOPED_CLEANUP",
+  "authority": "Current goal attachment: CITI BIKE V2 — EXISTING THREE-MONTH CLEANUP AND OCTOBER READINESS",
+  "attachment_sha256": "bbede683e013eb23ea095ac6cecc3aaad5912d0024311d910177b403d526fa57",
+  "boundary": "data/v2/stage1/",
+  "authorization_applies_only_to": "Individually reviewed project-owned disposable files with complete dependency, preservation and writer checks",
+  "protected": ["raw archives", "accepted real objects", "required identity generations", "required recovery checkpoints", "manifests", "provenance", "frozen code", "authorization/resource/failure receipts", "uncertain files"],
+  "retention_amendments_authorized": false,
+  "october_execution_authorized": false,
+  "future_month_execution_authorized": false,
+  "future_cleanup_policy": "PROPOSE_ONLY",
+  "limits_inherited_from": "may_june_completion_authorization_v2.json: physical_limits",
+  "no_counter_refunds": true,
+  "no_git_mutations": true
+}

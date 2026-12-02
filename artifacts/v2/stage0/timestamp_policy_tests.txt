@@ -1,0 +1,4 @@
+COMMAND: .venv/Scripts/python.exe -m pytest tests/test_stage0_followup.py -k dst_day_grid or normal_spring or fall_quarantine or ambiguous_time -q
+EXIT: 0
+.....                                                                    [100%]
+5 passed, 5 deselected in 0.07s

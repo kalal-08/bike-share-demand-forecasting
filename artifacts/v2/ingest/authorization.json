@@ -1,0 +1,62 @@
+{
+  "date": "2026-10-21T09:15:53.9194596Z",
+  "scope": "STAGE1_IMPLEMENTATION_AND_ONE_CACHED_APRIL_INITIAL_BATCH",
+  "owner_authorization": "Explicit user request: PLEASE IMPLEMENT THIS PLAN, including the audited Stage 1 kickoff and resource defaults.",
+  "branch": "stage/0-admission",
+  "head": "f8b86c7141642e7b3f51451bd76b1e5b291ab07b",
+  "stage0_decision": "CONDITIONAL_PASS_UNCHANGED",
+  "stage1_status": "IMPLEMENTED_PENDING_AUTHENTIC_BATCH",
+  "overall_stage1_pass": false,
+  "stage2_authorized": false,
+  "source_requests": 0,
+  "postgresql_writes": 0,
+  "dependency_changes": 0,
+  "git_mutations": 0,
+  "limits": {
+    "max_rows": 5000000,
+    "max_seconds": 3600,
+    "max_rss": 2147483648,
+    "max_disk": 4294967296,
+    "min_free": 10737418240,
+    "min_available_start": 1073741824,
+    "min_available_runtime": 536870912,
+    "max_member_bytes": 1073741824,
+    "max_uncompressed_bytes": 2147483648,
+    "max_ratio": 100,
+    "batch_size": 1000
+  },
+  "preflight": {
+    "available_ram_bytes": 12854493184,
+    "free_disk_bytes": 133993680896,
+    "archive_bytes": 164592563,
+    "preexisting_files_fingerprinted": 129,
+    "preexisting_drift": [],
+    "checkpoint_private": "data/v2/stage1/checkpoint-20261021-initial",
+    "separate_accounting": "data/v2/stage1/april_initial/accounting.json"
+  },
+  "source_zip_sha256": "fefc1fca369818baeb9206792e02a098b71b59f263064b6627b42317965e2ffb",
+  "expected_members": 4,
+  "prior_verified_rows": 3860371,
+  "code_and_config_hashes": {
+    "src/v2/cli.py": "e3bf84bc9f80a70424f1183b0804be4dcac054e8fb93b22e9f1bf0c48c3c5e1f",
+    "src/v2/data/ingest.py": "21ce78892283779d18748261685debcf6c46d10e1396f4efd92f125578a2494c",
+    "src/v2/data/canonical.py": "e7aec8de50f40ae203c884c33d93c41897fa2e65db5a0b921ee7ae11cce0bb37",
+    "configs/v2/sources.json": "c65ff31eed94c3897213cc54b16f0a2ad553fd44a1c2d22fb7714b73370a172a",
+    "src/v2/contracts/trip.py": "88cd41450b3075028ba6085c1e1eb6e691e71ced911222d269c900ed1dd5307d",
+    "src/v2/data/archive.py": "f9592fbfb4046efa223c9a02d0ade493bbdb7d2e8c7c9c61f59ec3a7329d3bce",
+    "src/v2/contracts/archive.py": "52ca4e88589866bbe01640669a2b0b535d4f388ad8d2694e1b3a86cd692cdabc",
+    "src/v2/data/zipstream.py": "e171ddde86767322e8ea75c866d14eec059b8b51fc89ccfeb365c883faa0aa17"
+  },
+  "review": {
+    "status": "IMPORTANT_FINDINGS_FIXED_WITH_RED_GREEN_TESTS",
+    "reviewer": "stage1_code_review",
+    "important_fixes": [
+      "Explicit UTC DuckDB session",
+      "Exact provenance, direction and retained-record coverage before publication",
+      "Authenticated COMPLETE public verification with explicit caller guard"
+    ],
+    "deferred_minor": "End-to-end target/mapping cache selection awaits the authorized downstream mapping interface."
+  },
+  "source_command": ".venv-v2/Scripts/python.exe -B -m src.v2.cli ingest --config configs/v2/sources.json --months 2026-04 --report artifacts/v2/ingest/initial_ingest.json",
+  "next_stop": "One cached-April ingestion and authenticated verification only; no automatic source retry or additional month."
+}

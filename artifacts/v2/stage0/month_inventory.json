@@ -123,7 +123,12 @@
     "listing_sha256": "78acb094f2bd10402f4ed3b6bb639ad3da7b647e3b13668371ef76fa30c0393d",
     "size_bytes": 667113932,
     "source_month": "2025-11",
-    "status": "PARTIAL_DOWNLOAD_TIMEOUT"
+    "status": "OFFICIAL_RANGE_SAMPLES_VERIFIED",
+    "sample_members": [
+      "202511-citibike-tripdata_4.csv",
+      "202511-citibike-tripdata_1.csv"
+    ],
+    "source_timezone": "NOT_VERIFIED"
   },
   {
     "archive_url": "https://s3.amazonaws.com/tripdata/202512-citibike-tripdata.zip",
@@ -159,19 +164,28 @@
     "listing_sha256": "6a84b6fc4a125cd48bd0ccf68ed24fcec73942582ea9a403635a768c3c331aaa",
     "size_bytes": 574841304,
     "source_month": "2026-03",
-    "status": "LISTED_NOT_DOWNLOADED"
+    "status": "OFFICIAL_RANGE_SAMPLES_VERIFIED",
+    "sample_members": [
+      "202603-citibike-tripdata_3.csv",
+      "202603-citibike-tripdata_1.csv"
+    ],
+    "source_timezone": "NOT_VERIFIED"
   },
   {
     "archive_url": "https://s3.amazonaws.com/tripdata/202604-citibike-tripdata.zip",
-    "integrity": "LOCAL_ZIP_MEMBER_CRC_SHA256_PASS",
+    "integrity": "LOCAL_ZIP_MEMBER_CRC_SHA256_FULL_CSV_PASS",
     "listed_objects": 1,
     "listing_sha256": "aec575d13413177e9f07a690049e0e53551cd9b564528b29d22872efe9f8f7fb",
     "size_bytes": 164592563,
     "source_month": "2026-04",
-    "status": "CACHED_LOCAL_BYTES_VERIFIED",
+    "status": "CACHED_FULL_SNAPSHOT_VERIFIED",
     "zip_sha256": "fefc1fca369818baeb9206792e02a098b71b59f263064b6627b42317965e2ffb",
     "remote_byte_identity": "NOT_VERIFIED",
-    "full_row_count": "NOT_VERIFIED"
+    "full_row_count": 3860371,
+    "source_snapshot_complete": true,
+    "calendar_window_complete": "NOT_VERIFIED",
+    "historical_identity_validity": "NOT_VERIFIED",
+    "verification_report": "snapshot_memory_recovery_verification.json"
   },
   {
     "archive_url": "https://s3.amazonaws.com/tripdata/202605-citibike-tripdata.zip",

@@ -1,0 +1,118 @@
+{
+  "verification": {
+    "production_historical_identity": "NOT_VERIFIED",
+    "typed_verification": "NOT_EXECUTED",
+    "prior_independent_identity_proof": "PASS_REUSED_PINNED_EXPORT",
+    "cache": "NOT_EXECUTED",
+    "durable_output_descriptor": "PASS_PROSPECTIVE_NOT_BACKDATED",
+    "full_output_correspondence": "INTERRUPTED_RUNTIME_INCOMPLETE",
+    "post_verification_large_file_preservation": "NOT_EXECUTED",
+    "candidate_manifest": false,
+    "accepted_manifest": false,
+    "original_receipts_and_lineage": "PASS_AUTHENTICATED",
+    "calendar_completeness": "NOT_VERIFIED"
+  },
+  "stage1_cumulative_charged_seconds": 19187.597926199785,
+  "runtime_overshoot_seconds": 0.12999149993993342,
+  "cumulative_reserved_rows": 22516000,
+  "june_cumulative_seconds": 8400.318240199937,
+  "phase_timings": {
+    "operations": [
+      {
+        "operation": "execution_lineage_authentication",
+        "seconds": 0.07816630008164793,
+        "started_monotonic": 735762.1318131,
+        "status": "PASS"
+      },
+      {
+        "operation": "authenticate_retained_proofs_and_original_recipe",
+        "seconds": 20.689232400036417,
+        "started_monotonic": 735762.2278495,
+        "status": "PASS"
+      },
+      {
+        "operation": "durable_retained_output_descriptor",
+        "seconds": 6.745780800003558,
+        "started_monotonic": 735782.9298334,
+        "status": "PASS"
+      },
+      {
+        "operation": "reuse_independent_identity_proof",
+        "seconds": 50.48761029995512,
+        "started_monotonic": 735789.6860976,
+        "status": "PASS"
+      },
+      {
+        "operation": "independent_all_output_value_correspondence",
+        "started_monotonic": 735840.1848922,
+        "status": "ACTIVE"
+      }
+    ]
+  },
+  "next_scope": "Propose additional June-only verification budget with checkpointed/better-bounded correspondence; no new source rows/downloads. Remaining21 plan prepared, execution not ready or authorized.",
+  "remaining_june_processing_seconds": 0,
+  "june_reserved_rows": 5390000,
+  "preservation": {
+    "code_pin_mismatches": [],
+    "old_small_receipts_checked": 60,
+    "original_code_files_checked": 17,
+    "rounded_timestamp_mismatches": [],
+    "verification_code_files_checked": 22,
+    "timestamp_precision_note": "Grant numeric mtime_ticks exceeded the JavaScript safe-integer range and lost sub-microsecond precision during JSON serialization. No grant was rewritten. Size/path and rounded-time comparisons pass; this is not an exact timestamp preservation proof. Future ticks must be strings.",
+    "original_private_files": 239,
+    "raw_data_deleted": false,
+    "old_failed_receipts_rewritten": false,
+    "size_mismatches": [],
+    "old_small_pin_mismatches": [],
+    "post_stop_large_file_hashes_recomputed": false,
+    "prior_8_gib_overshoot_preserved": true
+  },
+  "additional_csv_rows": 0,
+  "full_stage1_pass": false,
+  "june_time_ceiling": 8400.188248699997,
+  "june": "UNACCEPTED",
+  "receipt_hashes": {
+    "data/v2/stage1/june_admission_1/operation_timings.json": "49a42c8542c7f48a20b298384f4f559c081300e75901683b88bb10e18eca02fd",
+    "data/v2/stage1/june_admission_1/resource_stop.json": "614a42d184b07bda029f95905c9b8c9ef6c9fe0f4bca2cd52c65fcd6195f113b",
+    "data/v2/stage1/june_admission_1/output_descriptor.json": "e90d6eb2e0a444e68f8a1ac53873845db718cd5d7b25f50f3c238003e21a4eeb",
+    "data/v2/stage1/june_admission_1/identity_reference.json": "262e60a76a870fbe9dae3860060522c4ca60a507aa9596e70a02b26cbf193c42",
+    "data/v2/stage1/june_admission_1/writer-001.json": "d782090b0ead586a8f5f6e6339cb7e8b9f9c69b2685f93a169818748620a64cd",
+    "data/v2/stage1/june_admission_1/accounting.json": "6ea80d4749114c599fefec6a0472a77b5602c7691a8db7c844852b62ab9455fc",
+    "data/v2/stage1/june_admission_1/launch-001.json": "2d3aa6b2b85665484e5828f5ec9ecbe3f747a777557deddc6c0d2d78e529dfe6"
+  },
+  "stage1": "IN_PROGRESS",
+  "new_admission_namespace_bytes": 193470902,
+  "stage1_time_ceiling": 19187.467934699846,
+  "approved_remaining_seconds": 3062.1589809000725,
+  "stage2_started": false,
+  "retained_stage1_bytes_after_stop": 16225378582,
+  "status": "BLOCKED_JUNE_RUNTIME_BOUNDARY",
+  "additional_charged_seconds": 3062.2889724000124,
+  "additional_row_reservations": 0,
+  "interrupted_correspondence_seconds_derived": 2982.111188199953,
+  "stage0": "CONDITIONAL_PASS",
+  "resources": {
+    "minimum_available_ram_bytes": 4403748864,
+    "minimum_free_disk_bytes": 129244078080,
+    "peak_additional_disk_bytes": 8822602808,
+    "peak_rss_bytes": 1674543104,
+    "reason": "runtime ceiling",
+    "rss_includes_processing_children": true,
+    "runtime_seconds": 3062.2889724000124,
+    "source_snapshot_complete": false,
+    "status": "BLOCKED"
+  },
+  "reported_exit_code": 1,
+  "correspondence_progress": {
+    "total_required_rows": 13939717,
+    "exact_rows_checked_at_stop": "NOT_VERIFIED",
+    "complete_phase_proof": false,
+    "note": "Observed stdout progress is not a durable completed correspondence proof and must not be used to skip the prefix.",
+    "last_observed_stdout_rows": 11500000,
+    "prefix_reuse_authorized": false
+  },
+  "prior_june_seconds": 5338.029267799924,
+  "date": "2026-10-22",
+  "session": 64438,
+  "source_workers": []
+}

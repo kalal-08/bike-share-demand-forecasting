@@ -1,0 +1,10 @@
+{
+  "accounting_authority": "parse_budget.json",
+  "ceiling": 8000000,
+  "diagnostic_status": "PASS_SOURCE_SNAPSHOT_ONLY",
+  "prior_reserved_rows": 4067001,
+  "reserved_rows": 7931001,
+  "run_id": "snapshot_memory_recovery-20261020T203348",
+  "scope": "ADR-0008 single cached-April experiment",
+  "status": "CLOSED_NO_RETRY"
+}

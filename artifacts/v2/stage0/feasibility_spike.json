@@ -1,14 +1,26 @@
 {
   "status": "BLOCKED",
-  "reason": "Source timezone and authentic DST interpretation are not established. Per the approved plan, do not manufacture a real-source UTC forecasting/simulation proof from naive timestamps.",
+  "reason": "Owner-approved cached-April precheck disqualifies all seven fixed origins through observed missing-endpoint uncertainty. Full archive scan stopped as requested; positive complete-window baseline remains NOT_VERIFIED.",
+  "source_time_policy_version": "NY_WALL_PROVISIONAL_V1",
+  "policy_basis": "OWNER_APPROVED_PROVISIONAL",
+  "provider_timezone_verified": false,
   "real_source_parsing": "250000 cached April rows retained; four member CRC/SHA-256 checks passed",
-  "canonical_utc_station_hour": "NOT_RUN",
-  "origin_features_and_baseline": "NOT_RUN",
+  "canonical_utc_station_hour": "PASS_BOUNDED_PARTIAL_SAMPLE; 13440 masked buckets, no complete counts",
+  "origin_features_and_baseline": "Eligibility executed; 0 of 960 eligible, positive real-source prediction NOT_VERIFIED",
   "synthetic_transfer_on_real_source_trajectory": "NOT_RUN",
   "sanitized_real_source_json_pack": "NOT_RUN",
   "dependency_only_toy_smoke": "PASS; see dependency_compatibility.json; not the end-to-end spike",
   "cohort_stations_admitted": 0,
   "modeling_time_slice_hours_admitted": 0,
-  "limits": {"cohort_max": 20, "time_slice_hours_max": 336, "source_record_parse_max": 500000, "source_download_max_bytes": 2147483648, "command_runtime_max_seconds": 1800},
-  "next_requirement": "Authentic DST source sample and accepted source-time policy, then rerun the bounded end-to-end spike before claiming admission."
+  "limits": {
+    "cohort_max": 20,
+    "time_slice_hours_max": 336,
+    "source_record_parse_max": 500000,
+    "source_download_max_bytes": 2147483648,
+    "command_runtime_max_seconds": 1800
+  },
+  "next_requirement": "Stop for owner direction; no automatic alternative origins/cohort, archive scan, gate change or Stage 1.",
+  "latest_probe": "april_precheck.json",
+  "remaining_blocker": "Missing station endpoints disqualify all seven approved April origins. Earlier provisional UTC/columnar proof remains valid but does not establish a positive eligible forecast.",
+  "authentic_dst_samples": "PASS_PARTIAL_EXAMPLES_ONLY"
 }

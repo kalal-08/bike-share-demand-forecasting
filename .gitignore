@@ -7,7 +7,31 @@ artifacts/v2/stage0/private/
 *.duckdb
 *.dump
 .env
+.env.*
+!.env.example
 pgpass.conf
+*.pem
+*.key
+
+# Local databases, archives, extraction directories and scratch work
+*.sqlite
+*.sqlite3
+*.sqlite-wal
+*.sqlite-shm
+*.db
+*.db-wal
+*.db-shm
+*.duckdb.wal
+*.zip
+/20[0-9][0-9]-[01][0-9]/
+/scratch/
+
+# Documentation, historical plans and compact evidence remain publishable.
+# Only disposable editor copies are excluded; versioned scientific history stays.
+*.bak
+*.tmp
+*.orig
+*~
 
 # Python cache
 __pycache__/

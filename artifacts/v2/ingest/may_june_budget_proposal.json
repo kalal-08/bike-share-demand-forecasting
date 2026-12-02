@@ -1,0 +1,191 @@
+{
+  "date": "2026-10-21",
+  "status": "PROPOSED_AWAITING_COMBINED_LIMIT_APPROVAL",
+  "scope": "One cached May batch followed automatically by one cached June batch only if May passes",
+  "owner_authority": "May exact limits approved; June scope approved. Higher combined rows/runtime/disk limits below require one approval before either source scan. No confirmation between months after that approval.",
+  "archives": [
+    {
+      "source_month": "2026-05",
+      "path": "data/raw/202605-citibike-tripdata.zip",
+      "zip_bytes": 916981226,
+      "zip_sha256": "b9461221fb7ce806d5274b046b4de46414a1d1116ba2bc46c6a870b7bda71adf",
+      "fresh_whole_zip_hash_matches_prior_pin": true,
+      "recorded_official_url": "https://s3.amazonaws.com/tripdata/202605-citibike-tripdata.zip",
+      "size_matches_recorded_official_listing": true,
+      "official_listing_sha256": "4723970140a9186e2e3046cf3c069bafbadaa3983b9eb22363ed1a3a27b55605",
+      "provider_checksum": "NOT_VERIFIED",
+      "remote_byte_identity": "NOT_VERIFIED",
+      "independent_member_list": "NOT_VERIFIED",
+      "member_set_basis": "All members of the pinned local ZIP; central directory matches prior local member CRC/byte metadata",
+      "prior_member_crc_sha_header_checks": "PASS_LOCAL_BYTE_EOF_AUDIT_NO_LOGICAL_ROW_COUNTS",
+      "members": [
+        {
+          "name": "202605-citibike-tripdata_3.csv",
+          "size_bytes": 195494608,
+          "sha256": "6cfaa1a752222eadabdb8e47236cdc3549f016a74707c90c9beb3221723b4241",
+          "crc32": "60171c52"
+        },
+        {
+          "name": "202605-citibike-tripdata_2.csv",
+          "size_bytes": 195312557,
+          "sha256": "bc6b3fafb6a65f9589e70136b13eb0aac93886f8d67927a85861eca920b4f20a",
+          "crc32": "6ca6fe40"
+        },
+        {
+          "name": "202605-citibike-tripdata_1.csv",
+          "size_bytes": 195154599,
+          "sha256": "6b418240f547d342c68695cdb38e1619adca985f234166b957c115a62348d774",
+          "crc32": "f5b3fa02"
+        },
+        {
+          "name": "202605-citibike-tripdata_5.csv",
+          "size_bytes": 136038148,
+          "sha256": "750af4dc9b9800912701ea3aedf9b340759e7ac591aeb2aa4a699982bd93927c",
+          "crc32": "71a98468"
+        },
+        {
+          "name": "202605-citibike-tripdata_4.csv",
+          "size_bytes": 194980612,
+          "sha256": "6b6053800f33a3105e6e75ee0b953bb78151d772254daf3cfd752771a436d9d4",
+          "crc32": "6a03fe08"
+        }
+      ]
+    },
+    {
+      "source_month": "2026-06",
+      "path": "data/raw/202606-citibike-tripdata.zip",
+      "zip_bytes": 1051241498,
+      "zip_sha256": "4ba77e6422cee141041638f988281c13e5ebf72bd9e5ab89638eb5d7d3763f60",
+      "fresh_whole_zip_hash_matches_prior_pin": true,
+      "recorded_official_url": "https://s3.amazonaws.com/tripdata/202606-citibike-tripdata.zip",
+      "size_matches_recorded_official_listing": true,
+      "official_listing_sha256": "1744ac3385f3cb49cd2b0c70f731d32c167a2eee53bb5fd648f3754943f4201f",
+      "provider_checksum": "NOT_VERIFIED",
+      "remote_byte_identity": "NOT_VERIFIED",
+      "independent_member_list": "NOT_VERIFIED",
+      "member_set_basis": "All members of the pinned local ZIP; central directory matches prior local member CRC/byte metadata",
+      "prior_member_crc_sha_header_checks": "PASS_LOCAL_BYTE_EOF_AUDIT_NO_LOGICAL_ROW_COUNTS",
+      "members": [
+        {
+          "name": "202606-citibike-tripdata_6.csv",
+          "size_bytes": 75256685,
+          "sha256": "53a4c9873f81aa4c792b515bafeb86e4151f5c601bfd91f0deb6c5f0f99baec6",
+          "crc32": "32b5132e"
+        },
+        {
+          "name": "202606-citibike-tripdata_5.csv",
+          "size_bytes": 195251733,
+          "sha256": "a27fb6d40126223e8dc76d1373bc645ef326611b5f9e8086b839ad24f5fe49a3",
+          "crc32": "ae46720d"
+        },
+        {
+          "name": "202606-citibike-tripdata_4.csv",
+          "size_bytes": 194964600,
+          "sha256": "3aab1cbf896d7db7caef4661c05f745a35d2b81254f113decdb174569e295016",
+          "crc32": "10975255"
+        },
+        {
+          "name": "202606-citibike-tripdata_1.csv",
+          "size_bytes": 195286928,
+          "sha256": "d7406c569e7761ce8261a8e65dd79982cbf3c14becb46dcd5534e47e9e20826d",
+          "crc32": "ddb3b221"
+        },
+        {
+          "name": "202606-citibike-tripdata_3.csv",
+          "size_bytes": 195416226,
+          "sha256": "be9f57b16d392f3124c08c3137df1e6097137900a736ad64812289465f1f5e69",
+          "crc32": "b0868f5a"
+        },
+        {
+          "name": "202606-citibike-tripdata_2.csv",
+          "size_bytes": 195064488,
+          "sha256": "98fabf318045f65f3b9b047e7c9073dd9fa118a406304f0b79493ad642f4acaf",
+          "crc32": "e2c47152"
+        }
+      ]
+    }
+  ],
+  "estimates": {
+    "basis": "April 753543600 uncompressed bytes / 3860371 observed rows; extrapolation only, not May/June measured counts",
+    "may_rows": 4697651,
+    "june_rows": 5385460,
+    "total_new_rows": 10083111,
+    "expected_runtime_minutes_per_month": "30-50; June includes a larger inherited canonical snapshot; not a guarantee",
+    "storage_basis": "Reuse existing finalizer with immutable versioned cross-month reconciliation. Preserve old snapshots/failures and allow derived collection outputs and bounded disk-backed identity/spill data."
+  },
+  "prior_history": {
+    "april_workspace": "data/v2/stage1/april_fresh_verify_1",
+    "april_manifest_sha256": "ce1429ddac38c9506e580fa8b0adbf464623d2ed7432518e59cc6ef55f5d5cb5",
+    "reserved_rows": 7728000,
+    "elapsed_seconds": 2877.2418560999213,
+    "closed_unchanged": true
+  },
+  "proposed_month_limits": [
+    {
+      "month": "2026-05",
+      "workspace": "data/v2/stage1/may_initial",
+      "max_new_row_reservations": 5500000,
+      "max_new_runtime_seconds": 3600,
+      "max_new_disk_bytes": 6442450944
+    },
+    {
+      "month": "2026-06",
+      "workspace": "data/v2/stage1/june_initial",
+      "max_new_row_reservations": 6500000,
+      "max_new_runtime_seconds": 3600,
+      "max_new_disk_bytes": 8589934592
+    }
+  ],
+  "proposed_combined_limits": {
+    "max_new_row_reservations": 12000000,
+    "cumulative_stage1_row_ceiling": 19728000,
+    "max_new_runtime_seconds": 7200,
+    "cumulative_stage1_runtime_upper_seconds": 10077.241856099921,
+    "max_new_disk_bytes": 15032385536,
+    "max_total_retained_stage1_disk_bytes": 19327352832,
+    "max_aggregate_processing_rss_bytes": 2147483648,
+    "min_free_disk_bytes": 10737418240,
+    "min_available_ram_start_bytes": 1073741824,
+    "min_available_ram_runtime_bytes": 536870912,
+    "max_member_uncompressed_bytes": 1073741824,
+    "max_archive_uncompressed_bytes": 2147483648,
+    "max_member_compression_ratio": 100,
+    "reservation_batch_rows": 1000
+  },
+  "accounting_policy": {
+    "preflight_audit_conservative_charge_seconds": 60,
+    "preflight_charge_scope": "Reserve inside May's 3600 seconds for the combined metadata/hash preflight; not an extra allowance or a change to April accounting.",
+    "new_month_counters_start_at_zero": "New counters only; explicitly link immutable prior history and monotonic combined reservations/runtime; never reset old counters.",
+    "source_rows": "Only fresh May/June CSV rows consume new CSV reservations; EOF/failed/durable unused reservations not refunded.",
+    "parquet_reconciliation": "Previously accepted April/May Parquet reads are separately reported and charged to current source-processing clock; no CSV reparse.",
+    "disk": "Includes failed outputs, staging, identity ledgers, versioned collection outputs and spill. Per-month, combined-new and total-retained caps all bind.",
+    "runtime": "Includes archive hashing, parsing, parent/output authentication, cross-month reconciliation, publication and zero-reparse cache checks. Synthetic-test time reported separately.",
+    "attempts": 1,
+    "attempts_per_month": 1,
+    "automatic_retry": false,
+    "continue_may_to_june": "Only after accepted May integrity/reconciliation/cache checks PASS and remaining combined capacity preflight PASS; no intermediate owner confirmation.",
+    "stop": "Integrity or contract failure, exhausted per-month or combined bounds, or failed publication/cache authentication. No next month or automatic rebuild after failure."
+  },
+  "scientific_safeguards": {
+    "historical_station_validity": "NOT_VERIFIED",
+    "calendar_window_completeness": "NOT_VERIFIED",
+    "timestamp_policy": "NY_WALL_PROVISIONAL_V1 / OWNER_APPROVED_PROVISIONAL",
+    "cross_month_conflicts": "Quarantine every affected variant in a new immutable version; preserve prior accepted artifacts and provenance, never first/last-write wins."
+  },
+  "observed_preflight": {
+    "retained_stage1_disk_bytes": 3123204983,
+    "available_ram_bytes": 12249337856,
+    "free_disk_bytes": 129826770944,
+    "may_namespace_exists": false,
+    "june_namespace_exists": false,
+    "source_rows_parsed": 0,
+    "downloads": 0,
+    "network_requests": 0
+  },
+  "no_other_months": true,
+  "no_training": true,
+  "no_postgresql_writes": true,
+  "no_dependency_changes": true,
+  "no_git_mutations": true,
+  "no_stage2": true
+}

@@ -1,0 +1,9 @@
+{
+  "private_evidence": "data\\v2\\stage0\\snapshot_final-20261020T195514",
+  "run_id": "snapshot_final-20261020T195514",
+  "runner_code_sha256": "d7dd5954848b970a8fff451412cd48ee133680fe1da67aa06c09f0f157d4c8a7",
+  "scope": "SOURCE_SNAPSHOT_ONLY",
+  "source_snapshot_complete": false,
+  "status": "RUNNING_NOT_COMPLETE",
+  "timestamp_helper_sha256": "95f99a8d124fcc26fbd215e735c6a8384726495e531d89581eaab1063acc651b"
+}

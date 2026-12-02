@@ -1,0 +1,67 @@
+{
+  "historical_active_worker": "June source-once identity build; cleanup forbidden",
+  "current_stage1_ingestion_worker_active": false,
+  "current_cleanup_authorized": false,
+  "terminal_note": "May and June are accepted. The earlier dependency census remains incomplete, so all six paths remain protected and zero deletion is authorized.",
+  "candidates": [
+    {
+      "bytes": 231473152,
+      "classification": "KEEP_DEPENDENCY",
+      "deletion_authorized": false,
+      "dependency_census_complete": false,
+      "path": "C:\\Users\\BIT\\Documents\\Repo\\bike-share-project\\bike-share-demand-forecasting\\data\\v2\\stage1\\june_finalize_1\\duckdb_tmp\\duckdb_temp_storage_DEFAULT-0.tmp"
+    },
+    {
+      "bytes": 103940096,
+      "classification": "KEEP_DEPENDENCY",
+      "deletion_authorized": false,
+      "dependency_census_complete": false,
+      "path": "C:\\Users\\BIT\\Documents\\Repo\\bike-share-project\\bike-share-demand-forecasting\\data\\v2\\stage1\\june_finalize_1\\duckdb_tmp\\duckdb_temp_storage_S128K-0.tmp"
+    },
+    {
+      "bytes": 819200,
+      "classification": "KEEP_DEPENDENCY",
+      "deletion_authorized": false,
+      "dependency_census_complete": false,
+      "path": "C:\\Users\\BIT\\Documents\\Repo\\bike-share-project\\bike-share-demand-forecasting\\data\\v2\\stage1\\june_finalize_1\\duckdb_tmp\\duckdb_temp_storage_S160K-0.tmp"
+    },
+    {
+      "bytes": 1671168,
+      "classification": "KEEP_DEPENDENCY",
+      "deletion_authorized": false,
+      "dependency_census_complete": false,
+      "path": "C:\\Users\\BIT\\Documents\\Repo\\bike-share-project\\bike-share-demand-forecasting\\data\\v2\\stage1\\june_finalize_1\\duckdb_tmp\\duckdb_temp_storage_S32K-0.tmp"
+    },
+    {
+      "bytes": 1310720,
+      "classification": "KEEP_DEPENDENCY",
+      "deletion_authorized": false,
+      "dependency_census_complete": false,
+      "path": "C:\\Users\\BIT\\Documents\\Repo\\bike-share-project\\bike-share-demand-forecasting\\data\\v2\\stage1\\june_finalize_1\\duckdb_tmp\\duckdb_temp_storage_S64K-0.tmp"
+    },
+    {
+      "bytes": 8454144,
+      "classification": "KEEP_DEPENDENCY",
+      "deletion_authorized": false,
+      "dependency_census_complete": false,
+      "path": "C:\\Users\\BIT\\Documents\\Repo\\bike-share-project\\bike-share-demand-forecasting\\data\\v2\\stage1\\june_finalize_1\\duckdb_tmp\\duckdb_temp_storage_S96K-0.tmp"
+    }
+  ],
+  "certified_safe_to_delete_bytes": 0,
+  "dependency_census_complete": false,
+  "inspected_evidence": [
+    "data\\v2\\stage1\\june_admission_2\\accepted\\manifest.json",
+    "data\\v2\\stage1\\source_once_april_pilot_2\\accepted\\manifest.json",
+    "data\\v2\\stage1\\source_once_may_v2\\accepted\\manifest.json",
+    "artifacts\\v2\\ingest\\june_admission_authorization.json",
+    "artifacts\\v2\\ingest\\may_june_completion_authorization_v2.json"
+  ],
+  "mode": "METADATA_ONLY_NO_DELETION",
+  "observed_epoch": 1792787850.3612177,
+  "potential_logical_bytes": 347668480,
+  "required_future_checks": [
+    "Full transitive preservation/reader/cache/code dependency census",
+    "No active workers and exact owner approval before deletion",
+    "Fresh path/file identity and Windows reparse-point confinement check"
+  ]
+}

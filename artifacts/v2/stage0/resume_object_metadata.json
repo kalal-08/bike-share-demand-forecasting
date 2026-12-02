@@ -1,0 +1,28 @@
+[
+  {
+    "url": "https://s3.amazonaws.com/tripdata/202511-citibike-tripdata.zip",
+    "method": "HEAD",
+    "status": 200,
+    "headers": {
+      "Content-Length": "667113932",
+      "ETag": "\"ad9947ad034974d529d5407c2207c26b-39\"",
+      "Last-Modified": "Mon, 08 Dec 2025 20:10:34 GMT",
+      "Accept-Ranges": "bytes",
+      "x-amz-version-id": null
+    },
+    "seconds": 0.9619782000081614
+  },
+  {
+    "url": "https://s3.amazonaws.com/tripdata/202603-citibike-tripdata.zip",
+    "method": "HEAD",
+    "status": 200,
+    "headers": {
+      "Content-Length": "574841304",
+      "ETag": "\"b8db89fc0f746259e5d73ac462df98a6-34\"",
+      "Last-Modified": "Fri, 03 Apr 2026 19:07:03 GMT",
+      "Accept-Ranges": "bytes",
+      "x-amz-version-id": null
+    },
+    "seconds": 0.7702293000184
+  }
+]

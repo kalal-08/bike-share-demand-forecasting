@@ -1,0 +1,17 @@
+{
+  "policy_status": "PROPOSED_NOT_APPLIED",
+  "source_sha256": "b3eadddbc7712fd3ebd8b57b0e3df5f70716258cd3aa136691c25f3eafcf8b62",
+  "quarantined_endpoint_fields": 24,
+  "assigned_offsets": 0,
+  "distinct_candidate_station_direction_hour_keys": 46,
+  "candidate_utc_hours": [
+    "2025-11-02T05:00:00+00:00",
+    "2025-11-02T06:00:00+00:00"
+  ],
+  "candidate_bucket_state": "PARTIAL_SOURCE",
+  "candidate_bucket_count": null,
+  "feature_window_intersecting_candidate_bucket": "INELIGIBLE",
+  "candidate_target_evaluation_eligible": false,
+  "other_sample_hours": "COMPLETENESS_NOT_ESTABLISHED",
+  "private_preview_sha256": "c403a807a23d44ba8e51576c031caa3df5fae1af24628718dfe58c7a312bafdc"
+}

@@ -1,0 +1,145 @@
+{
+  "date": "2026-10-22",
+  "mode": "IMPLEMENTATION_AND_SYNTHETIC_TESTS_ONLY",
+  "result": "PASS_WITH_DOCUMENTED_ENVIRONMENT_LIMITATION",
+  "branch": "stage/0-admission",
+  "head": "f8b86c7141642e7b3f51451bd76b1e5b291ab07b",
+  "stage0": "CONDITIONAL_PASS",
+  "stage1": "IN_PROGRESS",
+  "june": "BLOCKED_DISK_UNACCEPTED",
+  "stage2_started": false,
+  "source_csv_rows_processed": 0,
+  "downloads": 0,
+  "authentic_outputs_migrated": 0,
+  "existing_files_deleted": 0,
+  "dependencies_changed": false,
+  "physical_limits_changed": false,
+  "postgresql_writes": 0,
+  "git_mutations": 0,
+  "cumulative_real_row_reservations_preserved": 22516000,
+  "tests": {
+    "v2": {
+      "command": ".venv-v2/Scripts/python.exe -B -X faulthandler -m pytest tests/v2 -q -p no:cacheprovider --tb=short",
+      "passed": 129,
+      "seconds": 100.21
+    },
+    "v1": {
+      "command": ".venv/Scripts/python.exe -B -m pytest tests --ignore=tests/v2 -q -p no:cacheprovider --tb=short",
+      "passed": 113,
+      "seconds": 10.89
+    },
+    "bare_v2": {
+      "result": "COLLECTION_ERROR",
+      "error": "ModuleNotFoundError: No module named 'dotenv'",
+      "file": "tests/test_load_trips.py"
+    },
+    "review_regressions": {
+      "red": 3,
+      "green": 3,
+      "seconds": 3.87
+    },
+    "strengthened_publication_boundary": {
+      "passed": 4,
+      "seconds": 4.95
+    },
+    "legacy_descriptor_callers": {
+      "red": 3,
+      "green": 3,
+      "seconds": 8.4
+    }
+  },
+  "review": {
+    "reviewers": 1,
+    "findings": 3,
+    "fixed": 3,
+    "deferred": [],
+    "rulings": "See source_once_implementation.md"
+  },
+  "synthetic_profile": {
+    "rows": 2048,
+    "canonical": 1536,
+    "exact_duplicates": 512,
+    "endpoints": 4096,
+    "seconds": 2.5277881999500096,
+    "new_generation_bytes": 193222,
+    "new_parquet_copies": 0,
+    "source_csv_rows_parsed": 0,
+    "end_process_rss_bytes": 154480640,
+    "peak_rss_verified": false
+  },
+  "native_failure_history": {
+    "observed_exit_code": 3221225477,
+    "expected_fixture_exit": 91,
+    "cause": "NOT_ESTABLISHED",
+    "isolated_rerun": "PASS",
+    "final_suite_rerun": "PASS"
+  },
+  "preservation": {
+    "private_small_pins_checked": 105,
+    "private_pin_mismatches": [],
+    "stage1_files": 239,
+    "stage1_bytes": 16031907680,
+    "metadata_sha256_before": "6b6e133c76e5825ecb69f8c0f07d9ca5e141b5ac8212195603dc8e358cfb9715",
+    "metadata_sha256_after": "6b6e133c76e5825ecb69f8c0f07d9ca5e141b5ac8212195603dc8e358cfb9715",
+    "metadata_unchanged": true,
+    "source_workers": [],
+    "index_empty": true,
+    "large_data_hashes_recomputed": false,
+    "stage1_metadata_sha256_after": "6b6e133c76e5825ecb69f8c0f07d9ca5e141b5ac8212195603dc8e358cfb9715"
+  },
+  "code_and_document_sha256": {
+    "tests/v2/test_may_comparison.py": "aca5b1bbcc6f82142c48f36042b832f5c7f7ae715d8d922edc82f8d65cc8418b",
+    "tests/v2/test_verification_safeguards.py": "a1c99578091a99da649be38def3d259946d6fa9a307e0ef08189e2b7bf0acb46",
+    "src/v2/data/reconcile.py": "816fbb359d2f94bab2710731ea74ed0d351684a97b00abd495e5297e0dd0f7fc",
+    "tests/v2/test_collections.py": "a1ccf0d7e207cf6a928e3302556db879e95b122156880d174233734758372ae4",
+    "src/v2/data/ingest.py": "286e4b65e6730bce2fa9e5e41c972ff2dd21cf18c393b753263be5c5bf0b9cc9",
+    "docs/HANDOFF.md": "12d631b12427895254d2e5ca49c55a644ad82e14dac5cd6fe3f8703a8f9c9d63",
+    "src/v2/data/collections.py": "c1b8e5c8b8bb05e2f9f60dfd13f2885c9de464664b72d51d5d295e010d4fd861",
+    "docs/BIKE_V2_MASTER_IMPLEMENTATION_PLAN.md": "f13449f003871af2e12d2df56e8677f14c65996d009c0e46475c6600eed0bf04",
+    "artifacts/v2/ingest/source_once_implementation.md": "de52288c020411251ed9455d42ab1add5a7f30e40b6e825a6a5b4669e583571a",
+    "docs/VERIFICATION_LOG.md": "d68e67103c44a6bf815c0a5809e777845df3f549c26e1524854479d5664a5229",
+    "tests/v2/test_source_verification.py": "6c788da6401b3fcd37ed55378b5d7f5219b10852cc3b519e8c05aa84b106766d",
+    "src/v2/data/verification.py": "837ae37a5560c6c1e5c3df3c3611658fbb8a8299a6640642983e6fc8bff83b73",
+    "src/v2/data/source_verify.py": "b9e567d791269685eabd7b9d911261b63fc96a17f1772058651aacf846df1d5b",
+    "docs/PROJECT_STATUS.md": "c2f7650c01a640bf7a1d076c137f9b8d5dc500e3994a7f216dcbca84b5fac07f",
+    "src/v2/data/continue_cached.py": "2f48aa195eab7ed41fc5603277bfd94002109bbc3ce9e34c06adbee97ffa120f",
+    "tests/v2/test_recovery.py": "b2326374f93162ca28e39b07a65924708e8da0555684f0614b7adb3360b0c8f6",
+    "docs/adr/0010-source-once-logical-collections.md": "9a03d4064b45d498bf4fa9fc488a55371d4aceeacb6c4af4414a1a5ec4f0b2c4",
+    "src/v2/data/recovery.py": "90f1b0bdaa823a454c204297a57b6467c9c9cc9f650593bf4b0b51d6942fb4a9",
+    "src/v2/data/june_finalize.py": "359b1b7f62e4c03d0df4439ef6a0bece8390a974adfe7c654ed7c6b9e18e3546",
+    "src/v2/data/retention.py": "b087b6c408143eca80aa8a584e073d81c2908c5892c53351047c11b890406bc3"
+  },
+  "changed_files": [
+    "src/v2/data/ingest.py",
+    "src/v2/data/reconcile.py",
+    "src/v2/data/june_finalize.py",
+    "src/v2/data/verification.py",
+    "src/v2/data/collections.py",
+    "src/v2/data/retention.py",
+    "tests/v2/test_collections.py",
+    "tests/v2/test_verification_safeguards.py",
+    "docs/adr/0010-source-once-logical-collections.md",
+    "docs/BIKE_V2_MASTER_IMPLEMENTATION_PLAN.md",
+    "docs/HANDOFF.md",
+    "docs/PROJECT_STATUS.md",
+    "docs/VERIFICATION_LOG.md",
+    "artifacts/v2/ingest/source_once_implementation.md",
+    "src/v2/data/source_verify.py",
+    "src/v2/data/recovery.py",
+    "src/v2/data/continue_cached.py",
+    "tests/v2/test_source_verification.py",
+    "tests/v2/test_recovery.py",
+    "tests/v2/test_may_comparison.py",
+    "artifacts/v2/ingest/source_once_validation.json"
+  ],
+  "backups_root": "data/v2/implementation/source-once-20261022/",
+  "not_verified": [
+    "Real-month source-once performance",
+    "Authentic source-proof bridge and outer durable batch-accounting integration",
+    "Proposed June 10-GiB amendment",
+    "80-GiB or 2-4-hour full-history envelopes",
+    "Live metadata",
+    "Native Windows crash root cause"
+  ],
+  "backup_file_count": 13
+}

@@ -1,0 +1,237 @@
+{
+  "date": "2026-10-21",
+  "scope": "Single separately authorized fresh cached-April verification",
+  "verdict": "INITIAL_BATCH_PASS",
+  "source_attempts": 1,
+  "session_id": 53618,
+  "exit_code": 0,
+  "source_csv_rows_parsed": 3860371,
+  "additional_reserved_rows": 3864000,
+  "cumulative_reserved_rows": 7728000,
+  "cumulative_ceiling": 7728000,
+  "refunds": 0,
+  "prior_receipts_unchanged": {
+    "artifacts/v2/ingest/recovery_closure.json": true,
+    "data/v2/stage1/april_initial/accounting.json": true,
+    "data/v2/stage1/april_recovery_1/accounting.json": true
+  },
+  "source_proof": "Fresh canonical Arrow batches compared every raw/provenance/typed field against retained staging; all four pinned members verified to EOF",
+  "member_counts": [
+    {
+      "member": "202604-citibike-tripdata-part1.csv",
+      "rows": 965093,
+      "crc": "PASS",
+      "eof": true
+    },
+    {
+      "member": "202604-citibike-tripdata-part2.csv",
+      "rows": 965093,
+      "crc": "PASS",
+      "eof": true
+    },
+    {
+      "member": "202604-citibike-tripdata-part3.csv",
+      "rows": 965093,
+      "crc": "PASS",
+      "eof": true
+    },
+    {
+      "member": "202604-citibike-tripdata-part4.csv",
+      "rows": 965092,
+      "crc": "PASS",
+      "eof": true
+    }
+  ],
+  "row_outcomes": {
+    "CANONICAL": 3860371
+  },
+  "quality_rows": 7720742,
+  "endpoint_summary": [
+    {
+      "denominator": 3860371,
+      "direction": "arrivals",
+      "endpoints": 3849873,
+      "identity_status": "HISTORICAL_VALIDITY_UNVERIFIED",
+      "rate": 0.9972805722558791
+    },
+    {
+      "denominator": 3860371,
+      "direction": "arrivals",
+      "endpoints": 10498,
+      "identity_status": "MISSING_STATION_ID",
+      "rate": 0.0027194277441209666
+    },
+    {
+      "denominator": 3860371,
+      "direction": "departures",
+      "endpoints": 3858432,
+      "identity_status": "HISTORICAL_VALIDITY_UNVERIFIED",
+      "rate": 0.9994977166702371
+    },
+    {
+      "denominator": 3860371,
+      "direction": "departures",
+      "endpoints": 1939,
+      "identity_status": "MISSING_STATION_ID",
+      "rate": 0.0005022833297628648
+    }
+  ],
+  "cache": {
+    "arrow_canonical_rows": 3860371,
+    "cache_hit": true,
+    "cache_scope": "VERIFIED_UNPUBLISHED_SNAPSHOT",
+    "canonical_rows": 3860371,
+    "files_verified": 4,
+    "independent_timestamp_samples": 5,
+    "parsed_rows": 3860371,
+    "quality_rows": 7720742,
+    "quarantine_rows": 0,
+    "source_rows_parsed_this_operation": 0,
+    "status": "PASS"
+  },
+  "manifest_sha256": "ce1429ddac38c9506e580fa8b0adbf464623d2ed7432518e59cc6ef55f5d5cb5",
+  "manifest_anchor_matches": true,
+  "resources": {
+    "minimum_available_ram_bytes": 10332790784,
+    "minimum_free_disk_bytes": 129840607232,
+    "peak_additional_disk_bytes": 3123204864,
+    "peak_rss_bytes": 1951174656,
+    "rss_includes_processing_children": true,
+    "runtime_seconds": 863.5460578999482
+  },
+  "cumulative_elapsed_seconds": 2877.2418560999213,
+  "limits": {
+    "batch_size": 1000,
+    "max_disk": 4294967296,
+    "max_member_bytes": 1073741824,
+    "max_ratio": 100,
+    "max_rows": 7728000,
+    "max_rss": 2147483648,
+    "max_seconds": 3600,
+    "max_uncompressed_bytes": 2147483648,
+    "min_available_runtime": 536870912,
+    "min_available_start": 1073741824,
+    "min_free": 10737418240
+  },
+  "tests": [
+    {
+      "command": ".venv-v2/Scripts/python.exe -B -m pytest tests/v2 -q -p no:cacheprovider --tb=short",
+      "purpose": "baseline before changes",
+      "passed": 63,
+      "seconds": 31.1
+    },
+    {
+      "command": ".venv-v2/Scripts/python.exe -B -m pytest tests/v2/test_source_verification.py -q -p no:cacheprovider --tb=short",
+      "purpose": "latest focused checks before actual stream",
+      "passed": 10,
+      "seconds": 13.93
+    },
+    {
+      "command": ".venv-v2/Scripts/python.exe -B -m pytest tests/v2 -q -p no:cacheprovider --tb=short",
+      "purpose": "final post-run complete V2 tests",
+      "passed": 73,
+      "seconds": 43.87
+    },
+    {
+      "command": ".venv/Scripts/python.exe -B -m pytest tests --ignore=tests/v2 -q -p no:cacheprovider --tb=short",
+      "purpose": "all prior V1/Stage0 tests",
+      "passed": 113,
+      "seconds": 10.77
+    },
+    {
+      "command": ".venv/Scripts/python.exe -B -m pytest -q -p no:cacheprovider --tb=short",
+      "result": "COLLECTION_FAILED_MISSING_DUCKDB",
+      "note": "No dependency installed; compatible split environments used."
+    }
+  ],
+  "distinct_split_tests": 186,
+  "single_environment_full_suite_pass": false,
+  "contract_to_code": {
+    "pinned ZIP/member identity, safe CSV streaming and durable reservations": "zipstream.stream_archive + archive.audit_archive + source_verify.verify_fresh.reserve",
+    "raw/provenance/typed values and original recipe": "source_verify.compare_stream + recovery.verify_recipe",
+    "exact/conflicting/missing ride ID reconciliation": "source_verify.reconcile, synthetic exact numerical fixtures",
+    "independent directional missing-ID ledger": "canonical.canonicalize + source_verify.reconcile + ingest._verify_manifest",
+    "provisional timestamps, production NULL, replay FALSE": "unchanged canonicalizer and ingest._verify_manifest",
+    "atomic cache-before-publication acceptance": "source_verify.verify_fresh + recovery.verify_candidate_cache; abrupt-exit regression",
+    "resource limits and failed accounting preservation": "existing ResourceGuard + pinned prior receipts + exclusive fresh namespace"
+  },
+  "review": {
+    "pre_run": "READ_ONLY_NO_CRITICAL_OR_IMPORTANT_FINDINGS",
+    "final_bookkeeping_followup": "NOT_COMPLETED_REVIEWER_USAGE_LIMIT",
+    "final_bookkeeping_local_validation": "10 focused tests passed before launch; final 73 passed after run"
+  },
+  "stage0": "CONDITIONAL_PASS_UNCHANGED",
+  "full_stage1_pass": false,
+  "next_stage_started": false,
+  "downloads": 0,
+  "other_months": 0,
+  "training": false,
+  "postgresql_writes": false,
+  "dependency_changes": false,
+  "git_mutations": false,
+  "unrelated_findings_touched": [],
+  "remaining_unverified": [
+    "historical station validity",
+    "contributing-source calendar-window completeness",
+    "positive production-target baseline",
+    "complete historical ingestion",
+    "actual Linux/CI execution",
+    "artifact-specific release rights"
+  ],
+  "changed_files": [
+    "src/v2/data/source_verify.py",
+    "tests/v2/test_source_verification.py",
+    "artifacts/v2/ingest/fresh_verification_authorization.json",
+    "artifacts/v2/ingest/fresh_verification_execution.md",
+    "artifacts/v2/ingest/fresh_verification_result.json",
+    "artifacts/v2/ingest/fresh_verification_validation.json",
+    "artifacts/v2/ingest/stage1_verdict.json",
+    "docs/PROJECT_STATUS.md",
+    "docs/HANDOFF.md",
+    "docs/STAGE1_INGESTION.md",
+    "docs/VERIFICATION_LOG.md"
+  ],
+  "local_ignored_outputs": [
+    "data/v2/stage1/checkpoint-20261021-fresh-verify/",
+    "data/v2/stage1/april_fresh_verify_1/"
+  ],
+  "preservation": {
+    "preexisting_file_count": 162,
+    "manifest_anchor_matches": true,
+    "branch": "stage/0-admission",
+    "head": "f8b86c7141642e7b3f51451bd76b1e5b291ab07b",
+    "missing_preexisting": [],
+    "source_worker_processes": [],
+    "result_accounting_matches": true,
+    "staged_paths": [],
+    "changed_preexisting": [
+      "docs/VERIFICATION_LOG.md",
+      "docs/PROJECT_STATUS.md",
+      "docs/HANDOFF.md",
+      "docs/STAGE1_INGESTION.md",
+      "artifacts/v2/ingest/stage1_verdict.json"
+    ],
+    "executed_code_pins_unchanged": {
+      "configs/v2/sources.json": true,
+      "src/v2/data/canonical.py": true,
+      "src/v2/data/recovery.py": true,
+      "scripts/stage0_followup.py": true,
+      "src/v2/data/ingest.py": true,
+      "src/v2/contracts/archive.py": true,
+      "scripts/stage0_snapshot.py": true,
+      "src/v2/contracts/trip.py": true,
+      "src/v2/data/archive.py": true,
+      "src/v2/data/zipstream.py": true,
+      "src/v2/cli.py": true,
+      "scripts/stage0_audit.py": true,
+      "src/v2/data/source_verify.py": true
+    }
+  },
+  "git": {
+    "branch": "stage/0-admission",
+    "head": "f8b86c7141642e7b3f51451bd76b1e5b291ab07b",
+    "staged": false,
+    "committed": false,
+    "pushed": false
+  }
+}

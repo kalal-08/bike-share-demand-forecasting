@@ -1,0 +1,45 @@
+{
+  "automatic_retry": false,
+  "baseline_disk_bytes": 3123535560,
+  "cumulative_reserved_rows": 12427000,
+  "error": "OutOfMemoryException: Out of Memory Error: failed to offload data block of size 256.0 KiB (953.4 MiB/953.6 MiB used).\nThis limit was set by the 'max_temp_directory_size' setting.\nBy default, this setting utilizes the available disk space on the drive where the 'temp_directory' is located.\nYou can adjust this setting, by using (for example) PRAGMA max_temp_directory_size='10GiB'\n\nPossible solutions:\n* Reducing the number of threads (SET threads=X)\n* Disabling insertion-order preservation (SET preserve_insertion_order=false)\n* Increasing the memory limit (SET memory_limit='...GB')\n\nSee also https://duckdb.org/docs/stable/guides/performance/how_to_tune_workloads",
+  "interrupted_runtime_upper_seconds": 7200,
+  "limits": {
+    "cumulative_stage1_row_ceiling": 19728000,
+    "cumulative_stage1_runtime_upper_seconds": 10077.241856099921,
+    "max_aggregate_processing_rss_bytes": 2147483648,
+    "max_archive_uncompressed_bytes": 2147483648,
+    "max_member_compression_ratio": 100,
+    "max_member_uncompressed_bytes": 1073741824,
+    "max_new_disk_bytes": 15032385536,
+    "max_new_row_reservations": 12000000,
+    "max_new_runtime_seconds": 7200,
+    "max_total_retained_stage1_disk_bytes": 19327352832,
+    "min_available_ram_runtime_bytes": 536870912,
+    "min_available_ram_start_bytes": 1073741824,
+    "min_free_disk_bytes": 10737418240,
+    "reservation_batch_rows": 1000
+  },
+  "live_debt_authority": "Active monthly accounting.json plus closed-month totals; no active monthly debt is refunded or replaced by a stale combined checkpoint.",
+  "months": [
+    {
+      "interrupted_month_runtime_upper_seconds": 3600,
+      "month": "2026-05",
+      "prior_new_elapsed_seconds": 60,
+      "prior_new_reserved_rows": 0,
+      "status": "FAILED_NO_RETRY",
+      "workspace": "data/v2/stage1/may_initial"
+    }
+  ],
+  "new_elapsed_seconds": 2747.9408685999224,
+  "new_reserved_rows": 4699000,
+  "preflight_audit_reserved_seconds": 60,
+  "prior_history": {
+    "april_manifest_sha256": "ce1429ddac38c9506e580fa8b0adbf464623d2ed7432518e59cc6ef55f5d5cb5",
+    "april_workspace": "data/v2/stage1/april_fresh_verify_1",
+    "closed_unchanged": true,
+    "elapsed_seconds": 2877.2418560999213,
+    "reserved_rows": 7728000
+  },
+  "status": "FAILED_NO_RETRY"
+}

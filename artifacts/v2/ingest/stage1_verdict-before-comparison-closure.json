@@ -1,0 +1,103 @@
+{
+  "date": "2026-10-21",
+  "stage0": "CONDITIONAL_PASS",
+  "stage1": "IN_PROGRESS",
+  "initial_batch": "PASS",
+  "full_stage1_pass": false,
+  "stage2_started": false,
+  "implementation": "APRIL_ACCEPTED_INCREMENTAL_MAY_BLOCKED_JUNE_NOT_STARTED",
+  "authentic_publication": "ACCEPTED_CANONICAL_SOURCE_SNAPSHOT_ONLY",
+  "cache_hit": "PASS_ZERO_REPARSE",
+  "current_april_admission_blocker": null,
+  "historical_recovery": "BLOCKED_FAIL_CLOSED_PRESERVED_NOT_RETROACTIVELY_ACCEPTED",
+  "source_month": "2026-04",
+  "parsed_rows": 3860371,
+  "canonical_rows": 3860371,
+  "quality_rows": 7720742,
+  "exact_duplicates": 0,
+  "conflicting_ride_ids": 0,
+  "missing_ride_ids": 0,
+  "quarantined_rows": 0,
+  "missing_station_assignments": {
+    "departures": 1939,
+    "arrivals": 10498
+  },
+  "production_eligible_endpoints": 0,
+  "historical_station_validity": "NOT_VERIFIED",
+  "calendar_window_complete": "NOT_VERIFIED",
+  "provider_timezone_verified": false,
+  "accepted_workspace": "data/v2/stage1/april_fresh_verify_1",
+  "accepted_manifest_sha256": "ce1429ddac38c9506e580fa8b0adbf464623d2ed7432518e59cc6ef55f5d5cb5",
+  "cached_full_source_months": [
+    "2026-04",
+    "2026-05",
+    "2026-06"
+  ],
+  "unique_target_months": 24,
+  "full_archives_still_required": 21,
+  "later_conditions": [
+    "historical station validity",
+    "contributing-source calendar-window completeness",
+    "positive production-target baseline",
+    "complete historical ingestion",
+    "actual Linux/CI execution",
+    "artifact-specific release rights"
+  ],
+  "row_accounting": {
+    "prior_reserved_rows": 3864000,
+    "additional_reserved_rows": 3864000,
+    "cumulative_reserved_rows": 7728000,
+    "cumulative_ceiling": 7728000,
+    "refunds": 0
+  },
+  "cumulative_elapsed_seconds": 2877.2418560999213,
+  "runtime_ceiling_seconds": 3600,
+  "resources": {
+    "minimum_available_ram_bytes": 10332790784,
+    "minimum_free_disk_bytes": 129840607232,
+    "peak_additional_disk_bytes": 3123204864,
+    "peak_rss_bytes": 1951174656,
+    "rss_includes_processing_children": true,
+    "runtime_seconds": 863.5460578999482
+  },
+  "downloads": 0,
+  "additional_months": 1,
+  "additional_months_accepted": 0,
+  "latest_execution": {
+    "scope": "CACHED_MAY_JUNE_ONLY_V1",
+    "may": "BLOCKED_UNACCEPTED",
+    "june": "NOT_STARTED",
+    "new_source_rows_retained_unaccepted": 4694878,
+    "new_reserved_rows": 4699000,
+    "cumulative_reserved_rows": 12427000,
+    "charged_new_seconds_including_closure": 2807.9408685999224,
+    "source_rows_reparsed_after_failure": 0,
+    "accepted_may_manifest": false,
+    "verification_only_recovery_executed": false,
+    "blocker": "Missing original May source-cache hash anchor; full comparison exceeds remaining May reservations.",
+    "evidence": "may_june_closure.json"
+  },
+  "automatic_continuation": false,
+  "approval_needed": "May is blocked after its one consumed attempt. Approve the explicit fresh-source comparison resource amendment before any May reparse; June remains conditional on accepted May. No other month or later stage.",
+  "evidence": [
+    "fresh_verification_authorization.json",
+    "fresh_verification_execution.md",
+    "fresh_verification_result.json",
+    "fresh_verification_validation.json",
+    "initial_failure.json",
+    "recovery_closure.json",
+    "source_inventory.json",
+    "may_june_authorization.json",
+    "may_june_failure.json",
+    "may_june_closure.json",
+    "may_june_execution.md",
+    "next_stage1_batch_proposal.md"
+  ],
+  "git": {
+    "branch": "stage/0-admission",
+    "head": "f8b86c7141642e7b3f51451bd76b1e5b291ab07b",
+    "staged": false,
+    "committed": false,
+    "pushed": false
+  }
+}

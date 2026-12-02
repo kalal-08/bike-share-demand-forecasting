@@ -1,0 +1,228 @@
+{
+  "cached_full_months": 3,
+  "downloads": 0,
+  "entries": [
+    {
+      "fresh_zip_hash_in_this_metadata_check": false,
+      "local_archive_bytes": null,
+      "local_archive_exists": false,
+      "recorded_official_size_bytes": 1006602893,
+      "recorded_zip_sha256": null,
+      "remote_metadata_refreshed": false,
+      "source_month": "2024-10"
+    },
+    {
+      "fresh_zip_hash_in_this_metadata_check": false,
+      "local_archive_bytes": null,
+      "local_archive_exists": false,
+      "recorded_official_size_bytes": 724347545,
+      "recorded_zip_sha256": null,
+      "remote_metadata_refreshed": false,
+      "source_month": "2024-11"
+    },
+    {
+      "fresh_zip_hash_in_this_metadata_check": false,
+      "local_archive_bytes": null,
+      "local_archive_exists": false,
+      "recorded_official_size_bytes": 450806412,
+      "recorded_zip_sha256": null,
+      "remote_metadata_refreshed": false,
+      "source_month": "2024-12"
+    },
+    {
+      "fresh_zip_hash_in_this_metadata_check": false,
+      "local_archive_bytes": null,
+      "local_archive_exists": false,
+      "recorded_official_size_bytes": 414213312,
+      "recorded_zip_sha256": null,
+      "remote_metadata_refreshed": false,
+      "source_month": "2025-01"
+    },
+    {
+      "fresh_zip_hash_in_this_metadata_check": false,
+      "local_archive_bytes": null,
+      "local_archive_exists": false,
+      "recorded_official_size_bytes": 396008433,
+      "recorded_zip_sha256": null,
+      "remote_metadata_refreshed": false,
+      "source_month": "2025-02"
+    },
+    {
+      "fresh_zip_hash_in_this_metadata_check": false,
+      "local_archive_bytes": null,
+      "local_archive_exists": false,
+      "recorded_official_size_bytes": 618260276,
+      "recorded_zip_sha256": null,
+      "remote_metadata_refreshed": false,
+      "source_month": "2025-03"
+    },
+    {
+      "fresh_zip_hash_in_this_metadata_check": false,
+      "local_archive_bytes": null,
+      "local_archive_exists": false,
+      "recorded_official_size_bytes": 727249076,
+      "recorded_zip_sha256": null,
+      "remote_metadata_refreshed": false,
+      "source_month": "2025-04"
+    },
+    {
+      "fresh_zip_hash_in_this_metadata_check": false,
+      "local_archive_bytes": null,
+      "local_archive_exists": false,
+      "recorded_official_size_bytes": 844446636,
+      "recorded_zip_sha256": null,
+      "remote_metadata_refreshed": false,
+      "source_month": "2025-05"
+    },
+    {
+      "fresh_zip_hash_in_this_metadata_check": false,
+      "local_archive_bytes": null,
+      "local_archive_exists": false,
+      "recorded_official_size_bytes": 929043436,
+      "recorded_zip_sha256": null,
+      "remote_metadata_refreshed": false,
+      "source_month": "2025-06"
+    },
+    {
+      "fresh_zip_hash_in_this_metadata_check": false,
+      "local_archive_bytes": null,
+      "local_archive_exists": false,
+      "recorded_official_size_bytes": 973875638,
+      "recorded_zip_sha256": null,
+      "remote_metadata_refreshed": false,
+      "source_month": "2025-07"
+    },
+    {
+      "fresh_zip_hash_in_this_metadata_check": false,
+      "local_archive_bytes": null,
+      "local_archive_exists": false,
+      "recorded_official_size_bytes": 1000258641,
+      "recorded_zip_sha256": null,
+      "remote_metadata_refreshed": false,
+      "source_month": "2025-08"
+    },
+    {
+      "fresh_zip_hash_in_this_metadata_check": false,
+      "local_archive_bytes": null,
+      "local_archive_exists": false,
+      "recorded_official_size_bytes": 1032411368,
+      "recorded_zip_sha256": null,
+      "remote_metadata_refreshed": false,
+      "source_month": "2025-09"
+    },
+    {
+      "fresh_zip_hash_in_this_metadata_check": false,
+      "local_archive_bytes": null,
+      "local_archive_exists": false,
+      "recorded_official_size_bytes": 924115389,
+      "recorded_zip_sha256": null,
+      "remote_metadata_refreshed": false,
+      "source_month": "2025-10"
+    },
+    {
+      "fresh_zip_hash_in_this_metadata_check": false,
+      "local_archive_bytes": null,
+      "local_archive_exists": false,
+      "recorded_official_size_bytes": 667113932,
+      "recorded_zip_sha256": null,
+      "remote_metadata_refreshed": false,
+      "source_month": "2025-11"
+    },
+    {
+      "fresh_zip_hash_in_this_metadata_check": false,
+      "local_archive_bytes": null,
+      "local_archive_exists": false,
+      "recorded_official_size_bytes": 407790791,
+      "recorded_zip_sha256": null,
+      "remote_metadata_refreshed": false,
+      "source_month": "2025-12"
+    },
+    {
+      "fresh_zip_hash_in_this_metadata_check": false,
+      "local_archive_bytes": null,
+      "local_archive_exists": false,
+      "recorded_official_size_bytes": 353829139,
+      "recorded_zip_sha256": null,
+      "remote_metadata_refreshed": false,
+      "source_month": "2026-01"
+    },
+    {
+      "fresh_zip_hash_in_this_metadata_check": false,
+      "local_archive_bytes": null,
+      "local_archive_exists": false,
+      "recorded_official_size_bytes": 237639864,
+      "recorded_zip_sha256": null,
+      "remote_metadata_refreshed": false,
+      "source_month": "2026-02"
+    },
+    {
+      "fresh_zip_hash_in_this_metadata_check": false,
+      "local_archive_bytes": null,
+      "local_archive_exists": false,
+      "recorded_official_size_bytes": 574841304,
+      "recorded_zip_sha256": null,
+      "remote_metadata_refreshed": false,
+      "source_month": "2026-03"
+    },
+    {
+      "fresh_zip_hash_in_this_metadata_check": false,
+      "local_archive_bytes": 164592563,
+      "local_archive_exists": true,
+      "recorded_official_size_bytes": 164592563,
+      "recorded_zip_sha256": "fefc1fca369818baeb9206792e02a098b71b59f263064b6627b42317965e2ffb",
+      "remote_metadata_refreshed": false,
+      "source_month": "2026-04"
+    },
+    {
+      "fresh_zip_hash_in_this_metadata_check": false,
+      "local_archive_bytes": 916981226,
+      "local_archive_exists": true,
+      "recorded_official_size_bytes": 916981226,
+      "recorded_zip_sha256": "b9461221fb7ce806d5274b046b4de46414a1d1116ba2bc46c6a870b7bda71adf",
+      "remote_metadata_refreshed": false,
+      "source_month": "2026-05"
+    },
+    {
+      "fresh_zip_hash_in_this_metadata_check": false,
+      "local_archive_bytes": 1051241498,
+      "local_archive_exists": true,
+      "recorded_official_size_bytes": 1051241498,
+      "recorded_zip_sha256": "4ba77e6422cee141041638f988281c13e5ebf72bd9e5ab89638eb5d7d3763f60",
+      "remote_metadata_refreshed": false,
+      "source_month": "2026-06"
+    },
+    {
+      "fresh_zip_hash_in_this_metadata_check": false,
+      "local_archive_bytes": null,
+      "local_archive_exists": false,
+      "recorded_official_size_bytes": 974302094,
+      "recorded_zip_sha256": null,
+      "remote_metadata_refreshed": false,
+      "source_month": "2026-07"
+    },
+    {
+      "fresh_zip_hash_in_this_metadata_check": false,
+      "local_archive_bytes": null,
+      "local_archive_exists": false,
+      "recorded_official_size_bytes": 1024034405,
+      "recorded_zip_sha256": null,
+      "remote_metadata_refreshed": false,
+      "source_month": "2026-08"
+    },
+    {
+      "fresh_zip_hash_in_this_metadata_check": false,
+      "local_archive_bytes": null,
+      "local_archive_exists": false,
+      "recorded_official_size_bytes": 972151835,
+      "recorded_zip_sha256": null,
+      "remote_metadata_refreshed": false,
+      "source_month": "2026-09"
+    }
+  ],
+  "observed_epoch": 1792787849.971759,
+  "provider_checksum": "NOT_VERIFIED",
+  "remaining_full_months": 21,
+  "remote_byte_identity": "NOT_VERIFIED",
+  "source_rows_parsed": 0,
+  "unique_target_months": 24
+}

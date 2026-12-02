@@ -1,0 +1,58 @@
+{
+  "date": "2026-10-23",
+  "task_status": "PARTIALLY_IMPLEMENTED_EXECUTION_BLOCKED",
+  "pilot_status": "BLOCKED_NOT_ACCEPTED",
+  "final_checks": {
+    "status_consistency": "PASS_BLOCKED_FAIL_CLOSED",
+    "frozen_code_checks": "PASS",
+    "seconds": 1.0293571,
+    "total_stage1_bytes": 16628017394,
+    "owned_pilot_bytes": 399888356,
+    "cumulative_additional_bytes": 13504481834,
+    "workers": [],
+    "writer_lock": false,
+    "branch": "stage/0-admission",
+    "head": "f8b86c7141642e7b3f51451bd76b1e5b291ab07b",
+    "staged": null
+  },
+  "post_failure_checks_within_reserved_10_seconds": 3.7972048,
+  "source_code_files": [
+    "src/v2/data/april_pilot.py",
+    "src/v2/data/collections.py",
+    "src/v2/data/verification.py"
+  ],
+  "test_files": [
+    "tests/v2/test_april_pilot.py"
+  ],
+  "evidence_files": [
+    "artifacts/v2/ingest/april_source_once_authorization.json",
+    "artifacts/v2/ingest/april_source_once_frozen.json",
+    "artifacts/v2/ingest/april_source_once_frozen_recovery.json",
+    "artifacts/v2/ingest/april_source_once_synthetic_validation.json",
+    "artifacts/v2/ingest/april_source_once_result.json",
+    "artifacts/v2/ingest/april_source_once_pilot_report.md",
+    "artifacts/v2/ingest/april_source_once_final_validation.json",
+    "artifacts/v2/ingest/source_once_followon_proposal.md",
+    "artifacts/v2/ingest/remaining21_execution_plan.md",
+    "artifacts/v2/ingest/stage1_verdict.json"
+  ],
+  "handoff_files": [
+    "docs/PROJECT_STATUS.md",
+    "docs/HANDOFF.md",
+    "docs/VERIFICATION_LOG.md"
+  ],
+  "private_new_or_modified_paths": [
+    "data/v2/implementation/april-pilot-20261023/collections.py",
+    "data/v2/implementation/april-pilot-20261023/verification.py",
+    "data/v2/stage1/source_once_april_pilot_1/"
+  ],
+  "preservation": "All 399 preexisting Stage1 file metadata and eight receipt pins matched; all four original April output SHA256 values matched. Original grants, source recipe and all failed attempt evidence retained. No old accepted outputs or source archives modified.",
+  "not_verified": [
+    "complete authentic source-once equivalence",
+    "complete real identity generation and independent verification",
+    "real cache reuse and publication",
+    "full end-to-end performance",
+    "continuous synthetic suite RSS peak"
+  ],
+  "unrelated_findings_not_touched": "No unrelated changes; existing extensive dirty worktree preserved."
+}

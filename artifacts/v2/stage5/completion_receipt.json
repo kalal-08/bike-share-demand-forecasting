@@ -1,0 +1,130 @@
+{
+  "accepted_manifest": {
+    "bytes": 1109,
+    "path": "C:\\Users\\BIT\\Documents\\Repo\\bike-share-project\\bike-share-demand-forecasting\\data\\v2\\stage5\\accepted_research_v1\\manifest.json",
+    "sha256": "35a956d9ad6a0735b9c05986cc52d7ff4de25399f0ca2d7810373be4c4c58868"
+  },
+  "cached_accounting": {
+    "authorization_sha256": "837ce49c4c7bcab90d85219cd3bddfe3386a4cdcf65806ea6396ec849bc45812",
+    "elapsed_seconds": 8.595051050186157,
+    "phases": {
+      "accepted_event_cache": {
+        "seconds": 0.27269160002470016,
+        "started_epoch": 1793956175.3633122,
+        "status": "COMPLETE"
+      },
+      "eleven_cached_sensitivities": {
+        "seconds": 5.9627000000327826,
+        "started_epoch": 1793956175.6502922,
+        "status": "COMPLETE"
+      },
+      "normal_reader_and_acceptance": {
+        "seconds": 1.7347961000632495,
+        "started_epoch": 1793956181.6436675,
+        "status": "COMPLETE"
+      }
+    },
+    "reservations": {
+      "authentication_bytes": 118789789,
+      "cache_bytes": 3524839,
+      "cache_rows": 1045,
+      "derived_rows": 65270,
+      "outcome_rows": 24265
+    },
+    "resources": {
+      "minimum_available_ram_bytes": 7864111104,
+      "minimum_free_disk_bytes": 50608074752,
+      "peak_additional_disk_bytes": 36810338,
+      "peak_rss_bytes": 140017664,
+      "rss_includes_processing_children": true,
+      "runtime_seconds": 8.091064299922436
+    },
+    "status": "ACCEPTED"
+  },
+  "cleanup_bytes": 1630225.0,
+  "cleanup_files": 1412,
+  "closeout_accounting": {
+    "authorization_sha256": "eae2319e65b61bba76acea7c313f513678b22965662b2bfa854f4c176b18731b",
+    "elapsed_seconds": 252.09648895263672,
+    "error": "cannot access local variable 'accepted' where it is not associated with a value",
+    "phases": {
+      "canonical_gate_verification": {
+        "seconds": 1.715076999971643,
+        "started_epoch": 1793956553.0054896,
+        "status": "COMPLETE"
+      },
+      "completed_gate_checkpoint_reuse": {
+        "seconds": 0.04905009991489351,
+        "started_epoch": 1793956754.5473154,
+        "status": "COMPLETE"
+      },
+      "dependency_checked_cleanup": {
+        "seconds": 48.52112289995421,
+        "started_epoch": 1793956754.6275234,
+        "status": "COMPLETE"
+      },
+      "handoff": {
+        "seconds": 0.03689910005778074,
+        "started_epoch": 1793956804.5994413,
+        "status": "COMPLETE"
+      },
+      "post_cleanup_accepted_reader": {
+        "seconds": 1.3992718000663444,
+        "started_epoch": 1793956803.1687348,
+        "status": "COMPLETE"
+      }
+    },
+    "prior_phase_attempts": [
+      {
+        "name": "dependency_checked_cleanup",
+        "seconds": 0.5140222000190988,
+        "started_epoch": 1793956554.7386107,
+        "status": "FAILED"
+      },
+      {
+        "name": "completed_gate_checkpoint_reuse",
+        "seconds": 0.047290199901908636,
+        "started_epoch": 1793956728.6849208,
+        "status": "COMPLETE"
+      },
+      {
+        "name": "dependency_checked_cleanup",
+        "seconds": 0.0008581000147387385,
+        "started_epoch": 1793956728.7624156,
+        "status": "FAILED"
+      }
+    ],
+    "reservations": {
+      "authentication_bytes": 89108718,
+      "cache_bytes": 3524839,
+      "cache_rows": 1045,
+      "derived_rows": 25320,
+      "outcome_rows": 25320
+    },
+    "resources": {
+      "minimum_available_ram_bytes": 8847998976,
+      "minimum_free_disk_bytes": 50609704960,
+      "peak_additional_disk_bytes": 1197984,
+      "peak_rss_bytes": 197050368,
+      "rss_includes_processing_children": true,
+      "runtime_seconds": 50.128924099961296
+    },
+    "status": "CLOSED_ACCEPTED"
+  },
+  "stage6": "NOT_STARTED",
+  "status": "PASS_RESEARCH_SCOPE",
+  "telemetry": "Sampled peaks; exact device I/O and original interrupted authentication peak remain unverified.",
+  "tests": "Five new sensitivity/cleanup tests passed; valid prior evidence reused",
+  "total_batch3_reservations": {
+    "authentication_bytes": 207898507,
+    "cache_bytes": 7049678,
+    "cache_rows": 2090,
+    "derived_rows": 90590,
+    "identity_keys": 0,
+    "identity_probes": 0,
+    "identity_selects": 0,
+    "outcome_rows": 49585,
+    "source_bytes": 0,
+    "source_rows": 0
+  }
+}

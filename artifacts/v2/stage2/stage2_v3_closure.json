@@ -1,0 +1,130 @@
+{
+  "status": "PASS_RESEARCH_SCOPE",
+  "accepted_manifest": {
+    "bytes": 34347,
+    "path": "C:\\Users\\BIT\\Documents\\Repo\\bike-share-project\\bike-share-demand-forecasting\\data\\v2\\stage2\\full_stage_20261101_v3\\accepted\\manifest.json",
+    "sha256": "f0e5a684e4276b64ad705f5eaaa78fd584a95356273ac03e2747e82d01553648"
+  },
+  "gates": {
+    "exact_directional_month_and_panel_reconciliation": true,
+    "frozen_training_only_cohort": true,
+    "immutable_lineage_cache_and_focused_reference_tests": true,
+    "source_scope_and_directional_provenance": true,
+    "utc_panel_masks_null_zero": true
+  },
+  "cohort_hash": "b690012a60efc552cc8bb94e8de6d72da9689a1faec73899d951a1eb41146c6d",
+  "source_months": 24,
+  "physical_source_occurrences": 92085994,
+  "panel_rows": 3504000,
+  "source_id_observations": 108555,
+  "training_ids": 100,
+  "source_read_reservations": 161326954,
+  "endpoint_projection_reservations": 322653908,
+  "derived_operator_reservations": 4378189125,
+  "identity_examination_reservations": 92085994,
+  "identity_selects": 70,
+  "identity_probes": 11776,
+  "source_hash_bytes": 11164959412,
+  "source_grant_elapsed_seconds": 11419.044056892395,
+  "phase_timings": {
+    "candidate_reader_cache": {
+      "cpu_seconds": 3.28125,
+      "process_read_bytes": 11198237,
+      "seconds": 0.7187724999967031
+    },
+    "default_reader_cache": {
+      "cpu_seconds": 3.53125,
+      "process_read_bytes": 11199043,
+      "seconds": 0.7215853999950923
+    },
+    "independent_research_admission": {
+      "cpu_seconds": 28.40625,
+      "process_read_bytes": 511236164,
+      "seconds": 17.178871100011747
+    },
+    "input_authentication": {
+      "cpu_seconds": 0.796875,
+      "process_read_bytes": 641048,
+      "seconds": 0.5657927000429481
+    },
+    "native_repair": {
+      "cpu_seconds": 1180.375,
+      "process_read_bytes": 16037943292,
+      "seconds": 732.4287987999851
+    }
+  },
+  "resources": {
+    "minimum_available_ram_bytes": 7616921600,
+    "minimum_free_disk_bytes": 67449122816,
+    "peak_additional_disk_bytes": 8238460752,
+    "peak_rss_bytes": 1246748672,
+    "rss_includes_processing_children": true,
+    "runtime_seconds": 18.0513211999787
+  },
+  "cleanup": {
+    "additional_hash_bytes": 0,
+    "authentication_cache_hits": 103,
+    "cleanup_elapsed_seconds": 660.3078219890594,
+    "deleted_bytes": 3743002208,
+    "deleted_files": 5296,
+    "derived_panel_rows_read": 3504000,
+    "minimum_postvalidation_available_ram": 8782540800,
+    "normal_reader_rows": 3504000,
+    "normal_reader_seconds": 87.76700560003519,
+    "original_physical_station_or_calendar_claims_verified": false,
+    "peak_postvalidation_disk": 4977174698,
+    "peak_postvalidation_rss": 240758784,
+    "preparation_seconds_reserved_without_refund": 60,
+    "protected_pins_unchanged": 107,
+    "retained_bytes": 4977174698,
+    "source_budget_unchanged": true,
+    "source_rows_reparsed": 0,
+    "stage3_started": false,
+    "status": "PASS_POSTCLEANUP_VALIDATION"
+  },
+  "cleanup_deletion": {
+    "failure": null,
+    "plan_sha256": "2d7b6a82163ae99a882d086e2f71377c9e0d0598b3f41a1fe900f340a32dc3c2",
+    "peak_rss_bytes": 259796992,
+    "minimum_free_bytes": 68328636416,
+    "aggregate_hash_bytes": 14907961620,
+    "elapsed_seconds": 187.69000005722046,
+    "deleted_bytes": 3743002208,
+    "cleanup_hash_bytes": 3743002208,
+    "deleted_files": 5296,
+    "status": "PASS_EXACT_FILE_RETIREMENT"
+  },
+  "tests": {
+    "passed": 82,
+    "xml": "data/v2/stage2/full_stage_20261101_v3/final_closure_results.xml",
+    "retirement_reader_checks": 6
+  },
+  "original_target_verified": false,
+  "provider_timezone_verified": false,
+  "stage3_started": false,
+  "files_changed_in_this_execution": [
+    "scripts/stage2_repair_v3.py",
+    "src/v2/data/stage2_repair.py",
+    "scripts/stage2_native_benchmark.py",
+    "src/v2/data/april_pilot.py",
+    "src/v2/data/station_hour_artifacts.py",
+    "scripts/stage2_verify_research_gate.py",
+    "scripts/stage2_cleanup.ps1",
+    "tests/v2/test_stage2_versioned_repair.py",
+    "tests/v2/test_pilot_census.py",
+    "tests/v2/test_station_hour_artifacts.py",
+    "AGENTS.md",
+    "docs/PROJECT_STATUS.md",
+    "docs/HANDOFF.md",
+    "docs/VERIFICATION_LOG.md",
+    "docs/BIKE_V2_MASTER_IMPLEMENTATION_PLAN.md",
+    "docs/PHASE2_CONTRACT_AMENDMENTS.md",
+    "artifacts/v2/stage2/stage2_verdict.json",
+    "artifacts/v2/stage2/stage2_audit_and_repair_report.md",
+    "artifacts/v2/stage2/full_stage_execution_report.md",
+    "artifacts/v2/stage2/full_stage_execution_proposal.md",
+    "artifacts/v2/stage2/stage2_v3_closure.json",
+    "artifacts/v2/stage2/retention_inventory.json"
+  ],
+  "cleanup_authentication_accounting": "Bulk bytes exact; an additional 64-MiB conservative control-hashing debt reservation is charged separately in cleanup_budget.json."
+}

@@ -1,0 +1,417 @@
+{
+  "accepted_manifest": {
+    "bytes": 4445,
+    "path": "C:\\Users\\BIT\\Documents\\Repo\\bike-share-project\\bike-share-demand-forecasting\\data\\v2\\stage6\\batch2_july_v1\\accepted_manifest.json",
+    "sha256": "71b2f88c55d49e35d73b1b65b1fde953d39ca1378b5a7e75371acf53f3afb028"
+  },
+  "accounting": {
+    "accepted_at_elapsed_seconds": 1219.0455894470215,
+    "accepted_authentication_proof": {
+      "bytes": 42346,
+      "path": "C:\\Users\\BIT\\Documents\\Repo\\bike-share-project\\bike-share-demand-forecasting\\data\\v2\\stage6\\batch2_july_v1\\accepted_authentication_proof.json",
+      "sha256": "a79c309c759cb67c9025caeeb999fd191baf11ac2fdfe59be5e32057a1a89c1d"
+    },
+    "authorization_sha256": "f4e7f822e3ad31ba5e51e162d4ee7b62d2dcf651aafe17401706cb66abdc3483",
+    "effective_forecast_row_limit": 230400,
+    "elapsed_seconds": 2122.490029335022,
+    "forecast_row_amendment_sha256": "845463f8cdcf36fbc4bbc6264a7a6d6a2d8119d3f169a4745a3af5055aa6aa52",
+    "historical_failures": [
+      {
+        "error": "'status'",
+        "forecast_rows_preserved": 115200,
+        "receipt": "worker_failure.json"
+      }
+    ],
+    "inherited_failures_preserved": true,
+    "phases": {
+      "new_adapter_synthetic_checks": {
+        "seconds": 2.6429464999819174,
+        "started_epoch": 1793962066.7966063,
+        "status": "COMPLETE"
+      },
+      "normal_reader_cache_and_atomic_acceptance": {
+        "seconds": 1.0569322999799624,
+        "started_epoch": 1793962473.4174476,
+        "status": "COMPLETE"
+      },
+      "one_july_extraction": {
+        "seconds": 11.439880599966273,
+        "started_epoch": 1793962457.0410979,
+        "status": "COMPLETE"
+      },
+      "pinned_source_and_identity_authentication": {
+        "seconds": 50.62988700007554,
+        "started_epoch": 1793962406.3912423,
+        "status": "COMPLETE"
+      },
+      "scoped_identity_geometry_and_event_cache": {
+        "seconds": 3.0471572999376804,
+        "started_epoch": 1793962468.5008686,
+        "status": "COMPLETE"
+      },
+      "selected_forecast_and_plan_freeze": {
+        "seconds": 1.2209977000020444,
+        "started_epoch": 1793962405.1514173,
+        "status": "COMPLETE"
+      },
+      "three_checkpointed_policy_replays": {
+        "seconds": 1.8275040000444278,
+        "started_epoch": 1793962471.570112,
+        "status": "COMPLETE"
+      }
+    },
+    "prior_phase_attempts": [
+      {
+        "name": "new_adapter_synthetic_checks",
+        "seconds": 0.6654137000441551,
+        "started_epoch": 1793961338.0174093,
+        "status": "COMPLETE"
+      },
+      {
+        "name": "new_adapter_synthetic_checks",
+        "seconds": 0.3262243000790477,
+        "started_epoch": 1793961373.862976,
+        "status": "COMPLETE"
+      },
+      {
+        "name": "new_adapter_synthetic_checks",
+        "seconds": 3.655615199939348,
+        "started_epoch": 1793961947.596243,
+        "status": "COMPLETE"
+      },
+      {
+        "name": "new_adapter_synthetic_checks",
+        "seconds": 2.5594127000076696,
+        "started_epoch": 1793961979.5724385,
+        "status": "COMPLETE"
+      },
+      {
+        "name": "new_adapter_synthetic_checks",
+        "seconds": 3.140707999933511,
+        "started_epoch": 1793962025.3789957,
+        "status": "COMPLETE"
+      },
+      {
+        "name": "selected_forecast_and_plan_freeze",
+        "seconds": 0.587013200041838,
+        "started_epoch": 1793961761.7317162,
+        "status": "FAILED"
+      }
+    ],
+    "reservations": {
+      "authentication_bytes": 11346007629,
+      "derived_rows": 15251904,
+      "extraction_attempts": 1,
+      "forecast_bytes": 6864744,
+      "forecast_rows": 230400,
+      "identity_keys": 2378,
+      "identity_probes": 7134,
+      "identity_selects": 15,
+      "outcome_rows": 7200,
+      "replay_evaluations": 3,
+      "solver_calls": 3,
+      "solver_milliseconds_reserved": 15000,
+      "source_bytes": 871865372,
+      "source_rows": 4993137
+    },
+    "resources": {
+      "minimum_available_ram_bytes": 6779793408,
+      "minimum_free_disk_bytes": 52629954560,
+      "peak_additional_disk_bytes": 23580784,
+      "peak_rss_bytes": 919445504,
+      "rss_includes_processing_children": true,
+      "runtime_seconds": 69.46995599998627
+    },
+    "status": "CLOSED_BATCH2_ACCEPTED"
+  },
+  "authentication_proof": {
+    "bytes": 42346,
+    "path": "C:\\Users\\BIT\\Documents\\Repo\\bike-share-project\\bike-share-demand-forecasting\\data\\v2\\stage6\\batch2_july_v1\\accepted_authentication_proof.json",
+    "sha256": "a79c309c759cb67c9025caeeb999fd191baf11ac2fdfe59be5e32057a1a89c1d"
+  },
+  "batch3": "NOT_STARTED",
+  "effective_forecast_row_limit": 230400,
+  "full_stage6_pass": false,
+  "geometry_scope": "PAIRED_EVALUATION_SOURCE_DISPLAY_ONLY; NOT HISTORICAL_PHYSICAL_IDENTITY",
+  "node_quality": {
+    "all_optimized_arcs_have_display_coordinates": false,
+    "interpretation": "A zero-event recorded ID remains in the predeclared synthetic graph. Empty observed window does not prove closure or physical usability; no post-outcome node reselection.",
+    "nodes": {
+      "5788.13": {
+        "coordinates_used_for_planning": false,
+        "geometry_status": "UNAVAILABLE",
+        "offered_events": 0,
+        "public_geometry_rights": "NOT_VERIFIED"
+      },
+      "6140.05": {
+        "coordinates_used_for_planning": false,
+        "geometry_status": "PAIRED_SOURCE_REPORTED_UNVERIFIED_PHYSICAL_IDENTITY",
+        "offered_events": 1185,
+        "public_geometry_rights": "NOT_VERIFIED"
+      },
+      "6233.04": {
+        "coordinates_used_for_planning": false,
+        "geometry_status": "PAIRED_SOURCE_REPORTED_UNVERIFIED_PHYSICAL_IDENTITY",
+        "offered_events": 1215,
+        "public_geometry_rights": "NOT_VERIFIED"
+      }
+    },
+    "optimizer_moves_to_zero_offered_event_nodes": [
+      {
+        "bikes": 5,
+        "destination": "5788.13",
+        "source": "6233.04"
+      }
+    ]
+  },
+  "original_limits": {
+    "authentication_bytes": 17179869184,
+    "derived_rows": 20000000,
+    "extraction_attempts": 1,
+    "forecast_bytes": 16777216,
+    "forecast_rows": 120000,
+    "identity_keys": 20000,
+    "identity_probes": 480000,
+    "identity_selects": 2000,
+    "outcome_rows": 200000,
+    "replay_evaluations": 3,
+    "solver_calls": 9,
+    "solver_milliseconds_reserved": 45000,
+    "source_bytes": 1073741824,
+    "source_rows": 5100000,
+    "station_metadata_bytes": 67108864,
+    "station_metadata_rows": 120000
+  },
+  "phase_times": {
+    "new_adapter_synthetic_checks": {
+      "seconds": 2.6429464999819174,
+      "started_epoch": 1793962066.7966063,
+      "status": "COMPLETE"
+    },
+    "normal_reader_cache_and_atomic_acceptance": {
+      "seconds": 1.0569322999799624,
+      "started_epoch": 1793962473.4174476,
+      "status": "COMPLETE"
+    },
+    "one_july_extraction": {
+      "seconds": 11.439880599966273,
+      "started_epoch": 1793962457.0410979,
+      "status": "COMPLETE"
+    },
+    "pinned_source_and_identity_authentication": {
+      "seconds": 50.62988700007554,
+      "started_epoch": 1793962406.3912423,
+      "status": "COMPLETE"
+    },
+    "scoped_identity_geometry_and_event_cache": {
+      "seconds": 3.0471572999376804,
+      "started_epoch": 1793962468.5008686,
+      "status": "COMPLETE"
+    },
+    "selected_forecast_and_plan_freeze": {
+      "seconds": 1.2209977000020444,
+      "started_epoch": 1793962405.1514173,
+      "status": "COMPLETE"
+    },
+    "three_checkpointed_policy_replays": {
+      "seconds": 1.8275040000444278,
+      "started_epoch": 1793962471.570112,
+      "status": "COMPLETE"
+    }
+  },
+  "policy_metrics": {
+    "HEURISTIC": {
+      "absolute_gap": 0,
+      "accepted_departures": 1102,
+      "best_bound": 12700.0,
+      "external_returns_rejected": 111,
+      "full_dock_return_rate": 0.0935672514619883,
+      "full_dock_returns": 112,
+      "internal_diversions": 1,
+      "native_status": "OPTIMAL",
+      "objective": {
+        "cost_units": "SYNTHETIC_EDGE_COST",
+        "movement_cost": 0,
+        "movement_penalty": 0,
+        "overflow": 81,
+        "overflow_penalty": 8100,
+        "shortage": 46,
+        "shortage_penalty": 4600,
+        "total": 12700
+      },
+      "offered_events": 2400,
+      "outstanding_internal_trips": 0,
+      "post_stock": {
+        "5788.13": 10,
+        "6140.05": 10,
+        "6233.04": 10
+      },
+      "queue_status": "NOT_APPLICABLE",
+      "rejected_departures": 100,
+      "rental_rejection_rate": 0.08319467554076539,
+      "solver_mode": "FIXED_PLAN_SCORE",
+      "solver_wall_seconds": 0.036566799972206354,
+      "successful_returns": 1085,
+      "suppressed_returns": 1,
+      "transfers": []
+    },
+    "NO_MOVE": {
+      "absolute_gap": 0,
+      "accepted_departures": 1102,
+      "best_bound": 12700.0,
+      "external_returns_rejected": 111,
+      "full_dock_return_rate": 0.0935672514619883,
+      "full_dock_returns": 112,
+      "internal_diversions": 1,
+      "native_status": "OPTIMAL",
+      "objective": {
+        "cost_units": "SYNTHETIC_EDGE_COST",
+        "movement_cost": 0,
+        "movement_penalty": 0,
+        "overflow": 81,
+        "overflow_penalty": 8100,
+        "shortage": 46,
+        "shortage_penalty": 4600,
+        "total": 12700
+      },
+      "offered_events": 2400,
+      "outstanding_internal_trips": 0,
+      "post_stock": {
+        "5788.13": 10,
+        "6140.05": 10,
+        "6233.04": 10
+      },
+      "queue_status": "NOT_APPLICABLE",
+      "rejected_departures": 100,
+      "rental_rejection_rate": 0.08319467554076539,
+      "solver_mode": "FIXED_PLAN_SCORE",
+      "solver_wall_seconds": 0.18400310003198683,
+      "successful_returns": 1085,
+      "suppressed_returns": 1,
+      "transfers": []
+    },
+    "OPTIMIZED": {
+      "absolute_gap": 0,
+      "accepted_departures": 1102,
+      "best_bound": 12205.0,
+      "external_returns_rejected": 107,
+      "full_dock_return_rate": 0.08939014202172096,
+      "full_dock_returns": 107,
+      "internal_diversions": 0,
+      "native_status": "OPTIMAL",
+      "objective": {
+        "cost_units": "SYNTHETIC_EDGE_COST",
+        "movement_cost": 5,
+        "movement_penalty": 5,
+        "overflow": 76,
+        "overflow_penalty": 7600,
+        "shortage": 46,
+        "shortage_penalty": 4600,
+        "total": 12205
+      },
+      "offered_events": 2400,
+      "outstanding_internal_trips": 0,
+      "post_stock": {
+        "5788.13": 15,
+        "6140.05": 10,
+        "6233.04": 5
+      },
+      "queue_status": "NOT_APPLICABLE",
+      "rejected_departures": 100,
+      "rental_rejection_rate": 0.08319467554076539,
+      "solver_mode": "TRANSFER_OPTIMIZATION",
+      "solver_wall_seconds": 0.07795279996935278,
+      "successful_returns": 1090,
+      "suppressed_returns": 1,
+      "transfers": [
+        {
+          "bikes": 5,
+          "destination": "5788.13",
+          "source": "6233.04"
+        }
+      ]
+    }
+  },
+  "preservation": {
+    "only_scoped_files_changed": [
+      "artifacts/v2/stage6/next_pilot_proposal.md",
+      "artifacts/v2/stage6/policy_decision_receipt.json",
+      "artifacts/v2/stage6/stage6_verdict.json",
+      "docs/superpowers/plans/2026-11-06-stage6-batched-kickoff.md",
+      "src/v2/modeling/final_acceptance.py",
+      "src/v2/operations/compare.py",
+      "src/v2/operations/extraction.py",
+      "tests/v2/test_stage6_readers.py",
+      "docs/HANDOFF.md",
+      "docs/PROJECT_STATUS.md",
+      "docs/VERIFICATION_LOG.md"
+    ],
+    "preexisting_small_files_checked": 514,
+    "prior_stage_and_batch1_receipts_unchanged": true
+  },
+  "resources": {
+    "minimum_available_ram_bytes": 6779793408,
+    "minimum_free_disk_bytes": 52629954560,
+    "peak_additional_disk_bytes": 23580784,
+    "peak_rss_bytes": 919445504,
+    "rss_includes_processing_children": true,
+    "runtime_seconds": 69.46995599998627
+  },
+  "row_amendment": {
+    "bytes": 469,
+    "path": "C:\\Users\\BIT\\Documents\\Repo\\bike-share-project\\bike-share-demand-forecasting\\data\\v2\\stage6\\batch2_july_v1\\forecast_row_amendment.json",
+    "sha256": "845463f8cdcf36fbc4bbc6264a7a6d6a2d8119d3f169a4745a3af5055aa6aa52"
+  },
+  "source_reconciliation": {
+    "geometry_columns_read": true,
+    "global_quality_flags": {
+      "end_id_unassigned": 15181,
+      "end_time_unresolved": 0,
+      "start_id_unassigned": 3028,
+      "start_time_unresolved": 0
+    },
+    "limitation": "Unassigned endpoints are diagnostic source counts, not invented flows or proven calendar totals.",
+    "outside_scope_rows": 4990759,
+    "scope": "SELECTED_NODE_EVENT_WINDOW_OR_UNRESOLVED_NODE_TIME",
+    "scoped_dispositions": {
+      "calendar_total_coverage": "NOT_VERIFIED",
+      "considered_trips": 2378,
+      "eligible_trips": 2372,
+      "excluded_directional_endpoints": {
+        "arrivals": 2,
+        "departures": 4
+      },
+      "exclusions": {
+        "ELIGIBLE_INFLOW": 1170,
+        "ELIGIBLE_INTERNAL": 28,
+        "ELIGIBLE_OUTFLOW": 1174,
+        "PRE_ORIGIN_UNDERWAY": 2,
+        "UNRESOLVED_ENDPOINT": 4
+      },
+      "ongoing_arrival_exclusion_rate": 0.0016666666666666668,
+      "ongoing_excluded_arrivals": 2,
+      "otherwise_eligible_arrivals": 1200,
+      "physical_identity": "NOT_VERIFIED",
+      "unresolved_time_records": 0
+    },
+    "scoped_occurrences": 2378,
+    "source_disposition_counts": {
+      "ELIGIBLE_INFLOW": 1170,
+      "ELIGIBLE_INTERNAL": 28,
+      "ELIGIBLE_OUTFLOW": 1174,
+      "OUTSIDE_SELECTED_SCOPE": 4990759,
+      "PRE_ORIGIN_UNDERWAY": 2,
+      "UNRESOLVED_ENDPOINT": 4
+    },
+    "source_rows": 4993137
+  },
+  "stage7": "NOT_STARTED",
+  "status": "STAGE6_BATCH2_PASS_RESEARCH_SCOPE",
+  "tests": {
+    "forecast_alias_schema_and_reservation": "7 passed in2.42s",
+    "paired_coordinates_and_checkpoint": "2 passed in0.16s",
+    "prior_batch1": "49 passing checks reused"
+  },
+  "unrestricted_map_readiness": false,
+  "zero_source_reparse_native_refit_replay_cache": true
+}

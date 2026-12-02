@@ -1,0 +1,322 @@
+{
+  "original_executed_code": {
+    "src/v2/contracts/archive.py": {
+      "sha256": "52ca4e88589866bbe01640669a2b0b535d4f388ad8d2694e1b3a86cd692cdabc",
+      "path": "C:\\Users\\BIT\\Documents\\Repo\\bike-share-project\\bike-share-demand-forecasting\\src\\v2\\contracts\\archive.py"
+    },
+    "src/v2/data/canonical.py": {
+      "sha256": "e7aec8de50f40ae203c884c33d93c41897fa2e65db5a0b921ee7ae11cce0bb37",
+      "path": "C:\\Users\\BIT\\Documents\\Repo\\bike-share-project\\bike-share-demand-forecasting\\src\\v2\\data\\canonical.py"
+    },
+    "configs/v2/cached_may_june.json": {
+      "sha256": "0ea10ee06172bb6c26a748723ee7d0ca10907f27a132b9228691c13ae1fc04f2",
+      "path": "C:\\Users\\BIT\\Documents\\Repo\\bike-share-project\\bike-share-demand-forecasting\\configs\\v2\\cached_may_june.json"
+    },
+    "scripts/stage0_snapshot.py": {
+      "sha256": "6be5b2adf0e8a1aa363952d488407b1667ab7b0c444a6ebeb539884b2c469130",
+      "path": "C:\\Users\\BIT\\Documents\\Repo\\bike-share-project\\bike-share-demand-forecasting\\scripts\\stage0_snapshot.py"
+    },
+    "src/v2/data/cached_batches.py": {
+      "sha256": "01dacfc2a17d410ed945ed57107fb6bae3c067cca259e4d2cd626d612f654a09",
+      "path": "C:\\Users\\BIT\\Documents\\Repo\\bike-share-project\\bike-share-demand-forecasting\\src\\v2\\data\\cached_batches.py"
+    },
+    "src/v2/data/ingest.py": {
+      "sha256": "6ab527b0d3e9455037a805843bd5e710d50e7b378106659d304147f6f8fdde58",
+      "path": "C:\\Users\\BIT\\Documents\\Repo\\bike-share-project\\bike-share-demand-forecasting\\data\\v2\\implementation\\source-once-20261022\\src\\v2\\data\\ingest.py"
+    },
+    "scripts/stage0_followup.py": {
+      "sha256": "95f99a8d124fcc26fbd215e735c6a8384726495e531d89581eaab1063acc651b",
+      "path": "C:\\Users\\BIT\\Documents\\Repo\\bike-share-project\\bike-share-demand-forecasting\\scripts\\stage0_followup.py"
+    },
+    "src/v2/data/reconcile.py": {
+      "sha256": "bcac2650cf2131233d6f545168e9f9fa96fb389303960bacb90ffae38ddee5c4",
+      "path": "C:\\Users\\BIT\\Documents\\Repo\\bike-share-project\\bike-share-demand-forecasting\\data\\v2\\implementation\\source-once-20261022\\src\\v2\\data\\reconcile.py"
+    },
+    "src/v2/data/continue_cached.py": {
+      "sha256": "add901640f22a9a71a12f6d8e43b91a292d0dbc09c6cc1a47f74e0079940b915",
+      "path": "C:\\Users\\BIT\\Documents\\Repo\\bike-share-project\\bike-share-demand-forecasting\\data\\v2\\implementation\\source-once-20261022\\src\\v2\\data\\continue_cached.py"
+    },
+    "src/v2/data/june_finalize.py": {
+      "sha256": "55e2fa65fec74752c4fbbc36c8fca53a142a1f5f2742ee2b57295f8fc713827e",
+      "path": "C:\\Users\\BIT\\Documents\\Repo\\bike-share-project\\bike-share-demand-forecasting\\data\\v2\\implementation\\source-once-20261022\\src\\v2\\data\\june_finalize.py"
+    },
+    "src/v2/data/may_compare.py": {
+      "sha256": "200e7f63ff9cf560823386fcb6ef2629efd2d971a810cba6d59cfcae53d6c00f",
+      "path": "C:\\Users\\BIT\\Documents\\Repo\\bike-share-project\\bike-share-demand-forecasting\\src\\v2\\data\\may_compare.py"
+    },
+    "scripts/stage0_audit.py": {
+      "sha256": "99cf585f9a926c081e0410d64ec1477f563da52f44dee086c47c051789073f74",
+      "path": "C:\\Users\\BIT\\Documents\\Repo\\bike-share-project\\bike-share-demand-forecasting\\scripts\\stage0_audit.py"
+    },
+    "src/v2/data/recovery.py": {
+      "sha256": "1dce70574669c13bdfeb854c513e998de061cfe07345776a44ff53587c3bdcc3",
+      "path": "C:\\Users\\BIT\\Documents\\Repo\\bike-share-project\\bike-share-demand-forecasting\\data\\v2\\implementation\\source-once-20261022\\src\\v2\\data\\recovery.py"
+    },
+    "src/v2/contracts/trip.py": {
+      "sha256": "88cd41450b3075028ba6085c1e1eb6e691e71ced911222d269c900ed1dd5307d",
+      "path": "C:\\Users\\BIT\\Documents\\Repo\\bike-share-project\\bike-share-demand-forecasting\\src\\v2\\contracts\\trip.py"
+    },
+    "src/v2/data/archive.py": {
+      "sha256": "f9592fbfb4046efa223c9a02d0ade493bbdb7d2e8c7c9c61f59ec3a7329d3bce",
+      "path": "C:\\Users\\BIT\\Documents\\Repo\\bike-share-project\\bike-share-demand-forecasting\\src\\v2\\data\\archive.py"
+    },
+    "src/v2/data/zipstream.py": {
+      "sha256": "e171ddde86767322e8ea75c866d14eec059b8b51fc89ccfeb365c883faa0aa17",
+      "path": "C:\\Users\\BIT\\Documents\\Repo\\bike-share-project\\bike-share-demand-forecasting\\src\\v2\\data\\zipstream.py"
+    },
+    "src/v2/data/source_verify.py": {
+      "sha256": "49fb1dc89225da4e9e6ec35bc71e4a77a60d801c29a73434d15f3c7c2607fada",
+      "path": "C:\\Users\\BIT\\Documents\\Repo\\bike-share-project\\bike-share-demand-forecasting\\data\\v2\\implementation\\source-once-20261022\\src\\v2\\data\\source_verify.py"
+    }
+  },
+  "old_8_gib_overshoot_preserved": true,
+  "original_recipe_authority": {
+    "date": "2026-10-22",
+    "status": "OWNER_APPROVED_VERIFICATION_EXTENSION",
+    "owner_authority": "Owner approved up to 1800 additional May verification-only seconds, zero CSV rows/downloads/physical expansion, then June automatically under unchanged approved limits. Preserve all debt; no other months or later stages.",
+    "comparison_row_cap": 4699000,
+    "comparison_seconds": 5400.070278599975,
+    "may_row_ceiling": 9398000,
+    "may_total_seconds": 8208.011147199897,
+    "prior_may_charged_seconds": 2807.9408685999224,
+    "prior_stage1_reserved_rows": 12427000,
+    "cumulative_row_ceiling": 23626000,
+    "extra_row_allowance": 3898000,
+    "extra_runtime_allowance_seconds": 2807.9408685999224,
+    "may_june_row_ceiling": 15898000,
+    "may_june_seconds": 11808.011147199897,
+    "may_disk_bytes": 6442450944,
+    "june_row_ceiling": 6500000,
+    "june_seconds": 3600,
+    "june_disk_bytes": 8589934592,
+    "combined_new_disk_bytes": 15032385536,
+    "total_retained_disk_bytes": 19327352832,
+    "max_rss_bytes": 2147483648,
+    "min_free_disk_bytes": 10737418240,
+    "min_available_start_bytes": 1073741824,
+    "min_available_runtime_bytes": 536870912,
+    "original_disk_baseline_bytes": 3123535560,
+    "closed_combined_sha256": "6ea1e9033698a9827becfd95bced0a6cb8df81ee79359396d37ad23165ba9907",
+    "executed_ingest_path": "C:\\Users\\BIT\\Documents\\Repo\\bike-share-project\\bike-share-demand-forecasting\\data\\v2\\stage1\\checkpoint-20261021-may-june\\executed_may\\ingest.py",
+    "preserved_small_receipts": {
+      "data/v2/stage1/may_initial/accounting.json": "75a1b1b26d3c64b026d4cda0468d966f46b650548f26d9cb9f5a19cec6785ec1",
+      "data/v2/stage1/may_june_accounting.json": "6ea1e9033698a9827becfd95bced0a6cb8df81ee79359396d37ad23165ba9907",
+      "artifacts/v2/ingest/may_june_failure.json": "6ea1e9033698a9827becfd95bced0a6cb8df81ee79359396d37ad23165ba9907",
+      "artifacts/v2/ingest/may_june_authorization.json": "718a05936a87f3f4a4a134f2d81028653e88a3e2739e73ef31d3155713e93abd",
+      "data/v2/stage1/april_fresh_verify_1/accounting.json": "956a8d9a624387a7354e057e34bec318dab10506abe2b57da7f69fb8851ec8af",
+      "data/v2/stage1/april_fresh_verify_1/accepted/manifest.json": "ce1429ddac38c9506e580fa8b0adbf464623d2ed7432518e59cc6ef55f5d5cb5",
+      "artifacts/v2/ingest/may_june_closure.json": "768b8f22e19f16e7e32b42558656c35f22099ea3fa546a79fc54721380367459",
+      "artifacts/v2/ingest/may_comparison_authorization.json": "16f0e076969be41f7cdfc416dc6fb7c866f03f4f237deb96cb9b8afa89c755b6",
+      "data/v2/stage1/may_initial/comparison/preflight.json": "46be2a752c28cdde4b8fd7105230b627ffb6285561175034d86d54f0fa3adb9a",
+      "data/v2/stage1/may_initial/comparison/source_proof.json": "a32b0b484ed6fcd65a8bb45aead9e89e9a09d1faf72a20835487585698e4715e",
+      "data/v2/stage1/may_initial/comparison/failure-closure-001.json": "b84dfc42fec0fc687b15f360b99ead4bfc58414fe3cca12df5bb55d6c3d787f3",
+      "data/v2/stage1/may_initial/comparison/failure-metrics-001.json": "931f634894edbc15f7df9d6924c4ebb2ce708649f6826e5ee9178e99c02b5bec",
+      "artifacts/v2/ingest/may_comparison_correction-001.json": "3ca27bc961ab55ce6351098e10991315419d6e18cc3ee4172afc068a98a5fb76",
+      "artifacts/v2/ingest/may_comparison_closure.json": "5c95b5f9d370f65d59e744b64289617e7fee447478d0b334fb286a5e024ce897",
+      "data/v2/stage1/may_initial/comparison/failure-closure-002.json": "6e8496283f826401974199b564bca8cd4abbe322b49444c15866a562728e0740",
+      "data/v2/stage1/may_initial/comparison/failure-metrics-002.json": "ac37c15babb8dc0da026333346aca5673d30e10dbfafaee47020b19f154a287f",
+      "data/v2/stage1/checkpoint-20261022-may-extension/data/v2/stage1/may_initial/comparison/accounting.json": "5ead1965d233fd5b15d743af87af03a4bb3e391f800916957623b337c03fc136",
+      "data/v2/stage1/checkpoint-20261022-may-extension/data/v2/stage1/may_initial/acceptance_accounting.json": "3e3fce246372b76103c2d2cd6c69e36a92cfd404e74dc49db678b2252b92e20b"
+    },
+    "execution_code_hashes": {
+      "configs/v2/cached_may_june.json": "0ea10ee06172bb6c26a748723ee7d0ca10907f27a132b9228691c13ae1fc04f2",
+      "scripts/stage0_audit.py": "99cf585f9a926c081e0410d64ec1477f563da52f44dee086c47c051789073f74",
+      "scripts/stage0_followup.py": "95f99a8d124fcc26fbd215e735c6a8384726495e531d89581eaab1063acc651b",
+      "scripts/stage0_snapshot.py": "6be5b2adf0e8a1aa363952d488407b1667ab7b0c444a6ebeb539884b2c469130",
+      "src/v2/contracts/archive.py": "52ca4e88589866bbe01640669a2b0b535d4f388ad8d2694e1b3a86cd692cdabc",
+      "src/v2/contracts/trip.py": "88cd41450b3075028ba6085c1e1eb6e691e71ced911222d269c900ed1dd5307d",
+      "src/v2/data/archive.py": "f9592fbfb4046efa223c9a02d0ade493bbdb7d2e8c7c9c61f59ec3a7329d3bce",
+      "src/v2/data/cached_batches.py": "01dacfc2a17d410ed945ed57107fb6bae3c067cca259e4d2cd626d612f654a09",
+      "src/v2/data/canonical.py": "e7aec8de50f40ae203c884c33d93c41897fa2e65db5a0b921ee7ae11cce0bb37",
+      "src/v2/data/continue_cached.py": "add901640f22a9a71a12f6d8e43b91a292d0dbc09c6cc1a47f74e0079940b915",
+      "src/v2/data/ingest.py": "6ab527b0d3e9455037a805843bd5e710d50e7b378106659d304147f6f8fdde58",
+      "src/v2/data/may_compare.py": "200e7f63ff9cf560823386fcb6ef2629efd2d971a810cba6d59cfcae53d6c00f",
+      "src/v2/data/reconcile.py": "0f2ab95d4bc112dd4e806b94b292efcdbb603648239afd6977f477d43c4dc337",
+      "src/v2/data/recovery.py": "1dce70574669c13bdfeb854c513e998de061cfe07345776a44ff53587c3bdcc3",
+      "src/v2/data/source_verify.py": "49fb1dc89225da4e9e6ec35bc71e4a77a60d801c29a73434d15f3c7c2607fada",
+      "src/v2/data/zipstream.py": "e171ddde86767322e8ea75c866d14eec059b8b51fc89ccfeb365c883faa0aa17"
+    },
+    "observed_preflight": {
+      "available_ram_bytes": 10989244416,
+      "free_disk_bytes": 124550168576,
+      "source_rows_parsed_this_authorization": 0
+    },
+    "original_source_anchor": "MISSING_NOT_BACKDATED",
+    "new_anchor": "Earned only by fresh all-field comparison and durable proof checkpoint",
+    "csv_retry": false,
+    "checkpoint_only_continuation": "Allowed within remaining original comparison clock; all prior debt retained",
+    "approval_scope": "CACHED_MAY_THEN_JUNE_ONLY",
+    "correction_date": "2026-10-22",
+    "correction_scope": "Owner-authorized routine fix only: bounded identity-key join, amended active receipt limits and maximum failure clock. Resume source proof without CSV parsing; all approved resource ceilings unchanged.",
+    "previous_authorization_sha256": "3ca27bc961ab55ce6351098e10991315419d6e18cc3ee4172afc068a98a5fb76",
+    "source_compare_ast_unchanged": true,
+    "validation": {
+      "v2_passed": 93,
+      "v2_seconds": 58.29,
+      "extension_tests_passed": 2,
+      "prior_passed": 113,
+      "prior_seconds": 11.98,
+      "bare_v2_collection": "FAILED_UNCHANGED_MISSING_DOTENV",
+      "synthetic_hash_profile": {
+        "bytes": 33554432,
+        "trials": 3,
+        "prior_median_seconds": 0.6240101000294089,
+        "sampled_median_seconds": 0.050790000008419156,
+        "hashes_equal": true,
+        "watchdog_seconds": 0.1
+      }
+    },
+    "extension_prior_may_seconds": 6408.011147199897,
+    "extra_verification_seconds": 1800,
+    "additional_csv_rows": 0,
+    "required_reconstruction": "No process-issued output descriptor or logical digest survived the prior runtime stop. Reconstruct only those missing results from authenticated Parquet; never reparse May CSV. All-field source proof remains valid and reused. Pin reconstructed independent and typed phases before post-authentication/cache/publication."
+  },
+  "june_reserved_rows": 5390000,
+  "physical_limits": {
+    "total_retained_bytes": 19327352832,
+    "june_total_bytes": 10737418240,
+    "min_free_bytes": 10737418240,
+    "combined_additional_bytes": 15032385536,
+    "max_aggregate_rss_bytes": 2147483648
+  },
+  "prior_stage1_charged_seconds": 19187.597926199785,
+  "status": "OWNER_APPROVED_JUNE_90_MINUTE_VERIFICATION",
+  "remaining21_execution_authorized": false,
+  "date": "2026-10-23",
+  "additional_seconds": 5400,
+  "executed_ingest_path": "C:\\Users\\BIT\\Documents\\Repo\\bike-share-project\\bike-share-demand-forecasting\\data\\v2\\stage1\\checkpoint-20261022-june-finalization\\src\\v2\\data\\ingest.py",
+  "preserved_small_receipts": {
+    "C:\\Users\\BIT\\Documents\\Repo\\bike-share-project\\bike-share-demand-forecasting\\data\\v2\\stage1\\may_initial\\accepted\\manifest.json": "9cdda66509fc0a768ff09b2873f30d857d5b6a0f00bee618577cd3c2aa31138e",
+    "C:\\Users\\BIT\\Documents\\Repo\\bike-share-project\\bike-share-demand-forecasting\\data\\v2\\stage1\\may_initial\\comparison\\verification-003\\independent_verification.json": "a47390ed847a26769661486fcd0004017d8b2fb473e85ed69ada477d04ecc7da",
+    "C:\\Users\\BIT\\Documents\\Repo\\bike-share-project\\bike-share-demand-forecasting\\data\\v2\\stage1\\may_june_accounting.json": "6ea1e9033698a9827becfd95bced0a6cb8df81ee79359396d37ad23165ba9907",
+    "C:\\Users\\BIT\\Documents\\Repo\\bike-share-project\\bike-share-demand-forecasting\\data\\v2\\stage1\\april_initial\\accounting.json": "2856448c1893e41cb4406a664c2e66150a1eec4bd556fd463929e2de0865b431",
+    "C:\\Users\\BIT\\Documents\\Repo\\bike-share-project\\bike-share-demand-forecasting\\data\\v2\\stage1\\checkpoint-20261021-structure\\artifact_hashes.json": "0485dab80e706296eac3b0c4f20340c40885936dedff6b33559c9384cca95468",
+    "C:\\Users\\BIT\\Documents\\Repo\\bike-share-project\\bike-share-demand-forecasting\\data\\v2\\stage1\\june_finalize_1\\identity_verification.json": "e16a87265054db6d8b3ce67ae8783a00048021f28c7c37dc850d864799326ec8",
+    "C:\\Users\\BIT\\Documents\\Repo\\bike-share-project\\bike-share-demand-forecasting\\data\\v2\\stage1\\april_fresh_verify_1\\accepted\\manifest.json": "ce1429ddac38c9506e580fa8b0adbf464623d2ed7432518e59cc6ef55f5d5cb5",
+    "C:\\Users\\BIT\\Documents\\Repo\\bike-share-project\\bike-share-demand-forecasting\\data\\v2\\stage1\\checkpoint-20261021-may-june\\artifacts\\v2\\ingest\\stage1_verdict.json": "abf4baff8e60ec29b4345e2ce2a5cd94af13fd882c7739c55a32eb3c27de608d",
+    "C:\\Users\\BIT\\Documents\\Repo\\bike-share-project\\bike-share-demand-forecasting\\data\\v2\\stage1\\june_finalize_1\\accounting.json": "581d3844c96f5d06a8253d77b41968b7404c3756e72e635b9b662829ccf21f14",
+    "C:\\Users\\BIT\\Documents\\Repo\\bike-share-project\\bike-share-demand-forecasting\\artifacts\\v2\\ingest\\may_comparison_authorization.json": "16f0e076969be41f7cdfc416dc6fb7c866f03f4f237deb96cb9b8afa89c755b6",
+    "C:\\Users\\BIT\\Documents\\Repo\\bike-share-project\\bike-share-demand-forecasting\\data\\v2\\stage1\\checkpoint-20261022-june-finalization\\artifacts\\v2\\ingest\\source_inventory.json": "4216466e3590ab244b38b90026e75be3c864f9fda2335c8262c33562d1d7d640",
+    "C:\\Users\\BIT\\Documents\\Repo\\bike-share-project\\bike-share-demand-forecasting\\data\\v2\\stage1\\june_initial\\source_checkpoint.json": "991316f38287e21780eb5a0b6ad08682c35b4b2f08a203dec145d3ce1954fd55",
+    "C:\\Users\\BIT\\Documents\\Repo\\bike-share-project\\bike-share-demand-forecasting\\data\\v2\\stage1\\may_initial\\comparison\\failure-closure-001.json": "b84dfc42fec0fc687b15f360b99ead4bfc58414fe3cca12df5bb55d6c3d787f3",
+    "C:\\Users\\BIT\\Documents\\Repo\\bike-share-project\\bike-share-demand-forecasting\\artifacts\\v2\\ingest\\may_comparison_closure.json": "5c95b5f9d370f65d59e744b64289617e7fee447478d0b334fb286a5e024ce897",
+    "C:\\Users\\BIT\\Documents\\Repo\\bike-share-project\\bike-share-demand-forecasting\\data\\v2\\stage1\\may_initial\\comparison\\acceptance-failed-001.json": "5726c473db65ad4c819e4556278fb5bae08e657e3a1c793d146aaf4f5c6922dd",
+    "C:\\Users\\BIT\\Documents\\Repo\\bike-share-project\\bike-share-demand-forecasting\\artifacts\\v2\\ingest\\may_comparison_correction-001.json": "3ca27bc961ab55ce6351098e10991315419d6e18cc3ee4172afc068a98a5fb76",
+    "C:\\Users\\BIT\\Documents\\Repo\\bike-share-project\\bike-share-demand-forecasting\\data\\v2\\stage1\\checkpoint-20261022-june-finalization\\src\\v2\\data\\ingest.py": "6ab527b0d3e9455037a805843bd5e710d50e7b378106659d304147f6f8fdde58",
+    "C:\\Users\\BIT\\Documents\\Repo\\bike-share-project\\bike-share-demand-forecasting\\artifacts\\v2\\ingest\\may_june_closure.json": "768b8f22e19f16e7e32b42558656c35f22099ea3fa546a79fc54721380367459",
+    "C:\\Users\\BIT\\Documents\\Repo\\bike-share-project\\bike-share-demand-forecasting\\data\\v2\\stage1\\june_finalize_1\\operation_timings.json": "a416110e34ff6992cfd81f2cc763c698b798a79a095a5e8f52a972d771eba6b6",
+    "C:\\Users\\BIT\\Documents\\Repo\\bike-share-project\\bike-share-demand-forecasting\\data\\v2\\stage1\\june_initial\\resource_stop.json": "ac65aa201a7d1a4e43b4843c29fbae6663e8e1f5f6cfb5da657a1ff4f8d977ca",
+    "C:\\Users\\BIT\\Documents\\Repo\\bike-share-project\\bike-share-demand-forecasting\\data\\v2\\stage1\\may_initial\\comparison\\source_proof.json": "a32b0b484ed6fcd65a8bb45aead9e89e9a09d1faf72a20835487585698e4715e",
+    "C:\\Users\\BIT\\Documents\\Repo\\bike-share-project\\bike-share-demand-forecasting\\data\\v2\\stage1\\may_initial\\comparison\\failure-metrics-001.json": "931f634894edbc15f7df9d6924c4ebb2ce708649f6826e5ee9178e99c02b5bec",
+    "C:\\Users\\BIT\\Documents\\Repo\\bike-share-project\\bike-share-demand-forecasting\\data\\v2\\stage1\\checkpoint-20261021-may-june\\before.json": "d01f29decf8553f059383c1df4b69a0dcfb1bde8efe85ea02c1743b94fd3706a",
+    "C:\\Users\\BIT\\Documents\\Repo\\bike-share-project\\bike-share-demand-forecasting\\data\\v2\\stage1\\may_initial\\comparison\\preflight.json": "46be2a752c28cdde4b8fd7105230b627ffb6285561175034d86d54f0fa3adb9a",
+    "C:\\Users\\BIT\\Documents\\Repo\\bike-share-project\\bike-share-demand-forecasting\\data\\v2\\stage1\\april_recovery_1\\accounting.json": "5bb8f86b3ff1f96cff3639da74a69c5f6c00bd6dc669f044d5a59d754ec7ac45",
+    "C:\\Users\\BIT\\Documents\\Repo\\bike-share-project\\bike-share-demand-forecasting\\data\\v2\\stage1\\checkpoint-20261022-may-extension\\artifacts\\v2\\ingest\\source_inventory.json": "22ab7adee46d810db1b689c9965a2ee258dc3f9d81746dda045efa54dcbb5e39",
+    "C:\\Users\\BIT\\Documents\\Repo\\bike-share-project\\bike-share-demand-forecasting\\data\\v2\\stage1\\may_initial\\accounting.json": "75a1b1b26d3c64b026d4cda0468d966f46b650548f26d9cb9f5a19cec6785ec1",
+    "C:\\Users\\BIT\\Documents\\Repo\\bike-share-project\\bike-share-demand-forecasting\\data\\v2\\stage1\\checkpoint-20261022-june-finalization\\artifacts\\v2\\ingest\\stage1_verdict.json": "0b572a89d003608394c2e81a06dab27d73e4d24da0b0a458451d1d59bf19dd5d",
+    "C:\\Users\\BIT\\Documents\\Repo\\bike-share-project\\bike-share-demand-forecasting\\data\\v2\\stage1\\checkpoint-20261021-fresh-verify\\artifacts\\v2\\ingest\\stage1_verdict.json": "0eaba11e93fd54491ebb8866922083522ac6c8a6ec71591a577511199479ae65",
+    "C:\\Users\\BIT\\Documents\\Repo\\bike-share-project\\bike-share-demand-forecasting\\data\\v2\\stage1\\june_finalize_1\\writer.lock": "57507605172b1f93f6dce0decb6a415e4d6af1a1f5336a6bdf2090ca75a685d2",
+    "C:\\Users\\BIT\\Documents\\Repo\\bike-share-project\\bike-share-demand-forecasting\\data\\v2\\stage1\\may_initial\\comparison\\failure-metrics-002.json": "ac37c15babb8dc0da026333346aca5673d30e10dbfafaee47020b19f154a287f",
+    "C:\\Users\\BIT\\Documents\\Repo\\bike-share-project\\bike-share-demand-forecasting\\data\\v2\\stage1\\may_initial\\comparison\\accounting.json": "7dc3c7d25ad604c0c61161da1e7b89322ab99c275b33c7b3b673a29a5b0edd61",
+    "C:\\Users\\BIT\\Documents\\Repo\\bike-share-project\\bike-share-demand-forecasting\\data\\v2\\stage1\\checkpoint-20261021-may-june\\artifacts\\v2\\ingest\\may_june_budget_proposal.json": "50ce51cbb79c55fe71e26e5963fb88ee5fc258f1df93c1f39f6d520273ead413",
+    "C:\\Users\\BIT\\Documents\\Repo\\bike-share-project\\bike-share-demand-forecasting\\data\\v2\\stage1\\checkpoint-20261022-may-extension\\artifacts\\v2\\ingest\\stage1_verdict.json": "19447f1bab8ac3a7b754efb2f4ace6aa3b2cad8b20dc1a2643509e809393ddcd",
+    "C:\\Users\\BIT\\Documents\\Repo\\bike-share-project\\bike-share-demand-forecasting\\data\\v2\\stage1\\checkpoint-20261022-may-extension\\data\\v2\\stage1\\may_initial\\acceptance_accounting.json": "3e3fce246372b76103c2d2cd6c69e36a92cfd404e74dc49db678b2252b92e20b",
+    "C:\\Users\\BIT\\Documents\\Repo\\bike-share-project\\bike-share-demand-forecasting\\data\\v2\\stage1\\may_initial\\comparison\\failure-closure-002.json": "6e8496283f826401974199b564bca8cd4abbe322b49444c15866a562728e0740",
+    "C:\\Users\\BIT\\Documents\\Repo\\bike-share-project\\bike-share-demand-forecasting\\data\\v2\\stage1\\june_initial\\writer.lock": "884d34eece35617d596642996f520aff36196f0d67781c17e00ec69a5982e72e",
+    "C:\\Users\\BIT\\Documents\\Repo\\bike-share-project\\bike-share-demand-forecasting\\data\\v2\\stage1\\june_initial\\accounting.json": "c19498a76bd2762e7b417e96c42ebd42c0618939514704cdb5ce6a4de7a16ae1",
+    "C:\\Users\\BIT\\Documents\\Repo\\bike-share-project\\bike-share-demand-forecasting\\artifacts\\v2\\ingest\\may_june_authorization.json": "718a05936a87f3f4a4a134f2d81028653e88a3e2739e73ef31d3155713e93abd",
+    "C:\\Users\\BIT\\Documents\\Repo\\bike-share-project\\bike-share-demand-forecasting\\data\\v2\\stage1\\june_initial\\operation_timings.json": "0c1d6365fb84c5fc24443cb7597b90dedc24ae95bc6e0e62038c5b0e5d52446d",
+    "C:\\Users\\BIT\\Documents\\Repo\\bike-share-project\\bike-share-demand-forecasting\\data\\v2\\stage1\\checkpoint-20261022-may-extension\\data\\v2\\stage1\\may_initial\\comparison\\accounting.json": "5ead1965d233fd5b15d743af87af03a4bb3e391f800916957623b337c03fc136",
+    "C:\\Users\\BIT\\Documents\\Repo\\bike-share-project\\bike-share-demand-forecasting\\data\\v2\\stage1\\may_initial\\acceptance_accounting.json": "3d283eec34ed1d4297e48712a73a40fb90d8cafe3db0c5a7ee471d7e9aca8102",
+    "C:\\Users\\BIT\\Documents\\Repo\\bike-share-project\\bike-share-demand-forecasting\\data\\v2\\stage1\\checkpoint-20261021-fresh-verify\\before.json": "e94229073123692de776393754002e5d57427e541fadc108f32061827ebf27d0",
+    "C:\\Users\\BIT\\Documents\\Repo\\bike-share-project\\bike-share-demand-forecasting\\artifacts\\v2\\ingest\\may_verification_extension_closure.json": "1beaba5b5e6530a672bcaffd41b56cb87cbf65c974eaf0baae53df0aeeae5a53",
+    "C:\\Users\\BIT\\Documents\\Repo\\bike-share-project\\bike-share-demand-forecasting\\artifacts\\v2\\ingest\\may_june_failure.json": "6ea1e9033698a9827becfd95bced0a6cb8df81ee79359396d37ad23165ba9907",
+    "C:\\Users\\BIT\\Documents\\Repo\\bike-share-project\\bike-share-demand-forecasting\\data\\v2\\stage1\\may_initial\\comparison\\acceptance-failed-002.json": "3e3fce246372b76103c2d2cd6c69e36a92cfd404e74dc49db678b2252b92e20b",
+    "C:\\Users\\BIT\\Documents\\Repo\\bike-share-project\\bike-share-demand-forecasting\\artifacts\\v2\\ingest\\june_finalization_authorization.json": "54b6dc4ee3c0c5cb06ec72c699418d63608f313f01a857415fe4f94c7f3be6dd",
+    "C:\\Users\\BIT\\Documents\\Repo\\bike-share-project\\bike-share-demand-forecasting\\data\\v2\\stage1\\june_finalize_1\\authenticated_source.json": "5b6224b0270986b3496840b4e90d19bbd919d1e8cc6c5f5620e1cda6c841f7ee",
+    "C:\\Users\\BIT\\Documents\\Repo\\bike-share-project\\bike-share-demand-forecasting\\data\\v2\\stage1\\checkpoint-20261021-initial\\file_hashes.json": "66ce5b2da987d74d894048023eedd6dfbc53ac757a7affdd10b3ea19c0f62d66",
+    "C:\\Users\\BIT\\Documents\\Repo\\bike-share-project\\bike-share-demand-forecasting\\data\\v2\\stage1\\may_june_continuation.json": "3b7e956352ff03aac1b7522b84b3cd52ba7fe3900a242d9a3542bb36aa4bc939",
+    "C:\\Users\\BIT\\Documents\\Repo\\bike-share-project\\bike-share-demand-forecasting\\artifacts\\v2\\ingest\\june_finalization_closure.json": "6d22367ae3547f5a960d23e9eefaff8f41f17e8b01bd0a3693237aa0cebc6f76",
+    "C:\\Users\\BIT\\Documents\\Repo\\bike-share-project\\bike-share-demand-forecasting\\data\\v2\\stage1\\june_finalize_1\\finalization.json": "0bac67b8e07656b42ddbb83ed694e55b6f731c6180c912553a9306f206ebf984",
+    "C:\\Users\\BIT\\Documents\\Repo\\bike-share-project\\bike-share-demand-forecasting\\data\\v2\\stage1\\may_initial\\comparison\\verification-003\\output_verification.json": "df0a53a31d8ef21191f195c8345d6ba9c0187b64910cb2c3dc7da9f6ac0194a8",
+    "C:\\Users\\BIT\\Documents\\Repo\\bike-share-project\\bike-share-demand-forecasting\\data\\v2\\stage1\\checkpoint-20261022-may-comparison\\before.json": "90b7ed6d98ba81a55dc1707e895b5fd124e9f6d37ad36cda322bf19e384b7c11",
+    "C:\\Users\\BIT\\Documents\\Repo\\bike-share-project\\bike-share-demand-forecasting\\data\\v2\\stage1\\may_initial\\operation_timings.json": "bae88319ef94bb46994d40f324490d459260dce2a0fce645203cf4340ca86b36",
+    "C:\\Users\\BIT\\Documents\\Repo\\bike-share-project\\bike-share-demand-forecasting\\data\\v2\\stage1\\june_finalize_1\\resource_stop.json": "3b6d4e2ffa5f5604d4fbce2bb57f4e2baf4145fb5c2af9e06e17bef72ea10da4",
+    "C:\\Users\\BIT\\Documents\\Repo\\bike-share-project\\bike-share-demand-forecasting\\artifacts\\v2\\ingest\\may_verification_extension-001.json": "f56a3bd590f21f7fd1fff78259ef5f7c725a8e1f5567b80095e38d9a515520d7",
+    "C:\\Users\\BIT\\Documents\\Repo\\bike-share-project\\bike-share-demand-forecasting\\data\\v2\\stage1\\may_initial\\candidate_manifest.json": "9cdda66509fc0a768ff09b2873f30d857d5b6a0f00bee618577cd3c2aa31138e",
+    "C:\\Users\\BIT\\Documents\\Repo\\bike-share-project\\bike-share-demand-forecasting\\data\\v2\\stage1\\april_fresh_verify_1\\candidate_manifest.json": "ce1429ddac38c9506e580fa8b0adbf464623d2ed7432518e59cc6ef55f5d5cb5",
+    "C:\\Users\\BIT\\Documents\\Repo\\bike-share-project\\bike-share-demand-forecasting\\data\\v2\\stage1\\april_fresh_verify_1\\accounting.json": "956a8d9a624387a7354e057e34bec318dab10506abe2b57da7f69fb8851ec8af",
+    "C:\\Users\\BIT\\Documents\\Repo\\bike-share-project\\bike-share-demand-forecasting\\data\\v2\\stage1\\june_admission_1\\accounting.json": "6ea80d4749114c599fefec6a0472a77b5602c7691a8db7c844852b62ab9455fc",
+    "C:\\Users\\BIT\\Documents\\Repo\\bike-share-project\\bike-share-demand-forecasting\\data\\v2\\stage1\\june_admission_1\\identity_reference.json": "262e60a76a870fbe9dae3860060522c4ca60a507aa9596e70a02b26cbf193c42",
+    "C:\\Users\\BIT\\Documents\\Repo\\bike-share-project\\bike-share-demand-forecasting\\data\\v2\\stage1\\june_admission_1\\launch-001.json": "2d3aa6b2b85665484e5828f5ec9ecbe3f747a777557deddc6c0d2d78e529dfe6",
+    "C:\\Users\\BIT\\Documents\\Repo\\bike-share-project\\bike-share-demand-forecasting\\data\\v2\\stage1\\june_admission_1\\operation_timings.json": "49a42c8542c7f48a20b298384f4f559c081300e75901683b88bb10e18eca02fd",
+    "C:\\Users\\BIT\\Documents\\Repo\\bike-share-project\\bike-share-demand-forecasting\\data\\v2\\stage1\\june_admission_1\\output_descriptor.json": "e90d6eb2e0a444e68f8a1ac53873845db718cd5d7b25f50f3c238003e21a4eeb",
+    "C:\\Users\\BIT\\Documents\\Repo\\bike-share-project\\bike-share-demand-forecasting\\data\\v2\\stage1\\june_admission_1\\resource_stop.json": "614a42d184b07bda029f95905c9b8c9ef6c9fe0f4bca2cd52c65fcd6195f113b",
+    "C:\\Users\\BIT\\Documents\\Repo\\bike-share-project\\bike-share-demand-forecasting\\data\\v2\\stage1\\june_admission_1\\writer-001.json": "d782090b0ead586a8f5f6e6339cb7e8b9f9c69b2685f93a169818748620a64cd",
+    "C:\\Users\\BIT\\Documents\\Repo\\bike-share-project\\bike-share-demand-forecasting\\artifacts\\v2\\ingest\\june_admission_authorization.json": "61d1621c5e2dd23122a5f63e2cce3012ae2c292a962eaec17e5aaaba4cd5f79c",
+    "C:\\Users\\BIT\\Documents\\Repo\\bike-share-project\\bike-share-demand-forecasting\\artifacts\\v2\\ingest\\june_admission_closure.json": "b41270d1486c3c99f69031a013f7f839b9bc37b072b66a78e55fd8a53ef45658",
+    "C:\\Users\\BIT\\Documents\\Repo\\bike-share-project\\bike-share-demand-forecasting\\data\\v2\\implementation\\june-extension-20261023\\source_verify.py": "4fc7edb808de99c12f677230b5a9e718318200ada55dad42e388350026ed156f",
+    "C:\\Users\\BIT\\Documents\\Repo\\bike-share-project\\bike-share-demand-forecasting\\data\\v2\\implementation\\june-extension-20261023\\june_admit.py": "76d1d56a1aff64aa0f5cc1d12ff34f78e00683d446adb0b5d53bf8aebb25956e"
+  },
+  "downloads": 0,
+  "june_total_seconds": 8400.188248699997,
+  "stage1_time_ceiling": 24587.597926199785,
+  "prior_june_seconds": 8400.318240199937,
+  "owner_authority": "Owner approved up to 90 additional June-only verification minutes. Zero CSV reparsing, rows, reservations or downloads. Unchanged physical caps. Preserve every failed receipt/counter; authenticate reusable proofs and checkpoint comparisons. Stop at June acceptance or approved clock; no other months, cleanup, dependencies, Git mutation or Stage 2.",
+  "source_checkpoint_sha256": "991316f38287e21780eb5a0b6ad08682c35b4b2f08a203dec145d3ce1954fd55",
+  "original_disk_baseline_bytes": 3123535560,
+  "additional_row_reservations": 0,
+  "verification_code_hashes": {
+    "C:\\Users\\BIT\\Documents\\Repo\\bike-share-project\\bike-share-demand-forecasting\\src\\v2\\contracts\\archive.py": "52ca4e88589866bbe01640669a2b0b535d4f388ad8d2694e1b3a86cd692cdabc",
+    "C:\\Users\\BIT\\Documents\\Repo\\bike-share-project\\bike-share-demand-forecasting\\scripts\\stage0_audit.py": "99cf585f9a926c081e0410d64ec1477f563da52f44dee086c47c051789073f74",
+    "C:\\Users\\BIT\\Documents\\Repo\\bike-share-project\\bike-share-demand-forecasting\\scripts\\stage0_followup.py": "95f99a8d124fcc26fbd215e735c6a8384726495e531d89581eaab1063acc651b",
+    "C:\\Users\\BIT\\Documents\\Repo\\bike-share-project\\bike-share-demand-forecasting\\src\\v2\\data\\zipstream.py": "e171ddde86767322e8ea75c866d14eec059b8b51fc89ccfeb365c883faa0aa17",
+    "C:\\Users\\BIT\\Documents\\Repo\\bike-share-project\\bike-share-demand-forecasting\\src\\v2\\data\\june_finalize.py": "359b1b7f62e4c03d0df4439ef6a0bece8390a974adfe7c654ed7c6b9e18e3546",
+    "C:\\Users\\BIT\\Documents\\Repo\\bike-share-project\\bike-share-demand-forecasting\\src\\v2\\data\\ingest.py": "cc5e689c56251694b396190415473b76ea35b7b47f251b7b4ad43b3143414d0a",
+    "C:\\Users\\BIT\\Documents\\Repo\\bike-share-project\\bike-share-demand-forecasting\\src\\v2\\cli.py": "a548ccc045fe328f015fa78469a191be4fcf49237eecc3adf1bee61fd793df98",
+    "C:\\Users\\BIT\\Documents\\Repo\\bike-share-project\\bike-share-demand-forecasting\\src\\v2\\data\\recovery.py": "90f1b0bdaa823a454c204297a57b6467c9c9cc9f650593bf4b0b51d6942fb4a9",
+    "C:\\Users\\BIT\\Documents\\Repo\\bike-share-project\\bike-share-demand-forecasting\\src\\v2\\data\\archive.py": "f9592fbfb4046efa223c9a02d0ade493bbdb7d2e8c7c9c61f59ec3a7329d3bce",
+    "C:\\Users\\BIT\\Documents\\Repo\\bike-share-project\\bike-share-demand-forecasting\\src\\v2\\contracts\\trip.py": "88cd41450b3075028ba6085c1e1eb6e691e71ced911222d269c900ed1dd5307d",
+    "C:\\Users\\BIT\\Documents\\Repo\\bike-share-project\\bike-share-demand-forecasting\\src\\v2\\data\\collections.py": "73ff79622df98f4fe4a762eb7cba7fed933df47e0a7b7ad7b10f4cba5c4cb3c8",
+    "C:\\Users\\BIT\\Documents\\Repo\\bike-share-project\\bike-share-demand-forecasting\\configs\\v2\\cached_may_june.json": "0ea10ee06172bb6c26a748723ee7d0ca10907f27a132b9228691c13ae1fc04f2",
+    "C:\\Users\\BIT\\Documents\\Repo\\bike-share-project\\bike-share-demand-forecasting\\src\\v2\\data\\may_compare.py": "200e7f63ff9cf560823386fcb6ef2629efd2d971a810cba6d59cfcae53d6c00f",
+    "C:\\Users\\BIT\\Documents\\Repo\\bike-share-project\\bike-share-demand-forecasting\\src\\v2\\data\\june_admit.py": "10c3910de3f2131e3f4ef58de574675493c5340581233dc9e6487791f43bc8ce",
+    "C:\\Users\\BIT\\Documents\\Repo\\bike-share-project\\bike-share-demand-forecasting\\src\\v2\\data\\continue_cached.py": "2f48aa195eab7ed41fc5603277bfd94002109bbc3ce9e34c06adbee97ffa120f",
+    "C:\\Users\\BIT\\Documents\\Repo\\bike-share-project\\bike-share-demand-forecasting\\src\\v2\\data\\source_verify.py": "5ee1b8a3812f5789e2d63fec189d1b1bc4f99f6a65c0981688f8896b66ac698f",
+    "C:\\Users\\BIT\\Documents\\Repo\\bike-share-project\\bike-share-demand-forecasting\\src\\v2\\data\\verification.py": "6bb39ca28955b3c3ef404c9a7949014ba4a882b5f4605b36c4e7d12210d595aa",
+    "C:\\Users\\BIT\\Documents\\Repo\\bike-share-project\\bike-share-demand-forecasting\\src\\v2\\data\\reconcile.py": "816fbb359d2f94bab2710731ea74ed0d351684a97b00abd495e5297e0dd0f7fc",
+    "C:\\Users\\BIT\\Documents\\Repo\\bike-share-project\\bike-share-demand-forecasting\\src\\v2\\data\\cached_batches.py": "01dacfc2a17d410ed945ed57107fb6bae3c067cca259e4d2cd626d612f654a09",
+    "C:\\Users\\BIT\\Documents\\Repo\\bike-share-project\\bike-share-demand-forecasting\\src\\v2\\data\\retention.py": "b087b6c408143eca80aa8a584e073d81c2908c5892c53351047c11b890406bc3",
+    "C:\\Users\\BIT\\Documents\\Repo\\bike-share-project\\bike-share-demand-forecasting\\src\\v2\\data\\canonical.py": "e7aec8de50f40ae203c884c33d93c41897fa2e65db5a0b921ee7ae11cce0bb37",
+    "C:\\Users\\BIT\\Documents\\Repo\\bike-share-project\\bike-share-demand-forecasting\\scripts\\stage0_snapshot.py": "6be5b2adf0e8a1aa363952d488407b1667ab7b0c444a6ebeb539884b2c469130"
+  },
+  "prior_cumulative_reserved_rows": 22516000,
+  "additional_csv_rows": 0,
+  "source_once_real_pilot_authorized": false,
+  "preflight_reserved_seconds": 10,
+  "june_time_ceiling": 13800.318240199937,
+  "prior_closure_sha256": "b41270d1486c3c99f69031a013f7f839b9bc37b072b66a78e55fd8a53ef45658",
+  "retained_admission": {
+    "workspace": "C:\\Users\\BIT\\Documents\\Repo\\bike-share-project\\bike-share-demand-forecasting\\data\\v2\\stage1\\june_admission_1",
+    "output_descriptor_sha256": "e90d6eb2e0a444e68f8a1ac53873845db718cd5d7b25f50f3c238003e21a4eeb",
+    "identity_reference_sha256": "262e60a76a870fbe9dae3860060522c4ca60a507aa9596e70a02b26cbf193c42"
+  },
+  "old_stdout_prefix_reusable": false,
+  "old_complete_correspondence_proof": false,
+  "execution_workspace": "data/v2/stage1/june_admission_2",
+  "preflight_resources": {
+    "retained_stage1_bytes": 16225378582,
+    "available_ram_bytes": 7686721536,
+    "free_disk_bytes": 129419210752
+  },
+  "phase_estimates_seconds": {
+    "preflight_reserved": 10,
+    "source_output_identity_authentication": 90,
+    "full_comparison_restart": 3615,
+    "typed_verification": 600,
+    "cache_verification": 600,
+    "preservation_publication": 50,
+    "reserve": 435
+  },
+  "estimate_basis": "13,939,717 required rows / (11,500,000 last-observed progress / 2,982.111188 seconds) projects about 3,615 seconds for old comparison; partial progress is not completed proof. Typed/cache are separately unmeasured estimates of 600 seconds each; not guaranteed. Bounded source materialization removes repeated joins, improvement not yet measured on authentic population."
+}

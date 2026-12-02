@@ -1,0 +1,30 @@
+{
+  "accepted_manifest": {
+    "bytes": 1109,
+    "path": "C:\\Users\\BIT\\Documents\\Repo\\bike-share-project\\bike-share-demand-forecasting\\data\\v2\\stage5\\accepted_research_v1\\manifest.json",
+    "sha256": "35a956d9ad6a0735b9c05986cc52d7ff4de25399f0ca2d7810373be4c4c58868"
+  },
+  "calendar_coverage": "NOT_VERIFIED",
+  "capacity_violations": 0,
+  "conservation_violations": 0,
+  "full_stage5_pass": true,
+  "gates": {
+    "all_twelve_inventory_capacity_tie_cases": true,
+    "approved_event_boundary_diversion_tie_policies": true,
+    "authentic_subset_and_uncertainty_disclosure": true,
+    "canonical_and_adversarial_reference_fixtures": true,
+    "exact_source_and_directional_dispositions": true,
+    "ghost_return_protection": true,
+    "immutable_manifests_normal_reader_and_cache": true,
+    "independent_event_conservation_and_capacity": true,
+    "planning_evaluation_firewall": true,
+    "training_frozen_nodes_and_synthetic_inventory": true,
+    "two_owner_accepted_traces": true
+  },
+  "independent_events_per_case": 1055,
+  "inventory": "SYNTHETIC",
+  "owner_trace_review": "OWNER_ACCEPTED_BOTH_TRACES",
+  "scope": "FEBRUARY_SOURCE_ONLY",
+  "status": "PASS_RESEARCH_SCOPE",
+  "total_cases": 12
+}

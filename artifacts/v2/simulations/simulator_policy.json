@@ -1,0 +1,12 @@
+{
+  "conservation": "stock + internal_transit = initial_bikes + external_in - external_out",
+  "diversion_only": true,
+  "initial_internal_transit": 0,
+  "interval": "[origin,end)",
+  "inventory": "SYNTHETIC",
+  "ongoing_trips": "EXCLUDED_WITH_DENOMINATOR",
+  "policy": "DIVERSION_RECORDED_ID_REPLAY_V1",
+  "primary_tie_order": "RETURNS_FIRST",
+  "sensitivity_tie_order": "DEPARTURES_FIRST",
+  "unknown_endpoints": "EXCLUDED_NOT_EXTERNAL"
+}

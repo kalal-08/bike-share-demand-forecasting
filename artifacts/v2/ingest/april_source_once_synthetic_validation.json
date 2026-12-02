@@ -1,0 +1,17 @@
+{
+  "status": "PASS",
+  "reserved_seconds_without_refunds": 600,
+  "measured_seconds": 223.2397366,
+  "runs": [
+    {"scope": "initial gate and adapter regression before implementation", "result": "2 failed as expected", "seconds": 4.2128055},
+    {"scope": "initial gate and adapter regression after implementation", "result": "2 passed", "seconds": 3.0149226},
+    {"scope": "abrupt process exits and exact equivalence", "result": "7 passed", "seconds": 12.4851152},
+    {"scope": "test_april_pilot.py test_collections.py test_verification_safeguards.py", "result": "33 passed", "seconds": 31.6828592},
+    {"scope": ".venv-v2/Scripts/python.exe -B -m pytest tests/v2 -q -p no:cacheprovider --tb=short --basetemp=data/v2/stage1/source_once_april_pilot_1/synthetic-005", "result": "147 passed", "seconds": 129.1813991},
+    {"scope": ".venv/Scripts/python.exe -B -m pytest tests --ignore=tests/v2 -q -p no:cacheprovider --tb=short --basetemp=data/v2/stage1/source_once_april_pilot_1/synthetic-006", "result": "113 passed", "seconds": 13.8165326},
+    {"scope": "pilot adapter single-pass sampler and verification safeguards, synthetic-007", "result": "12 passed", "seconds": 14.0909375},
+    {"scope": "sampler retained hostile-link fixtures, synthetic-008", "result": "12 passed", "seconds": 13.7551649},
+    {"scope": "real-tree metadata sampler only", "result": "0.2802703 seconds measured; one second conservatively charged including launcher", "seconds": 1}
+  ],
+  "note": "Synthetic fixture CSVs only; no authentic trip rows read. First two tiny tests used pytest temporary storage; subsequent retained fixtures are inside pilot ownership. All 600 seconds reserved before tests; no refund."
+}

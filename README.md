@@ -1,377 +1,145 @@
-# Bike Share Demand Forecasting and Station Imbalance Prioritization
+# Bike Share Demand Forecasting
 
-Hourly departure and arrival forecasts for high-activity Citi Bike stations, with a station-level signal for identifying forecast imbalances.
+**24 months of Citi Bike activity, hourly forecasts and an evidence-led rebalancing study.**
 
-## Contents
+V2 processed **92.1 million trip records** and evaluated **24-hour forecasts**. The work is local research; no deployed service or operational rebalancing benefit is claimed.
 
-- [Overview](#overview)
-- [Key results](#key-results)
-- [Data](#data)
-- [Workflow](#workflow)
-- [Models and results](#models-and-results)
-- [What the results mean](#what-the-results-mean)
-- [Station-imbalance signal](#station-imbalance-signal)
-- [Error analysis](#error-analysis)
-- [Repository structure](#repository-structure)
-- [Local setup](#local-setup)
-- [Limitations](#limitations)
-- [Future work](#future-work)
-- [Related work](#related-work)
+## Problem
 
-## Overview
+On a busy morning, a rider picks up a bike near home and returns it near work. As similar journeys build up, some stations can run short of bikes while others fill up, leaving little room for the next return.
 
-Bike-share demand varies by station, hour, and day of week. A station can experience shortage pressure when predicted departures exceed predicted arrivals, or surplus pressure when predicted arrivals exceed predicted departures.
+The operator needs to decide where and when to move bikes before the next rush. A move that creates empty docks at one station can also leave too few bikes for pickups. Both sides of the problem matter.
 
-This project builds a reproducible forecasting workflow that:
+## Approach
 
-1. Loads official Citi Bike trip-history files into PostgreSQL.
-2. Aggregates trips into a complete station-hour demand table.
-3. Selects 20 high-activity stations using training-period data only.
-4. Creates past-only calendar, lag, and rolling-demand features.
-5. Compares Seasonal Naive, Poisson Regression, and Random Forest models on a chronological validation period.
-6. Retrains the selected model on training and validation data.
-7. Evaluates once on an untouched test period.
-8. Converts predicted net flow into an hourly station-imbalance priority signal.
+We use 24 months of Citi Bike trip history to understand hourly pickups and returns, then forecast the next 24 hours for the evaluated station cohort. Those forecasts provide the activity estimates for testing bike moves.
 
-The project does not estimate real-time inventory or produce truck-routing and dispatch decisions.
+Each simulated plan is compared with leaving bikes in place. We check pickup and return outcomes across every participating station, alongside capacity and conservation rules. The aim is to support better planning with measured evidence; an accurate forecast alone does not prove that a transfer helps.
 
-## Key results
+**Read next:** [Results](#completed-v2-results) · [Architecture](#architecture) · [Rebalancing findings](#rebalancing-what-the-experiment-actually-found) · [Evidence and contracts](#evidence-and-project-history) · [V1 study](#v1-preserved-postgresql-study) · [Verification](#verification-and-local-use)
 
-- Processed 13,939,717 Citi Bike trip rows and loaded 13,939,205 unique trips.
-- Built 43,680 station-hour observations across 20 high-activity stations.
-- Random Forest achieved final-test MAE of 5.55 departures and 5.25 arrivals per station-hour.
-- Final-test WAPE was 27.67% for departures and 27.29% for arrivals.
-- Generated 7,200 station-hour imbalance priorities across 360 test hours.
-- All 13 automated tests pass.
+## Completed V2 results
 
-## Data
-
-Source: [Citi Bike system data](https://citibikenyc.com/system-data)
-
-The analysis uses official New York City trip-history data for April, May, and June 2026.
-
-| Item | Value |
+| Measure | Result |
 |---|---:|
-| Source ZIP files | 3 |
-| Source CSV files | 15 |
-| Raw trip rows read | 13,939,717 |
-| Unique trips loaded | 13,939,205 |
-| Duplicate `ride_id` rows skipped | 512 |
-| Selected stations | 20 |
-| Analysis days | 91 |
-| Station-hour rows | 43,680 |
-| Zero-activity station-hours | 2,476 (5.67%) |
+| Source history | 24 months: October 2024–September 2026 |
+| Physical source-record occurrences | 92,085,994 |
+| Historical catalog | 2,674 recorded station IDs |
+| Training-selected forecasting cohort | 100 IDs |
+| Forecast panel | 3,504,000 station-hour-direction rows |
+| Forecast horizon | 24 hourly leads |
+| Evaluable held-out hourly predictions | 10,543,200 |
 
-Zero-demand hours are retained because they represent valid station behavior, not missing observations. Raw files remain excluded from Git. The final processed prediction output is versioned as a small, reviewable result artifact; other generated processed data remains excluded.
+Historical coverage and forecast coverage are separate: the catalog covers 2,674 recorded IDs; accepted forecasts cover the 100-ID cohort at supported origins. Physical source occurrences are not a claim of that many independently eligible unique rides. Pickup and return records count as separate directions in the panel.
 
-## Workflow
+### Forecast accuracy on the frozen test period
 
-```text
-Official Citi Bike ZIP files
-    -> chunked validation and PostgreSQL COPY ingestion
-    -> training-only top-station selection
-    -> complete station-hour aggregation
-    -> past-only feature engineering
-    -> chronological train/validation/test split
-    -> validation-only model comparison
-    -> final train + validation retraining
-    -> untouched test evaluation
-    -> station-imbalance prioritization
-    -> diagnostic error analysis
-```
-
-### Ingestion and aggregation
-
-The loader processes three explicitly named monthly ZIP files in April-to-June order. CSV data is streamed in 250,000-row chunks and copied through a temporary PostgreSQL staging table. Duplicate ride identifiers are skipped with `ON CONFLICT (ride_id) DO NOTHING`.
-
-Secondary indexes are removed during a full bulk load and restored afterward. Failure cleanup also attempts to restore them before propagating the original ingestion error.
-
-The SQL aggregation creates every selected station-hour combination, then fills missing departure and arrival counts with zero. Stations are selected using April and May activity only, preventing June demand from influencing station selection.
-
-### Features
-
-Separate departure and arrival models use:
-
-- `station_id`
-- hour of day
-- day of week
-- 1-hour lag
-- 24-hour lag
-- 168-hour lag
-- 24-hour rolling mean
-- 168-hour rolling mean
-
-Rolling means are shifted by one hour before calculation. The current target therefore cannot enter its own predictors. The first 168 hours for each station provide historical context and are removed from the ML-ready dataset.
-
-### Forecast interpretation
-
-Evaluation is rolling one-hour-ahead, not recursive multi-day forecasting. For each validation or test row, lag features may use earlier observed station demand because those observations would already be available when forecasting the next hour.
-
-Time periods remain fixed and chronological:
-
-| Split | Period | Rows |
-|---|---|---:|
-| Train | 2026-04-08 00:00 through 2026-05-31 23:00 | 25,920 |
-| Validation | 2026-06-01 00:00 through 2026-06-15 23:00 | 7,200 |
-| Test | 2026-06-16 00:00 through 2026-06-30 23:00 | 7,200 |
-
-No random train/test split is used.
-
-## Models and results
-
-Three models are compared on validation data:
-
-- Seasonal Naive: demand from the same station and hour one week earlier.
-- Poisson Regression: a count-oriented statistical benchmark.
-- Random Forest: a nonlinear model using station, calendar, lag, and rolling features.
-
-Lower values indicate better forecasts.
-
-### Validation results
-
-| Model | Target | MAE | RMSE | WAPE |
-|---|---|---:|---:|---:|
-| Seasonal Naive | Departures | 6.815 | 10.880 | 32.202% |
-| Seasonal Naive | Arrivals | 6.467 | 10.287 | 31.760% |
-| Poisson Regression | Departures | 8.284 | 23.866 | 39.139% |
-| Poisson Regression | Arrivals | 7.911 | 17.008 | 38.854% |
-| Random Forest | Departures | 5.664 | 8.867 | 26.763% |
-| Random Forest | Arrivals | 5.310 | 8.216 | 26.076% |
-
-Random Forest was selected using validation results only.
-
-![Validation WAPE by model](outputs/figures/model_comparison.png)
-
-### Final test results
-
-After model selection, Random Forest was retrained on 33,120 training and validation rows covering 2026-04-08 through 2026-06-15.
-
-| Target | MAE | RMSE | WAPE |
+| Target | Model MAE | Matched weekly-baseline MAE | Relative MAE reduction |
 |---|---:|---:|---:|
-| Departures | 5.552 | 8.317 | 27.671% |
-| Arrivals | 5.246 | 7.731 | 27.293% |
+| Pickups / departures | 5.2027 | 5.7437 | **9.4%** |
+| Returns / arrivals | 5.2274 | 5.6198 | **7.0%** |
 
-The test period was not used for model selection or hyperparameter changes.
+The comparison uses **5,271,600 matched cells per direction across 92 test dates**. Model selection used validation only. The frozen test was not used for retuning. All 24 leads are included; these are hourly prediction cells, not unique trip totals.
 
-![Actual and predicted departures](outputs/figures/actual_vs_predicted.png)
+Nominal 80% forecast intervals achieved empirical coverage of **79.892% for pickups** and **79.807% for returns**. These are measured marginal results, not a guaranteed joint network coverage level.
 
-This example uses the highest-activity station selected from the training period and the first 72 test hours. The fixed selection rule avoids choosing a station or time window based on favorable test results.
+The error reduction calculation is `100 × (baseline MAE − model MAE) / baseline MAE`, rounded to one decimal place. See the [detailed results](docs/results/V2_RESULTS.md) and [machine-readable receipt](docs/results/v2_results_receipt.json).
 
-## What the results mean
+## Architecture
 
-On validation data, Random Forest reduced WAPE by 16.9% for departures and 17.9% for arrivals relative to Seasonal Naive. Relative to Poisson Regression, the reductions were 31.6% and 32.9%.
+Five components connect the source records to the results visitors explore. Processing, storage and analysis run locally; presentation consumes versioned exports.
 
-On the final test period, average absolute error was 5.55 departures and 5.25 arrivals per station-hour. WAPE remained close to 27% for both targets, so the forecasts are useful but not exact. The remaining error can still matter at smaller stations and during busy periods.
+```mermaid
+flowchart LR
+    Source["Data source<br/>Monthly Citi Bike archives"]
+    subgraph Backend["Local analytical backend"]
+        Process["Data processing<br/>Python + DuckDB / SQL"]
+        Store[("Data storage<br/>Immutable Parquet + identity metadata")]
+        Analyze["Forecasting and simulation<br/>scikit-learn + constrained planning / replay"]
+    end
+    View["Presentation<br/>Versioned exports + local previews"]
 
-The forecasts are suitable for ranking stations that may need operational attention. They are not precise enough to support automatic truck dispatch or inventory decisions without live station data, capacity constraints, and routing information.
-
-## Station-imbalance signal
-
-Predicted station net flow is calculated as:
-
-```text
-predicted_net_flow = predicted_arrivals - predicted_departures
+    Source --> Process --> Store --> Analyze
+    Store -->|Historical activity| View
+    Analyze -->|Forecasts and evaluated scenarios| View
 ```
 
-Interpretation:
+Processing validates records and builds hourly activity. Parquet holds the canonical and derived data; pinned SQLite generations support identity lookup. Analysis produces 24-hour forecasts and tests transfers using reusable event caches and synthetic inventories. History, forecasts and simulation results remain separate in the exports.
 
-- Negative net flow: `DEFICIT_PRESSURE`
-- Positive net flow: `SURPLUS_PRESSURE`
-- Zero net flow: `BALANCED`
+Past-only features, chronological evaluation, explicit unavailable values and independent checks protect correctness. Authenticated checkpoints reuse completed work. V1 retains PostgreSQL; V2's finite static exports do not require an always-running database. Public delivery remains gated.
 
-`priority_score` is the absolute predicted net flow. Stations are ranked independently within each hour, with rank 1 representing the largest forecast imbalance.
+The [master plan](docs/BIKE_V2_MASTER_IMPLEMENTATION_PLAN.md) and [architecture contracts](docs/PHASE2_CONTRACT_AMENDMENTS.md) contain the full design; detailed evidence and ADRs are linked below.
 
-Example output for the five highest-priority stations in the final test hour (values rounded for display):
+## Rebalancing: what the experiment actually found
 
-| Station | Hour | Predicted departures | Predicted arrivals | Net flow | Pressure | Rank |
-|---|---|---:|---:|---:|---|---:|
-| 5905.12 | 2026-06-30 23:00 | 17.0 | 5.7 | -11.3 | Deficit | 1 |
-| 5980.10 | 2026-06-30 23:00 | 7.8 | 0.9 | -6.8 | Deficit | 2 |
-| 6492.08 | 2026-06-30 23:00 | 11.5 | 6.0 | -5.5 | Deficit | 3 |
-| 5763.03 | 2026-06-30 23:00 | 11.2 | 15.5 | 4.3 | Surplus | 4 |
-| 6331.01 | 2026-06-30 23:00 | 9.6 | 12.8 | 3.3 | Surplus | 5 |
+The final July development evaluation used **35 recorded IDs, 408 directed arcs and three synthetic stock configurations**. All three ordered-policy solves were OPTIMAL and selected **zero transfers**. Corresponding accepted NO_MOVE replays were independently verified and reused; no duplicate primary replay was needed.
 
-[View the complete prediction output](data/processed/rebalancing_predictions.csv) (7,200 station-hour rows with full-precision values).
+Under the four per-station forecast protections, 34 of 35 stations could retain only their original stock. Fleet conservation fixed the remaining station as well. Every station therefore matched NO_MOVE outcomes, and **0/3 cases demonstrated service improvement**.
 
-This output prioritizes operational attention. It is not an optimized dispatch recommendation because the project does not include live station inventory, dock capacity, vehicle capacity, routing constraints, or operating costs.
+This is a retained research finding: the tested conservative formulation prevented useful redistribution. It does not establish fewer unsuccessful pickups, fewer blocked returns, revenue gains or a live dispatch solution. July had already informed method development, so it is not independent effectiveness validation. Read the [complete development report](artifacts/v2/stage7/phase_d3_report.md), including its twelve-policy comparison and limitations.
 
-![Predicted station imbalance](outputs/figures/rebalancing_priorities.png)
+## Evidence and project history
 
-The figure shows the ten largest absolute predicted net flows at the final test hour. Its fixed timestamp and ranking rule avoid manual example selection.
+Documentation and compact factual history are retained alongside the implementation. Earlier failures and superseded decisions are historical evidence, not current acceptance or execution authority.
 
-## Error analysis
+| Evidence | What it supports |
+|---|---|
+| [V2 results summary](docs/results/V2_RESULTS.md) and [aggregate receipt](docs/results/v2_results_receipt.json) | Resume metrics, scope and evidence fingerprints |
+| [Stage 1 closure](artifacts/v2/ingest/stage1_closure_report.md) | Accepted monthly source collection and ingestion accounting |
+| [Stage 2 accepted closure](artifacts/v2/stage2/stage2_v3_closure.json) | 24 months, source occurrences, frozen cohort and panel reconciliation |
+| [Stage 3 report](artifacts/v2/stage3/full_stage_report.json) and [two-origin review](artifacts/v2/stage3/two_origin_review.md) | Feature/target alignment, chronological schedules and reviewed examples |
+| [Stage 4 completion report](artifacts/v2/stage4/completion_report.md) | Held-out forecasts, matched baseline errors, interval coverage and acceptance |
+| [Stage 5 completion](artifacts/v2/stage5/completion_report.md) | Event-cache reuse, inventory conservation and replay behavior |
+| [Stage 6 closure](artifacts/v2/stage6/batch3_report.md) and [analytical contract](artifacts/v2/stage6/stage7_analytical_contract.md) | Accepted finite scenario catalog, original optimization/replay results and interface boundaries |
+| [Historical export/local Explore closeout](artifacts/v2/stage7/explore_local_closeout.md) | All-ID history scope and local interface coverage |
+| [Temporal diagnosis](artifacts/v2/stage7/phase_d1b_temporal_diagnosis.md), [ordered-policy formulation](artifacts/v2/stage7/phase_d2_report.md) and [authentic evaluation](artifacts/v2/stage7/phase_d3_report.md) | Why the method changed, what was verified and the actual unchanged development outcomes |
+| [Master plan](docs/BIKE_V2_MASTER_IMPLEMENTATION_PLAN.md), [contract amendments](docs/PHASE2_CONTRACT_AMENDMENTS.md) and [research-target ADR](docs/adr/0011-snapshot-scoped-recorded-id-research-target.md) | Architecture, scientific contracts and approved target |
+| [Timestamp ADR](docs/adr/0006-provisional-new-york-timestamps.md), [snapshot-admission ADR](docs/adr/0008-stage0-source-snapshot-admission.md) and [storage ADR](docs/adr/0010-source-once-logical-collections.md) | Provisional time semantics, source completeness and immutable storage ownership |
+| [Project status](docs/PROJECT_STATUS.md), [handoff](docs/HANDOFF.md) and [verification history](docs/VERIFICATION_LOG.md) | Current checkpoint and preserved historical work |
 
-Final-test absolute errors are grouped by hour of day to show when forecasts are more or less accurate. This analysis is diagnostic only and was not used to retune the selected model.
+Full data, runtime databases, private manifests and executed-copy backups remain local. A hash identifies retained evidence; a compact public receipt alone does not make the excluded data independently reproducible. Do not activate historical grant-bound controllers without their required inputs and fresh bounded authorization.
 
-Both targets were hardest to predict at hour 17. Mean absolute error at that hour was 13.19 departures and 9.87 arrivals per station-hour, compared with overall test MAE of 5.55 and 5.25. This indicates that the evening demand peak remains a difficult period for the current model.
+## V1: preserved PostgreSQL study
 
-![Final test MAE by hour](outputs/figures/error_analysis.png)
+The original V1 analyzed April–June 2026 using PostgreSQL and a 20-station cohort:
 
-## Repository structure
+- 13,939,717 input rows; 13,939,205 unique trips loaded after removing 512 duplicate IDs.
+- 43,680 station-hour observations.
+- Random Forest reduced **validation WAPE by 16.9% for departures and 17.9% for arrivals** versus Seasonal Naive.
+- Separate final-test MAE: 5.552 departures and 5.246 arrivals per station-hour.
 
-```text
-bike-share-demand-forecasting/
-|-- data/
-|   |-- raw/                 # Local Citi Bike ZIP files; ignored by Git
-|   `-- processed/           # Versioned final prediction output
-|-- notebooks/
-|   `-- 01_eda.ipynb         # Raw-sample and station-hour EDA
-|-- outputs/
-|   `-- figures/             # Versioned final figures
-|-- scripts/
-|   |-- load_trips.py        # Chunked PostgreSQL ingestion
-|   |-- run_pipeline.py      # Training, evaluation, and prediction workflow
-|   `-- generate_figures.py  # Figure generation
-|-- sql/
-|   |-- schema.sql           # Raw trip schema and indexes
-|   `-- hourly_demand.sql    # Top-station and station-hour aggregation
-|-- src/
-|   |-- data.py              # Database connection and data loading
-|   |-- evaluate.py          # MAE, RMSE, and WAPE
-|   |-- features.py          # Past-only feature engineering
-|   |-- models.py            # Splits, baselines, and model pipelines
-|   `-- rebalancing.py       # Station-imbalance priorities
-|-- tests/                   # Focused unit tests
-|-- .env.example
-|-- requirements.txt
-`-- README.md
-```
+V1's validation WAPE and V2's held-out MAE belong to different experiments and populations. They are not directly comparable improvement claims. V1 code, SQL, figures and PostgreSQL functionality remain intact. The [complete original V1 write-up](docs/V1_REFERENCE.md) preserves its methods, charts, data definitions and setup instructions.
 
-## Local setup
+## Repository guide
 
-### Prerequisites
+| Path | Purpose |
+|---|---|
+| `src/`, `sql/` and legacy pipeline scripts | Original V1 implementation |
+| `src/v2/` | Snapshot ingestion, station-hour data, forecasting, modeling and operations |
+| `scripts/stage*.py` | Bounded execution, recovery and verification controllers |
+| `tests/` and `tests/v2/` | Unit, reference, contract and synthetic regression checks |
+| `docs/`, `docs/adr/` and historical plans | Architecture, scientific decisions and handoffs |
+| `artifacts/v2/` | Compact reports, receipts and documentary evidence |
+| `data/v2/` | Ignored local accepted datasets, caches, checkpoints and private execution records |
 
-- Python 3.14 or a compatible Python version supported by the pinned dependencies
-- PostgreSQL
-- `psql` for running the SQL files from a terminal
+## Verification and local use
 
-The verified local environment used Python 3.14.5.
+The public workflow separates **V1/admission unit tests** from **V2 syntax checks**. The selected legacy/admission command passed **24 tests** in the local publication review. V2 scientific acceptance is supported by the separate retained reports; the GitHub workflow does not currently claim to run the full V2 behavioral suite.
 
-### 1. Create and activate a virtual environment
-
-PowerShell:
+With the existing V1 dependencies installed, run the same bounded unit selection from the repository root:
 
 ```powershell
-python -m venv .venv
-.\.venv\Scripts\Activate.ps1
-python -m pip install --upgrade pip
-python -m pip install -r requirements.txt
+python -m pytest -q tests/test_evaluate.py tests/test_features.py tests/test_load_trips.py tests/test_models.py tests/test_rebalancing.py tests/test_stage0_audit.py
 ```
 
-### 2. Configure PostgreSQL
+The [historical Windows V2 lock](artifacts/v2/stage0/requirements-v2-windows-py313.lock.txt) records an environment; it is not a validated Linux setup recipe. Authentic V2 processing additionally requires the pinned local inputs and explicit resource limits. No download, full-history processing or model fitting is part of the syntax-only CI job.
 
-Create a PostgreSQL database named `bike_share` and a project role with permission to create and modify tables and indexes in that database.
+## Interpretation and data rights
 
-Copy `.env.example` to `.env`, then replace the placeholder password locally:
+- Targets are **snapshot-recorded completed-trip endpoints**, not observed attempted demand or verified historical physical-station identity.
+- Unavailable hours are not silently filled with zero. Source scope, correction vintage and provisional New York timestamp semantics remain explicit.
+- Rebalancing inventories and capacities are synthetic. Instantaneous transfers are not truck routes or measured operational effects.
+- The local interface and research exports are not presented as a deployed booking service or live inventory feed.
+- The MIT License applies to project-owned code. Source data and derived artifacts remain subject to the [Citi Bike Data Sharing Policy](https://citibikenyc.com/data-sharing-policy); code licensing does not relicense them. Raw source archives are not distributed, and artifact-specific public rights still require review.
 
-```powershell
-Copy-Item .env.example .env
-```
-
-`.env` is excluded from Git. Do not commit credentials.
-
-Create the raw trip schema:
-
-```powershell
-psql -h localhost -U portfolio_user -d bike_share -f sql/schema.sql
-```
-
-### 3. Download source data
-
-Place these files in `data/raw/`:
-
-```text
-202604-citibike-tripdata.zip
-202605-citibike-tripdata.zip
-202606-citibike-tripdata.zip
-```
-
-### 4. Load trips
-
-Run a rollback-only smoke test first:
-
-```powershell
-python -m scripts.load_trips --smoke-test
-```
-
-Run the complete one-time ingestion only when PostgreSQL and all three ZIP files are ready:
-
-```powershell
-python -m scripts.load_trips
-```
-
-The full load processes approximately 14 million rows and can take substantial time.
-
-### 5. Build station-hour demand
-
-```powershell
-psql -h localhost -U portfolio_user -d bike_share -f sql/hourly_demand.sql
-```
-
-This SQL file recreates `top_stations_train` and `station_hourly_demand` from the loaded trips.
-
-### 6. Run modeling pipeline
-
-```powershell
-python -m scripts.run_pipeline
-```
-
-Generated local outputs:
-
-- `outputs/model_metrics.csv`
-- `data/processed/rebalancing_predictions.csv`
-
-### 7. Generate figures
-
-```powershell
-python -m scripts.generate_figures
-```
-
-### 8. Run tests
-
-```powershell
-python -m compileall -q src scripts tests
-python -m pytest -v
-python -m pip check
-```
-
-## Exploratory analysis
-
-`notebooks/01_eda.ipynb` inspects a 100,000-row raw-data sample and the complete PostgreSQL station-hour table. Modeling remains in `scripts/run_pipeline.py` so training and evaluation can be rerun outside the notebook.
-
-## Limitations
-
-- Analysis covers three months and 20 high-activity stations.
-- Weather, events, holidays, and service disruptions are not modeled.
-- Station selection is fixed from the training period.
-- Forecasts are evaluated one hour ahead using earlier observed demand, not recursively over multiple days.
-- Error analysis uses the final test predictions only and does not alter model selection.
-- Imbalance direction does not represent actual station inventory or an optimized rebalancing route.
-
-## Future work
-
-A future V2 could extend the project with:
-
-- A longer demand history covering multiple seasons.
-- Weather, holiday, and event features available at forecast time.
-- Rolling-origin backtesting across several time periods.
-- Gradient-boosting and sequence-model benchmarks, including an RNN when sufficient historical depth is available.
-- Prediction intervals or probabilistic demand forecasts.
-- Station capacity and live inventory data.
-- Rebalancing optimization using vehicle capacity, routing constraints, and operating costs.
-
-These extensions would require a new validation design and a completely unseen final holdout period. The current test set would not be reused for model selection.
-
-## V2 admission status
-
-V2 admission work is tracked in [PROJECT_STATUS](docs/PROJECT_STATUS.md). Existing V1 results remain the historical baseline; Stage 0 evidence does not establish new forecasting or operational results.
-
-### Licensing boundary
-
-The MIT License applies to project-owned code. Citi Bike source data and source-derived artifacts remain subject to the [Citi Bike Data Sharing Policy](https://citibikenyc.com/data-sharing-policy); the code license does not relicense third-party data. Raw source archives are not distributed. Public V2 result packs require artifact-specific rights review before publication.
-
-## Related work
-
-Related work reviewed: [Variational Poisson RNN](https://github.com/DanieleGammelli/variational-poisson-rnn).
-
-This project does not implement or reproduce VP-RNN or MOVP-RNN. It uses an independent ingestion pipeline, feature-engineering process, classical forecasting models, chronological evaluation design, and station-imbalance prioritization signal.
+Data source: [Citi Bike system data](https://citibikenyc.com/system-data). Project-owned code license: [MIT](LICENSE).

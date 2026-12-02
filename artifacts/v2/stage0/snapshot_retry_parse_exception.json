@@ -1,0 +1,13 @@
+{
+  "accounting_authority": "parse_budget.json",
+  "ceiling": 5000000,
+  "diagnostic_status": "BLOCKED",
+  "prior_reserved_rows": 678001,
+  "reserved_rows": 1906001,
+  "runtime_authoritative_reserved_rows": 1905001,
+  "closure_extra_failed_candidate_rows": 1000,
+  "reconciliation_note": "Preserve the failed 1000-row pending reservation as charged debt although atomic replacement failed before decoding that batch. Runtime source results remain unchanged. See snapshot_retry_failed_reservation_candidate.json and final_verification_validation.json; no refund or further retry.",
+  "run_id": "snapshot_retry-20261020T154203",
+  "scope": "ADR-0008 single cached-April experiment",
+  "status": "CLOSED_NO_RETRY"
+}

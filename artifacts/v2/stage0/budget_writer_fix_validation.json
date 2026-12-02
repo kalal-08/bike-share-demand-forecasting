@@ -1,0 +1,182 @@
+{
+  "date": "2026-10-20",
+  "scope": "Synthetic-only Stage 0 budget-writer fix and bounded real-source proposal",
+  "task_result": "IMPLEMENTED_AND_SYNTHETICALLY_VERIFIED",
+  "stage0_decision": "BLOCKED",
+  "stage1_authorization": "NOT_GRANTED",
+  "branch": "stage/0-admission",
+  "head": "f8b86c7141642e7b3f51451bd76b1e5b291ab07b",
+  "authorization": "Owner requested autonomous routine implementation under the generated remaining-fixes prompt. Its explicit no-source-processing/no-budget-change boundaries were preserved.",
+  "production_contracts_unchanged": [
+    "KNOWN_ID_RECORDED_ENDPOINTS_V1",
+    "NY_WALL_PROVISIONAL_V1",
+    "OWNER_APPROVED_PROVISIONAL"
+  ],
+  "original_real_denial_cause": "NOT_VERIFIED; replacement denial is observed, external process/condition not established",
+  "correction": {
+    "same_candidate_replacement_backoff_seconds": 2,
+    "retry_windows_errors": [
+      5,
+      32,
+      33
+    ],
+    "exclusive_pending_evidence": true,
+    "flush_and_fsync_before_replace": true,
+    "expected_prior_state_check": true,
+    "stale_writer_can_rollback_debt": false,
+    "pending_evidence_automatically_overwritten": false,
+    "uncertain_commit_exact_readback": true,
+    "invalid_counts_and_zero_batch_rejected": true,
+    "emergency_report_best_effort_join_seconds": 0.05,
+    "watchdog_independent_of_report_completion": true,
+    "metadata_power_loss_durability": "NOT_INDEPENDENTLY_VERIFIED",
+    "coordination_scope": "Cooperating snapshot writers only; retain single-writer execution rule"
+  },
+  "tests": [
+    {
+      "command": ".venv-v2/Scripts/python.exe -B -m pytest tests/test_stage0_snapshot.py -k 'released_reader or synced_candidate or permanent_denial or stale_writer or interrupted_candidate' -q -p no:cacheprovider --tb=short",
+      "phase": "RED before writer correction",
+      "exit_code": 1,
+      "failed": 5,
+      "deselected": 26
+    },
+    {
+      "command": ".venv-v2/Scripts/python.exe -B -m pytest tests/test_stage0_snapshot.py -k 'released_reader or synced_candidate or permanent_denial or stale_writer or interrupted_candidate' -q -p no:cacheprovider --tb=short",
+      "phase": "GREEN initial correction",
+      "exit_code": 0,
+      "passed": 5,
+      "deselected": 26,
+      "seconds": 2.82
+    },
+    {
+      "command": ".venv-v2/Scripts/python.exe -B -m pytest tests/test_stage0_snapshot.py -k 'after_commit or sync_failure or malformed_reservation or zero_batch or watchdog_exits' -q -p no:cacheprovider --tb=short",
+      "phase": "RED additional guard cases",
+      "exit_code": 1,
+      "failed": 6,
+      "passed": 2,
+      "seconds": 4.89
+    },
+    {
+      "command": ".venv-v2/Scripts/python.exe -B -m pytest tests/test_stage0_snapshot.py -k stalled_emergency -q -p no:cacheprovider --tb=short",
+      "phase": "RED independent-review regression",
+      "exit_code": 1,
+      "failed": 1,
+      "deselected": 41,
+      "reason": "Emergency report I/O blocked watchdog exit; subprocess timed out"
+    },
+    {
+      "command": ".venv-v2/Scripts/python.exe -B -m pytest tests/test_stage0_snapshot.py tests/test_stage0_followup.py tests/test_stage0_audit.py -q -p no:cacheprovider --tb=short",
+      "phase": "FINAL",
+      "exit_code": 0,
+      "passed": 94,
+      "seconds": 8.14
+    },
+    {
+      "command": ".venv/Scripts/python.exe -B -m pytest -q -p no:cacheprovider --tb=short",
+      "phase": "FINAL",
+      "exit_code": 0,
+      "passed": 107,
+      "seconds": 12
+    }
+  ],
+  "new_parameterized_cases": 16,
+  "actual_windows_reader_release_seconds": [
+    0.05,
+    0.15,
+    0.35
+  ],
+  "independent_review": {
+    "critical": 0,
+    "important": 1,
+    "important_issue": "Watchdog depended on synchronous emergency evidence I/O",
+    "resolution": "Fixed with bounded daemon-writer join and unconditional exit; RED subprocess regression then final green suites",
+    "remaining_blocking_findings": 0,
+    "reviewer_reran_tests": false,
+    "post_fix_second_review_performed": false,
+    "unrelated_dirty_tree_reviewed": false
+  },
+  "budgets": {
+    "general_limit": 500000,
+    "check_specific_ceiling": 5000000,
+    "reserved_rows": 1906001,
+    "remaining_rows": 3093999,
+    "past_source_processing_seconds": 529.048914300045,
+    "remaining_shared_processing_seconds": 1270.951085699955,
+    "changed": false,
+    "source_exception_status": "CLOSED_NO_RETRY"
+  },
+  "real_source_proposal": {
+    "status": "PROPOSAL_ONLY_NOT_AUTHORIZED_NOT_EXECUTED",
+    "source": "Existing pinned April ZIP, four members, same fixed station/origins",
+    "estimated_full_archive_rows": 3853695,
+    "estimate_not_verified_count": true,
+    "estimate_method": "Total uncompressed bytes divided by verified first-member bytes per row",
+    "estimated_full_scan_seconds_at_old_prefix_rate": 1440.8844429142525,
+    "new_fsync_overhead_not_benchmarked": true,
+    "existing_budget_feasibility": "NOT_ESTABLISHED; estimates exceed remaining row/time allowances",
+    "partial_ledger_resume": "NOT_IMPLEMENTED_OR_VERIFIED",
+    "proposed_cumulative_row_ceiling": 6000000,
+    "proposed_cumulative_processing_minutes": 40,
+    "proposed_new_run_minutes": 30,
+    "proposed_rss_gib": 2,
+    "proposed_cumulative_disk_gib": 2,
+    "proposed_free_disk_gib": 10,
+    "active_limits_unchanged": true,
+    "proposal_guarantees_completion": false
+  },
+  "remaining_admission_conditions": [
+    "Complete source-snapshot EOF/integrity/reconciliation and positive all-lead/both-direction baseline",
+    "Authentic historical station validity for full PASS",
+    "Contributing-source/calendar coverage for full PASS",
+    "Positive production-target baseline for full PASS",
+    "Explicit remaining contract decisions"
+  ],
+  "evidence_reused": "final_metadata_review.md and immutable source/manifest reports; no repeated broad research",
+  "real_source_rows_read": 0,
+  "archive_download_bytes": 0,
+  "models_trained": 0,
+  "postgresql_writes": 0,
+  "dependency_changes": false,
+  "security_setting_changes": false,
+  "git_mutations": false,
+  "stage1_started": false,
+  "runner_sha256": "8c4c1f2f5d3e8c9a0ce9f7e04c76818e07ece6b7a66cd3db1f3a7751409a2983",
+  "test_sha256": "410e26edcce3280fb31979ce4310aadd2bdc4f17c3a44288b618b0fe5d1514bb",
+  "date_timezone": "UTC",
+  "final_check_utc": "2026-10-20T18:31:10Z",
+  "local_final_check_date": "2026-10-21",
+  "validation": {
+    "status": "PASS",
+    "scope": {
+      "modified": [
+        "docs/HANDOFF.md",
+        "docs/BIKE_V2_MASTER_IMPLEMENTATION_PLAN.md",
+        "docs/PROJECT_STATUS.md",
+        "docs/VERIFICATION_LOG.md",
+        "artifacts/v2/stage0/stage0_verdict.json",
+        "tests/test_stage0_snapshot.py",
+        "docs/PHASE2_CONTRACT_AMENDMENTS.md",
+        "scripts/stage0_snapshot.py"
+      ],
+      "created": [
+        "artifacts/v2/stage0/budget_writer_fix_validation.json",
+        "artifacts/v2/stage0/budget_writer_fix_review.md"
+      ],
+      "removed": [],
+      "unchanged": 106
+    },
+    "checkpoint_files": 114,
+    "budget_file_unchanged": true,
+    "source_byte_budget_unchanged": true,
+    "prior_source_reports_and_metadata_unchanged": true,
+    "v1_protected_files_unchanged": true,
+    "original_stage0_helpers_unchanged": true,
+    "dependencies_and_ci_unchanged": true,
+    "git_diff_check_exit_code": 0,
+    "pending_files": 0,
+    "python_processes": 0,
+    "staged_files": 0,
+    "branch_unchanged": true,
+    "head_unchanged": true
+  }
+}

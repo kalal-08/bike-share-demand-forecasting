@@ -1,0 +1,26 @@
+{
+  "scope": "two bounded Wayback availability metadata requests; no station payload retrieval",
+  "requests": [
+    {
+      "requested_metadata_url": "https://archive.org/wayback/available?url=https%3A%2F%2Fgbfs.citibikenyc.com%2Fgbfs%2Fen%2Fstation_information.json&timestamp=20260415040000",
+      "source_url": "https://gbfs.citibikenyc.com/gbfs/en/station_information.json",
+      "requested_capture_timestamp": "20260415040000",
+      "station_payload_fetched": false,
+      "status": "NOT_VERIFIED",
+      "failure_type": "HTTPError",
+      "failure_reason": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "requested_metadata_url": "https://archive.org/wayback/available?url=https%3A%2F%2Fgbfs.citibikenyc.com%2Fgbfs%2Fen%2Fstation_information.json&timestamp=20260501030000",
+      "source_url": "https://gbfs.citibikenyc.com/gbfs/en/station_information.json",
+      "requested_capture_timestamp": "20260501030000",
+      "station_payload_fetched": false,
+      "status": "NOT_VERIFIED",
+      "failure_type": "HTTPError",
+      "failure_reason": "HTTP Error 429: Too Many Requests"
+    }
+  ],
+  "runtime_seconds": 2.293606799968984,
+  "admissible_mapping_established": false,
+  "calendar_window_completeness_established": false
+}

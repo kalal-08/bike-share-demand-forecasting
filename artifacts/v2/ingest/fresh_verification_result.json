@@ -1,0 +1,187 @@
+{
+  "accounting": {
+    "accepted_manifest_sha256": "ce1429ddac38c9506e580fa8b0adbf464623d2ed7432518e59cc6ef55f5d5cb5",
+    "additional_reserved_rows": 3864000,
+    "cache_reuse_verified": true,
+    "candidate_manifest_sha256": "ce1429ddac38c9506e580fa8b0adbf464623d2ed7432518e59cc6ef55f5d5cb5",
+    "data_snapshot_hash": "8ee2944109fd661e16caac1702a4d7c627281ae6a77496a9c2df949b05202de8",
+    "elapsed_seconds": 2877.2418560999213,
+    "interrupted_processing_upper_bound_seconds": 3600,
+    "limits": {
+      "batch_size": 1000,
+      "max_disk": 4294967296,
+      "max_member_bytes": 1073741824,
+      "max_ratio": 100,
+      "max_rows": 7728000,
+      "max_rss": 2147483648,
+      "max_seconds": 3600,
+      "max_uncompressed_bytes": 2147483648,
+      "min_available_runtime": 536870912,
+      "min_available_start": 1073741824,
+      "min_free": 10737418240
+    },
+    "members": [
+      {
+        "bytes": 188712300,
+        "crc_status": "PASS",
+        "eof": true,
+        "member": "202604-citibike-tripdata-part1.csv",
+        "parsed_rows": 965093,
+        "sha256": "4708425c8614ffc956e18e99fe888f4408ef00fe1431c133f0b6f96eceda83d6"
+      },
+      {
+        "bytes": 188279572,
+        "crc_status": "PASS",
+        "eof": true,
+        "member": "202604-citibike-tripdata-part2.csv",
+        "parsed_rows": 965093,
+        "sha256": "28850681a43eabf1ab54c3c81c2c9c920217d98f82e946cefaf9de601c4559c1"
+      },
+      {
+        "bytes": 187986980,
+        "crc_status": "PASS",
+        "eof": true,
+        "member": "202604-citibike-tripdata-part3.csv",
+        "parsed_rows": 965093,
+        "sha256": "b9c4f16179497ae3a998b22c0e2d8bbfd997bdba02831bcd429ffc3e2b8a0024"
+      },
+      {
+        "bytes": 188564748,
+        "crc_status": "PASS",
+        "eof": true,
+        "member": "202604-citibike-tripdata-part4.csv",
+        "parsed_rows": 965092,
+        "sha256": "50aeff55d9d690f467831956c6b55fa203149e5b7b98fceba6a80a09fa357879"
+      }
+    ],
+    "reserved_rows": 7728000,
+    "source_csv_rows_parsed": 3860371,
+    "status": "COMPLETE"
+  },
+  "additional_reserved_rows": 3864000,
+  "cache_reuse": {
+    "arrow_canonical_rows": 3860371,
+    "cache_hit": true,
+    "cache_scope": "VERIFIED_UNPUBLISHED_SNAPSHOT",
+    "canonical_rows": 3860371,
+    "files_verified": 4,
+    "independent_timestamp_samples": 5,
+    "parsed_rows": 3860371,
+    "quality_rows": 7720742,
+    "quarantine_rows": 0,
+    "source_rows_parsed_this_operation": 0,
+    "status": "PASS"
+  },
+  "canonical_rows": 3860371,
+  "conflicting_ride_ids": 0,
+  "endpoint_by_row_outcome": [
+    {
+      "direction": "arrivals",
+      "endpoints": 3860371,
+      "raw_candidates": 3849873,
+      "row_outcome": "CANONICAL"
+    },
+    {
+      "direction": "departures",
+      "endpoints": 3860371,
+      "raw_candidates": 3858432,
+      "row_outcome": "CANONICAL"
+    }
+  ],
+  "endpoint_denominator": "all parsed occurrences including quarantines and duplicates",
+  "endpoint_summary": [
+    {
+      "denominator": 3860371,
+      "direction": "arrivals",
+      "endpoints": 3849873,
+      "identity_status": "HISTORICAL_VALIDITY_UNVERIFIED",
+      "rate": 0.9972805722558791
+    },
+    {
+      "denominator": 3860371,
+      "direction": "arrivals",
+      "endpoints": 10498,
+      "identity_status": "MISSING_STATION_ID",
+      "rate": 0.0027194277441209666
+    },
+    {
+      "denominator": 3860371,
+      "direction": "departures",
+      "endpoints": 3858432,
+      "identity_status": "HISTORICAL_VALIDITY_UNVERIFIED",
+      "rate": 0.9994977166702371
+    },
+    {
+      "denominator": 3860371,
+      "direction": "departures",
+      "endpoints": 1939,
+      "identity_status": "MISSING_STATION_ID",
+      "rate": 0.0005022833297628648
+    }
+  ],
+  "logical_content_sha256": "2a4c531a1a9bdf9e1cd731c499332a1570309d95e1ae206b0eb45ea974eac0e3",
+  "manifest_sha256": "ce1429ddac38c9506e580fa8b0adbf464623d2ed7432518e59cc6ef55f5d5cb5",
+  "members": [
+    {
+      "bytes": 188712300,
+      "crc_status": "PASS",
+      "eof": true,
+      "member": "202604-citibike-tripdata-part1.csv",
+      "parsed_rows": 965093,
+      "sha256": "4708425c8614ffc956e18e99fe888f4408ef00fe1431c133f0b6f96eceda83d6"
+    },
+    {
+      "bytes": 188279572,
+      "crc_status": "PASS",
+      "eof": true,
+      "member": "202604-citibike-tripdata-part2.csv",
+      "parsed_rows": 965093,
+      "sha256": "28850681a43eabf1ab54c3c81c2c9c920217d98f82e946cefaf9de601c4559c1"
+    },
+    {
+      "bytes": 187986980,
+      "crc_status": "PASS",
+      "eof": true,
+      "member": "202604-citibike-tripdata-part3.csv",
+      "parsed_rows": 965093,
+      "sha256": "b9c4f16179497ae3a998b22c0e2d8bbfd997bdba02831bcd429ffc3e2b8a0024"
+    },
+    {
+      "bytes": 188564748,
+      "crc_status": "PASS",
+      "eof": true,
+      "member": "202604-citibike-tripdata-part4.csv",
+      "parsed_rows": 965092,
+      "sha256": "50aeff55d9d690f467831956c6b55fa203149e5b7b98fceba6a80a09fa357879"
+    }
+  ],
+  "parsed_rows": 3860371,
+  "prior_receipts_unchanged": true,
+  "quality_rows": 7720742,
+  "reserved_rows": 7728000,
+  "resources": {
+    "minimum_available_ram_bytes": 10332790784,
+    "minimum_free_disk_bytes": 129840607232,
+    "peak_additional_disk_bytes": 3123204864,
+    "peak_rss_bytes": 1951174656,
+    "rss_includes_processing_children": true,
+    "runtime_seconds": 863.5460578999482
+  },
+  "row_outcomes": {
+    "CANONICAL": 3860371
+  },
+  "source_csv_rows_parsed": 3860371,
+  "status": "FRESH_SOURCE_INITIAL_BATCH_PASS",
+  "timestamp_summary": [
+    {
+      "direction": "arrivals",
+      "endpoints": 3860371,
+      "time_status": "UNAMBIGUOUS"
+    },
+    {
+      "direction": "departures",
+      "endpoints": 3860371,
+      "time_status": "UNAMBIGUOUS"
+    }
+  ]
+}

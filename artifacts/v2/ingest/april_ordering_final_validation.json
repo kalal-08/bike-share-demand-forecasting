@@ -1,0 +1,260 @@
+{
+  "date": "2026-10-23",
+  "task_status": "COMPLETED_APRIL_ONLY",
+  "pilot_status": "PASS_SOURCE_SNAPSHOT_ONLY",
+  "full_stage1_pass": false,
+  "stage2_started": false,
+  "final_checks": {
+    "acceptance_accounting_consistency": "PASS",
+    "current_verdict": "APRIL_SOURCE_ONCE_PILOT_PASS_NOT_FULL_STAGE1",
+    "final_validation_seconds": 2.0366546,
+    "diff_check_exit": 0,
+    "retained_stage1_bytes": 17365505948,
+    "shared_pilot_retained_bytes": 1137376910,
+    "cumulative_additional_bytes": 14241970388,
+    "private_paths_git_ignored": [
+      "data/v2/stage1/source_once_april_pilot_2/identity.sqlite",
+      "data/v2/stage1/source_once_april_pilot_2/budget.json",
+      "data/v2/stage1/source_once_april_pilot_1/identity.sqlite"
+    ],
+    "workers": [],
+    "lock": false,
+    "branch": "stage/0-admission",
+    "head": "f8b86c7141642e7b3f51451bd76b1e5b291ab07b",
+    "staged": null,
+    "csv_rows": 0,
+    "downloads": 0,
+    "new_reservations": 0
+  },
+  "preservation": {
+    "validation_seconds": 1.9222889,
+    "original_file_metadata_count": 399,
+    "original_metadata_mismatches": [],
+    "failed_pin_mismatches": [],
+    "failed_metadata_mismatches": [],
+    "frozen_code_mismatches": [],
+    "phase_pin_mismatches": [],
+    "manifest_sha256": "1822faed5065670829026e6ee1aa99dcc92eb626bb486544778611982c1c4e06",
+    "total_stage1_bytes": 17365505779,
+    "shared_owned_bytes": 1137376741,
+    "cumulative_additional_bytes": 14241970219,
+    "free_disk_bytes": 121076240384,
+    "workers": [],
+    "root_lock": false,
+    "branch": "stage/0-admission",
+    "head": "f8b86c7141642e7b3f51451bd76b1e5b291ab07b",
+    "staged": null,
+    "may_snapshot_rows": 8555249,
+    "june_snapshot_rows": 13939717,
+    "may_members": [
+      {
+        "member": "202604-citibike-tripdata-part1.csv",
+        "parsed_rows": 965093,
+        "source_month": null
+      },
+      {
+        "member": "202604-citibike-tripdata-part2.csv",
+        "parsed_rows": 965093,
+        "source_month": null
+      },
+      {
+        "member": "202604-citibike-tripdata-part3.csv",
+        "parsed_rows": 965093,
+        "source_month": null
+      },
+      {
+        "member": "202604-citibike-tripdata-part4.csv",
+        "parsed_rows": 965092,
+        "source_month": null
+      },
+      {
+        "member": "202605-citibike-tripdata_3.csv",
+        "parsed_rows": 1000000,
+        "source_month": null
+      },
+      {
+        "member": "202605-citibike-tripdata_2.csv",
+        "parsed_rows": 1000000,
+        "source_month": null
+      },
+      {
+        "member": "202605-citibike-tripdata_1.csv",
+        "parsed_rows": 1000000,
+        "source_month": null
+      },
+      {
+        "member": "202605-citibike-tripdata_5.csv",
+        "parsed_rows": 694878,
+        "source_month": null
+      },
+      {
+        "member": "202605-citibike-tripdata_4.csv",
+        "parsed_rows": 1000000,
+        "source_month": null
+      }
+    ],
+    "june_members": [
+      {
+        "member": "202604-citibike-tripdata-part1.csv",
+        "parsed_rows": 965093,
+        "source_month": null
+      },
+      {
+        "member": "202604-citibike-tripdata-part2.csv",
+        "parsed_rows": 965093,
+        "source_month": null
+      },
+      {
+        "member": "202604-citibike-tripdata-part3.csv",
+        "parsed_rows": 965093,
+        "source_month": null
+      },
+      {
+        "member": "202604-citibike-tripdata-part4.csv",
+        "parsed_rows": 965092,
+        "source_month": null
+      },
+      {
+        "member": "202605-citibike-tripdata_3.csv",
+        "parsed_rows": 1000000,
+        "source_month": null
+      },
+      {
+        "member": "202605-citibike-tripdata_2.csv",
+        "parsed_rows": 1000000,
+        "source_month": null
+      },
+      {
+        "member": "202605-citibike-tripdata_1.csv",
+        "parsed_rows": 1000000,
+        "source_month": null
+      },
+      {
+        "member": "202605-citibike-tripdata_5.csv",
+        "parsed_rows": 694878,
+        "source_month": null
+      },
+      {
+        "member": "202605-citibike-tripdata_4.csv",
+        "parsed_rows": 1000000,
+        "source_month": null
+      },
+      {
+        "member": "202606-citibike-tripdata_6.csv",
+        "parsed_rows": 384468,
+        "source_month": null
+      },
+      {
+        "member": "202606-citibike-tripdata_5.csv",
+        "parsed_rows": 1000000,
+        "source_month": null
+      },
+      {
+        "member": "202606-citibike-tripdata_4.csv",
+        "parsed_rows": 1000000,
+        "source_month": null
+      },
+      {
+        "member": "202606-citibike-tripdata_1.csv",
+        "parsed_rows": 1000000,
+        "source_month": null
+      },
+      {
+        "member": "202606-citibike-tripdata_3.csv",
+        "parsed_rows": 1000000,
+        "source_month": null
+      },
+      {
+        "member": "202606-citibike-tripdata_2.csv",
+        "parsed_rows": 1000000,
+        "source_month": null
+      }
+    ]
+  },
+  "accounting": {
+    "prior_closed_stage1_seconds": 22173.271680399776,
+    "inherited_authentic_seconds": 198.38716160005424,
+    "authentic_attempt_closure_seconds": 6024.356462600059,
+    "post_acceptance_reserved_seconds_without_refund": 20,
+    "synthetic_reserved_seconds_without_refund": 600,
+    "synthetic_observed_conservative_seconds": 465.4419126999924,
+    "synthetic_runtime_reconciliation": "For each continuation test run use max(command interval, monitored guard lifetime), including pre-launch receipt I/O. This increases actual synthetic accounting without charging the already reserved 600 seconds twice.",
+    "total_pilot_charge_seconds": 6644.356462600059,
+    "total_stage1_charge_seconds": 28817.628142999834,
+    "total_execution_ceiling_seconds": 7200,
+    "unused_seconds_not_another_batch_grant": 555.6435373999411,
+    "refunds": 0
+  },
+  "tests": {
+    "v2": {
+      "passed": 157,
+      "pytest_seconds": 154.03,
+      "environment": ".venv-v2"
+    },
+    "original_and_stage0": {
+      "passed": 113,
+      "pytest_seconds": 27.86,
+      "environment": ".venv"
+    },
+    "initial_red": {
+      "failed_as_expected": 9
+    },
+    "focused_green": {
+      "passed": 39,
+      "warnings": "Five deprecated Arrow API warnings addressed before full suite"
+    },
+    "current_synthetic_seconds_reconciled": 465.4419126999924,
+    "continuation_peak_rss_bytes": 568934400,
+    "previous_scope_peak_rss": "NOT_VERIFIED"
+  },
+  "code_files_changed": [
+    "src/v2/data/collections.py",
+    "src/v2/data/april_pilot.py"
+  ],
+  "test_files_changed": [
+    "tests/v2/test_logical_ordering.py",
+    "tests/v2/test_april_pilot.py"
+  ],
+  "documentation_files_changed": [
+    "docs/BIKE_V2_MASTER_IMPLEMENTATION_PLAN.md",
+    "docs/adr/0010-source-once-logical-collections.md",
+    "docs/STAGE1_INGESTION.md",
+    "docs/PROJECT_STATUS.md",
+    "docs/HANDOFF.md",
+    "docs/VERIFICATION_LOG.md"
+  ],
+  "evidence_files_created": [
+    "artifacts/v2/ingest/april_ordering_authorization.json",
+    "artifacts/v2/ingest/april_ordering_frozen.json",
+    "artifacts/v2/ingest/april_ordering_result.json",
+    "artifacts/v2/ingest/april_ordering_closure.json",
+    "artifacts/v2/ingest/april_ordering_execution.md",
+    "artifacts/v2/ingest/april_ordering_followon_proposal.md",
+    "artifacts/v2/ingest/april_ordering_final_validation.json"
+  ],
+  "evidence_files_updated": [
+    "artifacts/v2/ingest/stage1_verdict.json",
+    "artifacts/v2/ingest/remaining21_execution_plan.md",
+    "artifacts/v2/ingest/source_once_followon_proposal.md"
+  ],
+  "private_paths_created_or_updated": [
+    "data/v2/implementation/april-ordering-20261023/",
+    "data/v2/stage1/source_once_april_pilot_2/"
+  ],
+  "preserved_old_namespace": "data/v2/stage1/source_once_april_pilot_1/",
+  "files_deleted": [],
+  "git_mutations": 0,
+  "dependencies_changed": false,
+  "postgresql_writes": 0,
+  "cleanup": false,
+  "no_other_month_execution": true,
+  "unrelated_findings_not_touched": [
+    "Existing Git CRLF warnings for Stage0 month_inventory.csv, source_schema_matrix.csv and zip_member_manifest.jsonl; no conversion performed."
+  ],
+  "risks": [
+    "Historical station validity/calendar completeness/production-target admission remain unverified.",
+    "May/June all-occurrence inputs and parent-chain scale require separate preflight and authority.",
+    "Follow-on 4h/6h budgets are modeled estimates, not verified capacity.",
+    "No 21-month acquisition or later-stage authorization."
+  ]
+}

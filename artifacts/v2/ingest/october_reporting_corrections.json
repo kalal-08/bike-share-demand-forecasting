@@ -1,0 +1,25 @@
+{
+  "status": "REPORTING_CORRECTION_ONLY_NO_NEW_EXECUTION",
+  "date": "2026-10-25",
+  "supersedes_interpretation_of": "october_pilot_validation.json",
+  "original_validation_sha256": "9609eb445492e7f0b295ac3be043f2e7969d6cd20dfd04df9810654a7e44a955",
+  "evidence_directory": "data/v2/stage1/october_202410_1",
+  "archive_transfer_attempt_receipts": 2,
+  "successful_complete_archives": 1,
+  "authenticated_resume_offset_bytes": 882900992,
+  "archive_request_reservations_charged": 2,
+  "metadata_requests": 2,
+  "downloaded_payload_observed_bytes": 1006668450,
+  "downloaded_payload_reserved_bytes": 1007717026,
+  "sampled_peak_total_stage1_logical_bytes": 21504489292,
+  "sampled_peak_new_pilot_owned_data_bytes_all_locations": 2851147099,
+  "conservative_companion_code_document_bytes": 579143,
+  "peak_owned_data_plus_conservative_companion_bytes": 2851726242,
+  "interpretation": {
+    "archive_http_requests": "The original value of two is correct: the first transfer timed out at offset 882900992 and the second resumed that authenticated prefix. Two attempt receipts and transfer-failure-1.json are retained. The earlier audit's single-attempt interpretation was incorrect; one complete archive was acquired through two HTTP attempts.",
+    "peak_additional_disk_bytes": "The legacy field equals total retained Stage 1 logical bytes, not incremental October-owned bytes. Use the explicitly scoped fields in this addendum.",
+    "download_accounting": "Observed application payload and durable reservations differ. Neither unused reservations nor earlier charges are refunded.",
+    "telemetry": "Logical file lengths and sampled resources are not exact physical NTFS allocation or continuous peak measurements. Companion bytes are a conservative closeout measurement."
+  },
+  "preservation": "Original validation, completion audit, result, budgets, manifests and executed code remain unchanged. This addendum changes reporting only, not admission or authorization."
+}

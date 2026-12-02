@@ -1,0 +1,17 @@
+{
+  "additional_needed": 110400,
+  "continuation_command": ".venv-v2/Scripts/python.exe -B -m scripts.stage6_july",
+  "corrected_reader_sha256": "09b5ca929d24db63c9e1591c848d4a23c02be3b53b6c4eef960d04448c7aa5fd",
+  "corrected_worker_sha256": "743778c8524aa09bb1bae98fa7a14f72ac380c47d9c1baa5fa94f92ca1e7c2bd",
+  "forecast_rows_charged": 115200,
+  "forecast_rows_remaining": 4800,
+  "policy_replays": 0,
+  "remaining_original_clock_seconds": 2646.3547332286835,
+  "requires_explicit_row_amendment_before_launch": true,
+  "row_group_rows": 115200,
+  "same_forecast_object": "test_20260715T04.parquet",
+  "solver_calls": 0,
+  "source_rows": 0,
+  "status": "REPAIR_READY_NO_RETRY_EXECUTED",
+  "tests": "7 passed in2.42s"
+}

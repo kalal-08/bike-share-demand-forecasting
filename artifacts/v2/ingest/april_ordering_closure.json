@@ -1,0 +1,285 @@
+{
+  "date": "2026-10-23",
+  "status": "APRIL_SOURCE_ONCE_PILOT_PASS",
+  "scope": "APRIL_ONLY_BOUNDED_LOGICAL_ORDER_REBUILD_V1",
+  "stage0": "CONDITIONAL_PASS",
+  "stage1": "IN_PROGRESS",
+  "full_stage1_pass": false,
+  "stage2_started": false,
+  "accepted": {
+    "bytes": 2263,
+    "path": "C:\\Users\\BIT\\Documents\\Repo\\bike-share-project\\bike-share-demand-forecasting\\data\\v2\\stage1\\source_once_april_pilot_2\\accepted\\manifest.json",
+    "sha256": "1822faed5065670829026e6ee1aa99dcc92eb626bb486544778611982c1c4e06"
+  },
+  "equivalence": {
+    "canonical": 3860371,
+    "logical_content_sha256": "2a4c531a1a9bdf9e1cd731c499332a1570309d95e1ae206b0eb45ea974eac0e3",
+    "missing_station_assignments": {
+      "arrivals": 10498,
+      "departures": 1939
+    },
+    "occurrences": 3860371,
+    "quality": 7720742,
+    "quarantine": 0,
+    "ranges": 236,
+    "status": "PASS"
+  },
+  "reader": {
+    "mode": "ROW_GROUP_RANGES",
+    "first": 1,
+    "rows": 3860371,
+    "max_group_rows": 100000,
+    "max_group_uncompressed_bytes": 268435456,
+    "window_rows": 65536
+  },
+  "reader_groups": 59,
+  "independent_identity_rows": 3860371,
+  "downloads": 0,
+  "source_csv_rows_parsed": 0,
+  "new_row_reservations": 0,
+  "cumulative_row_reservations": 22516000,
+  "real_parquet_object_copies": 0,
+  "builds_this_scope": 1,
+  "failed_initial_build_retained": true,
+  "authentic_new_run_seconds": 5825.9692972999765,
+  "accounting": {
+    "prior_closed_stage1_seconds": 22173.271680399776,
+    "inherited_authentic_seconds": 198.38716160005424,
+    "authentic_attempt_closure_seconds": 6024.356462600059,
+    "post_acceptance_reserved_seconds_without_refund": 20,
+    "synthetic_reserved_seconds_without_refund": 600,
+    "synthetic_observed_conservative_seconds": 465.4419126999924,
+    "synthetic_runtime_reconciliation": "For each continuation test run use max(command interval, monitored guard lifetime), including pre-launch receipt I/O. This increases actual synthetic accounting without charging the already reserved 600 seconds twice.",
+    "total_pilot_charge_seconds": 6644.356462600059,
+    "total_stage1_charge_seconds": 28817.628142999834,
+    "total_execution_ceiling_seconds": 7200,
+    "unused_seconds_not_another_batch_grant": 555.6435373999411,
+    "refunds": 0
+  },
+  "phase_timings": [
+    {
+      "operation": "legacy_bridge",
+      "seconds": 16.33825610007625,
+      "started_monotonic": 786713.3971795,
+      "status": "PASS"
+    },
+    {
+      "operation": "validated_logical_reader",
+      "seconds": 30.49029469990637,
+      "started_monotonic": 786729.7534001,
+      "status": "PASS"
+    },
+    {
+      "operation": "identity_generation_and_independent_verification",
+      "seconds": 3706.2950000999263,
+      "started_monotonic": 786760.2544522,
+      "status": "PASS"
+    },
+    {
+      "operation": "exact_equivalence",
+      "seconds": 2020.0114833000116,
+      "started_monotonic": 790466.5688297,
+      "status": "PASS"
+    },
+    {
+      "operation": "candidate_cache_authentication",
+      "seconds": 14.913203099975362,
+      "started_monotonic": 792486.5908064,
+      "status": "PASS"
+    },
+    {
+      "operation": "original_output_preservation",
+      "seconds": 12.503889600047842,
+      "started_monotonic": 792501.5172562,
+      "status": "PASS"
+    },
+    {
+      "operation": "public_cache_hit_zero_reparse",
+      "seconds": 22.51526329992339,
+      "started_monotonic": 792514.0435945,
+      "status": "PASS"
+    }
+  ],
+  "resources": {
+    "minimum_available_ram_bytes": 7779500032,
+    "minimum_free_disk_bytes": 121036091392,
+    "peak_additional_disk_bytes": 17386495113,
+    "peak_rss_bytes": 965898240,
+    "rss_includes_processing_children": true,
+    "runtime_seconds": 5825.9692972999765,
+    "sampled_peak_owned_bytes": 1158365353,
+    "sampled_peak_temporary_bytes": 22652610,
+    "sampled_peak_total_stage1_bytes": 17386495113
+  },
+  "synthetic_peak_rss_continuation": 568934400,
+  "historical_synthetic_peak_rss": "NOT_VERIFIED_FOR_PREVIOUS_SCOPE; preserved historical limitation, not backfilled",
+  "preservation": {
+    "validation_seconds": 1.9222889,
+    "original_file_metadata_count": 399,
+    "original_metadata_mismatches": [],
+    "failed_pin_mismatches": [],
+    "failed_metadata_mismatches": [],
+    "frozen_code_mismatches": [],
+    "phase_pin_mismatches": [],
+    "manifest_sha256": "1822faed5065670829026e6ee1aa99dcc92eb626bb486544778611982c1c4e06",
+    "total_stage1_bytes": 17365505779,
+    "shared_owned_bytes": 1137376741,
+    "cumulative_additional_bytes": 14241970219,
+    "free_disk_bytes": 121076240384,
+    "workers": [],
+    "root_lock": false,
+    "branch": "stage/0-admission",
+    "head": "f8b86c7141642e7b3f51451bd76b1e5b291ab07b",
+    "staged": null,
+    "may_snapshot_rows": 8555249,
+    "june_snapshot_rows": 13939717,
+    "may_members": [
+      {
+        "member": "202604-citibike-tripdata-part1.csv",
+        "parsed_rows": 965093,
+        "source_month": null
+      },
+      {
+        "member": "202604-citibike-tripdata-part2.csv",
+        "parsed_rows": 965093,
+        "source_month": null
+      },
+      {
+        "member": "202604-citibike-tripdata-part3.csv",
+        "parsed_rows": 965093,
+        "source_month": null
+      },
+      {
+        "member": "202604-citibike-tripdata-part4.csv",
+        "parsed_rows": 965092,
+        "source_month": null
+      },
+      {
+        "member": "202605-citibike-tripdata_3.csv",
+        "parsed_rows": 1000000,
+        "source_month": null
+      },
+      {
+        "member": "202605-citibike-tripdata_2.csv",
+        "parsed_rows": 1000000,
+        "source_month": null
+      },
+      {
+        "member": "202605-citibike-tripdata_1.csv",
+        "parsed_rows": 1000000,
+        "source_month": null
+      },
+      {
+        "member": "202605-citibike-tripdata_5.csv",
+        "parsed_rows": 694878,
+        "source_month": null
+      },
+      {
+        "member": "202605-citibike-tripdata_4.csv",
+        "parsed_rows": 1000000,
+        "source_month": null
+      }
+    ],
+    "june_members": [
+      {
+        "member": "202604-citibike-tripdata-part1.csv",
+        "parsed_rows": 965093,
+        "source_month": null
+      },
+      {
+        "member": "202604-citibike-tripdata-part2.csv",
+        "parsed_rows": 965093,
+        "source_month": null
+      },
+      {
+        "member": "202604-citibike-tripdata-part3.csv",
+        "parsed_rows": 965093,
+        "source_month": null
+      },
+      {
+        "member": "202604-citibike-tripdata-part4.csv",
+        "parsed_rows": 965092,
+        "source_month": null
+      },
+      {
+        "member": "202605-citibike-tripdata_3.csv",
+        "parsed_rows": 1000000,
+        "source_month": null
+      },
+      {
+        "member": "202605-citibike-tripdata_2.csv",
+        "parsed_rows": 1000000,
+        "source_month": null
+      },
+      {
+        "member": "202605-citibike-tripdata_1.csv",
+        "parsed_rows": 1000000,
+        "source_month": null
+      },
+      {
+        "member": "202605-citibike-tripdata_5.csv",
+        "parsed_rows": 694878,
+        "source_month": null
+      },
+      {
+        "member": "202605-citibike-tripdata_4.csv",
+        "parsed_rows": 1000000,
+        "source_month": null
+      },
+      {
+        "member": "202606-citibike-tripdata_6.csv",
+        "parsed_rows": 384468,
+        "source_month": null
+      },
+      {
+        "member": "202606-citibike-tripdata_5.csv",
+        "parsed_rows": 1000000,
+        "source_month": null
+      },
+      {
+        "member": "202606-citibike-tripdata_4.csv",
+        "parsed_rows": 1000000,
+        "source_month": null
+      },
+      {
+        "member": "202606-citibike-tripdata_1.csv",
+        "parsed_rows": 1000000,
+        "source_month": null
+      },
+      {
+        "member": "202606-citibike-tripdata_3.csv",
+        "parsed_rows": 1000000,
+        "source_month": null
+      },
+      {
+        "member": "202606-citibike-tripdata_2.csv",
+        "parsed_rows": 1000000,
+        "source_month": null
+      }
+    ]
+  },
+  "proposals_only": {
+    "may": {
+      "new_rows": 4694878,
+      "total_occurrences": 8555249,
+      "identity_seconds_assumed": 5634.368710118516,
+      "equivalence_seconds_assumed": 4476.694396080309,
+      "proposed_total_seconds": 14400
+    },
+    "june": {
+      "new_rows": 5384468,
+      "total_occurrences": 13939717,
+      "identity_seconds_assumed": 7754.342844223282,
+      "equivalence_seconds_assumed": 7294.218201813346,
+      "proposed_total_seconds": 21600
+    }
+  },
+  "remaining_conditions": [
+    "historical station validity",
+    "calendar/source partition completeness",
+    "positive production-target baseline",
+    "remaining 21 archives and complete historical Stage1 integrity",
+    "artifact-specific release rights and actual Linux/CI evidence"
+  ],
+  "next_scope_authorization": "May/June integration and acquisition are not authorized by this closure. See april_ordering_followon_proposal.md."
+}

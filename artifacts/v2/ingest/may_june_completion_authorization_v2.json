@@ -1,0 +1,50 @@
+{
+  "version": 2,
+  "date": "2026-10-23",
+  "status": "OWNER_APPROVED",
+  "scope": "MAY_THEN_JUNE_SOURCE_ONCE_COMPLETION_ONLY",
+  "owner_authority": "Current thread owner message approving the audited continuation prompt on 2026-10-23",
+  "predecessor_authorization": {
+    "path": "artifacts/v2/ingest/may_june_source_once_authorization.json",
+    "sha256": "eb96cc97d1c7821a1516951c1a557d48d240ccab5d25de7f9030f5915b726791"
+  },
+  "preserved_ledger_pins": {
+    "data/v2/stage1/source_once_may_1/budget.json": "cf14cff71331b449fd5f0d836f8f6a9a1eaf13d2b7855a25a16e7a274c3039c9",
+    "data/v2/stage1/source_once_june_1/budget.json": "e9d4e055367b036dd507b301f965604e7a6751bdfe8edf309fd5825eb74d7542",
+    "data/v2/stage1/source_once_may_1/attempt-003-closure.json": "9d17805aa83cc3de2e5d6a6297b8eb09cd6db7c0c5aca2fb95e3279d1a295f78"
+  },
+  "runtime_policy": {
+    "basis": "COMPLETION_BASED_OWNER_APPROVED",
+    "supersedes_only": ["May runtime ceiling", "June runtime ceiling", "combined runtime ceiling"],
+    "initial_diagnostic_seconds": 300,
+    "bounded_phase_slices_required": true,
+    "automatic_extensions_require_measurable_progress": true,
+    "blind_retries_authorized": false,
+    "all_elapsed_processing_and_failures_remain_charged": true,
+    "closed_grants_and_ledgers_remain_immutable": true
+  },
+  "physical_limits": {
+    "combined_new_bytes": 19327352832,
+    "total_stage1_bytes": 38654705664,
+    "additional_stage1_bytes": 36507222016,
+    "original_baseline_bytes": 3123535560,
+    "max_rss": 2147483648,
+    "min_free": 10737418240,
+    "min_available_start": 1073741824,
+    "min_available_runtime": 536870912,
+    "May_new_bytes_including_prior_failures": 8589934592,
+    "June_new_bytes_including_prior_failures": 10737418240,
+    "May_identity_bytes": 1610612736,
+    "June_identity_bytes": 2147483648,
+    "May_journal_bytes": 3221225472,
+    "June_journal_bytes": 4294967296,
+    "spill_bytes": 1073741824
+  },
+  "new_csv_rows": 0,
+  "new_source_row_reservations": 0,
+  "replacement_identity_builds_authorized": false,
+  "June_initial_builds_remaining": 1,
+  "June_requires_May_acceptance": true,
+  "forbidden": ["downloads", "CSV reparsing", "cleanup", "dependency changes", "Git mutations", "PostgreSQL writes", "training", "other months", "Stage 2"],
+  "acceptance_gates_unchanged": true
+}

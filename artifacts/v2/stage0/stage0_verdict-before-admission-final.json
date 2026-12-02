@@ -1,0 +1,102 @@
+{
+  "stage": 0,
+  "date": "2026-10-20",
+  "decision": "BLOCKED",
+  "stage1_can_begin": false,
+  "modeling_can_begin": false,
+  "branch": "stage/0-admission",
+  "starting_followup_commit": "f8b86c7",
+  "historical_verdict": "stage0_verdict-before-final-verification.json; stage0_verdict-before-snapshot.json",
+  "target_definition_version": "KNOWN_ID_RECORDED_ENDPOINTS_V1",
+  "diagnostic_scope": "SOURCE_SNAPSHOT_ONLY",
+  "source_time_policy_version": "NY_WALL_PROVISIONAL_V1",
+  "policy_basis": "OWNER_APPROVED_PROVISIONAL",
+  "provider_timezone_verified": false,
+  "approval": "Owner delegated routine implementation and submitted the synthetic-only remaining-fixes prompt. Writer code/tests and handoff updates are authorized; real-source parsing, changed limits, scientific amendments and Stage 1 remain outside this task.",
+  "gates": {
+    "v1_preservation_and_regression": {
+      "status": "PASS",
+      "evidence": "budget_writer_fix_validation.json; 94 focused and 107 full-suite tests; task-scoped preservation hashes"
+    },
+    "candidate_months_and_representative_schema": {
+      "status": "PASS_REPRESENTATIVE_ONLY",
+      "evidence": "24 listed candidates in month_inventory.csv; existing manifests; one new member EOF/hash/CRC, not complete April"
+    },
+    "provisional_timestamp_and_uncertainty": {
+      "status": "PASS_STAGE0_PROBE",
+      "evidence": "ADRs 0006/0007; authentic November/March evidence retained; focused synthetic DST/missingness/NULL/leakage tests",
+      "provider_timezone_verified": false
+    },
+    "cached_april_snapshot": {
+      "status": "BLOCKED",
+      "evidence": "snapshot_retry_verification.json; 1226093 rows; one of four EOFs; WinError 5 replacing authoritative budget"
+    },
+    "positive_snapshot_baseline": {
+      "status": "BLOCKED",
+      "eligible_origins": 0,
+      "candidate_origins": 7,
+      "evidence": "24 history and 24 target cells excluded per direction per origin because the snapshot is incomplete"
+    },
+    "production_complete_window_baseline": {
+      "status": "BLOCKED",
+      "evidence": "No eligible production-origin labels or forecasts; identity/calendar coverage unverified"
+    },
+    "historical_station_validity": {
+      "status": "NOT_VERIFIED",
+      "evidence": "final_metadata_review.md; no qualifying time-valid record established",
+      "required_for": "Full PASS and affected Stage 3/4 production admission"
+    },
+    "calendar_partition_coverage": {
+      "status": "NOT_VERIFIED",
+      "evidence": "final_metadata_review.md; no established archive assignment or cross-month coverage",
+      "required_for": "Full PASS and affected Stage 3/4 production admission"
+    },
+    "sample_cohort_and_local_strategy": {
+      "status": "RETAINED_SAMPLE_EVIDENCE_ONLY",
+      "evidence": "followup_spike.json; runtime_memory_disk_benchmark.json; 20 provisional training-only November candidates, not frozen full-history cohort"
+    },
+    "resource_guards": {
+      "status": "PASS_BOUNDED_INTERRUPTED_RUN_ONLY",
+      "evidence": "snapshot_retry_verification.json; no resource ceiling breached; not complete monthly/backfill benchmark"
+    },
+    "artifact_specific_rights": {
+      "status": "RETAINED_WITH_RELEASE_RESTRICTIONS",
+      "evidence": "cost_and_rights.md; raw data private; public packs require rights review"
+    },
+    "remaining_owner_decisions": {
+      "status": "NOT_VERIFIED",
+      "evidence": "Master E/R2 and Phase 2 register; ADR-0001–0004 choices require explicit acceptance. Execution authorization is not acceptance."
+    },
+    "exhaustive_history_cohort_linux_and_release": {
+      "status": "NOT_VERIFIED_LATER_STAGE_GATES",
+      "evidence": "Exhaustive integrity, full-history cohort, actual Linux execution, hosting/tile accounts and release retain approved later gates"
+    },
+    "budget_writer_correction": {
+      "status": "PASS_SYNTHETIC_ONLY",
+      "evidence": "budget_writer_fix_validation.json; actual Windows reader-release, persistent denial, candidate preservation, stale writer, uncertain commit, disk-full and independent watchdog tests",
+      "real_source_rerun": "NOT_RUN",
+      "exact_original_external_denial_cause": "NOT_VERIFIED"
+    }
+  },
+  "parsed_rows_reserved": 1906001,
+  "general_parse_limit": 500000,
+  "check_specific_ceiling": 5000000,
+  "check_specific_exception_status": "CLOSED_NO_RETRY",
+  "source_budget_unchanged": true,
+  "remaining_stage0_blockers": [
+    "The corrected writer has not been used for a complete source snapshot; prior attempt remains 1/4 member EOFs with no eligible origin.",
+    "Another fresh full restart is not established feasible within the remaining 3093999 reservations and 1270.95 processing seconds; no budget increase or source processing occurred.",
+    "Full PASS still requires authentic time-valid station evidence, contributing-source/calendar coverage and positive production-target baseline.",
+    "Required remaining ADR-0001–0004 acceptance remains explicitly unverified; routine implementation delegation is not provider evidence or a scientific amendment."
+  ],
+  "next_single_action": "Writer fix is implemented and synthetically verified; do not repeat it. Follow the single real-source proposal in budget_writer_fix_review.md only under an explicit budget-feasible scope; current task prohibits parsing or limit changes. Resolve historical identity/partition evidence and exact outstanding decisions without relabelling old source results.",
+  "latest_evidence": "budget_writer_fix_validation.json; budget_writer_fix_review.md; immutable final_verification_validation.json and snapshot_retry_verification.json; final_metadata_review.md",
+  "stage1_authorization": "NOT_GRANTED",
+  "runtime_authoritative_reserved_rows": 1905001,
+  "closure_extra_failed_candidate_rows": 1000,
+  "remaining_under_check_ceiling": 3093999,
+  "remaining_budget_is_authorization": false,
+  "retry_real_source_attempts_this_task": 1,
+  "stage1_admission_requirements_satisfied": false,
+  "real_source_rows_this_task": 0
+}

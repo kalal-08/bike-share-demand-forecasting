@@ -1,0 +1,31 @@
+{
+  "all_optimized_arcs_have_display_coordinates": false,
+  "interpretation": "A zero-event recorded ID remains in the predeclared synthetic graph. Empty observed window does not prove closure or physical usability; no post-outcome node reselection.",
+  "nodes": {
+    "5788.13": {
+      "coordinates_used_for_planning": false,
+      "geometry_status": "UNAVAILABLE",
+      "offered_events": 0,
+      "public_geometry_rights": "NOT_VERIFIED"
+    },
+    "6140.05": {
+      "coordinates_used_for_planning": false,
+      "geometry_status": "PAIRED_SOURCE_REPORTED_UNVERIFIED_PHYSICAL_IDENTITY",
+      "offered_events": 1185,
+      "public_geometry_rights": "NOT_VERIFIED"
+    },
+    "6233.04": {
+      "coordinates_used_for_planning": false,
+      "geometry_status": "PAIRED_SOURCE_REPORTED_UNVERIFIED_PHYSICAL_IDENTITY",
+      "offered_events": 1215,
+      "public_geometry_rights": "NOT_VERIFIED"
+    }
+  },
+  "optimizer_moves_to_zero_offered_event_nodes": [
+    {
+      "bikes": 5,
+      "destination": "5788.13",
+      "source": "6233.04"
+    }
+  ]
+}

@@ -1,0 +1,341 @@
+{
+  "accepted": {
+    "bytes": 850,
+    "path": "C:\\Users\\BIT\\Documents\\Repo\\bike-share-project\\bike-share-demand-forecasting\\data\\v2\\stage6\\batch1_synthetic_v1\\accepted_manifest.json",
+    "sha256": "e0e907ac3e64c9806d44bc604b2dd537ea8dc996902efacf50de534dbbce2b8e"
+  },
+  "accounting": {
+    "attempts": [
+      {
+        "command": [
+          "tests/v2/test_optimizer.py"
+        ],
+        "exit_code": 2,
+        "id": "1793959325610683300",
+        "resources": {
+          "minimum_available_ram_bytes": 7456518144,
+          "minimum_free_disk_bytes": 50292428800,
+          "peak_additional_disk_bytes": 111437,
+          "peak_rss_bytes": 117010432,
+          "rss_includes_processing_children": true,
+          "runtime_seconds": 3.760829900042154
+        },
+        "seconds": 3.78225329995621,
+        "status": "FAILED"
+      },
+      {
+        "command": [
+          "tests/v2/test_optimizer.py"
+        ],
+        "exit_code": 1,
+        "id": "1793959424553634700",
+        "resources": {
+          "minimum_available_ram_bytes": 7310471168,
+          "minimum_free_disk_bytes": 50298249216,
+          "peak_additional_disk_bytes": 112996,
+          "peak_rss_bytes": 125247488,
+          "rss_includes_processing_children": true,
+          "runtime_seconds": 3.3399330000393093
+        },
+        "seconds": 3.3630933000240475,
+        "status": "FAILED"
+      },
+      {
+        "command": [
+          "tests/v2/test_optimizer.py"
+        ],
+        "exit_code": 1,
+        "id": "1793959475540071100",
+        "resources": {
+          "minimum_available_ram_bytes": 7591747584,
+          "minimum_free_disk_bytes": 50297638912,
+          "peak_additional_disk_bytes": 114010,
+          "peak_rss_bytes": 125132800,
+          "rss_includes_processing_children": true,
+          "runtime_seconds": 2.758290799916722
+        },
+        "seconds": 2.7804066000971943,
+        "status": "FAILED"
+      },
+      {
+        "command": [
+          "tests/v2/test_optimizer.py"
+        ],
+        "exit_code": 0,
+        "id": "1793959494425713000",
+        "resources": {
+          "minimum_available_ram_bytes": 7561068544,
+          "minimum_free_disk_bytes": 50297298944,
+          "peak_additional_disk_bytes": 115018,
+          "peak_rss_bytes": 119799808,
+          "rss_includes_processing_children": true,
+          "runtime_seconds": 2.3508254000917077
+        },
+        "seconds": 2.388992500025779,
+        "status": "PASS"
+      },
+      {
+        "command": [
+          "tests/v2/test_stage6_readers.py"
+        ],
+        "exit_code": 1,
+        "id": "1793959638014155600",
+        "resources": {
+          "minimum_available_ram_bytes": 7308509184,
+          "minimum_free_disk_bytes": 50295484416,
+          "peak_additional_disk_bytes": 141279,
+          "peak_rss_bytes": 209133568,
+          "rss_includes_processing_children": true,
+          "runtime_seconds": 13.709711299976334
+        },
+        "seconds": 13.747986900038086,
+        "status": "FAILED"
+      },
+      {
+        "command": [
+          "tests/v2/test_stage6_readers.py"
+        ],
+        "exit_code": 0,
+        "id": "1793959714683568100",
+        "resources": {
+          "minimum_available_ram_bytes": 7371186176,
+          "minimum_free_disk_bytes": 50295619584,
+          "peak_additional_disk_bytes": 193554,
+          "peak_rss_bytes": 213118976,
+          "rss_includes_processing_children": true,
+          "runtime_seconds": 4.798080699983984
+        },
+        "seconds": 4.838552300003357,
+        "status": "PASS"
+      },
+      {
+        "command": [
+          "tests/v2/test_policy_comparison.py"
+        ],
+        "exit_code": 2,
+        "id": "1793959892790916700",
+        "resources": {
+          "minimum_available_ram_bytes": 7501225984,
+          "minimum_free_disk_bytes": 50294018048,
+          "peak_additional_disk_bytes": 194063,
+          "peak_rss_bytes": 117284864,
+          "rss_includes_processing_children": true,
+          "runtime_seconds": 1.83581449999474
+        },
+        "seconds": 1.882231600000523,
+        "status": "FAILED"
+      },
+      {
+        "command": [
+          "tests/v2/test_policy_comparison.py"
+        ],
+        "exit_code": 1,
+        "id": "1793959964174428000",
+        "resources": {
+          "minimum_available_ram_bytes": 7504216064,
+          "minimum_free_disk_bytes": 50291884032,
+          "peak_additional_disk_bytes": 244162,
+          "peak_rss_bytes": 120541184,
+          "rss_includes_processing_children": true,
+          "runtime_seconds": 2.1327902999473736
+        },
+        "seconds": 2.172701600007713,
+        "status": "FAILED"
+      },
+      {
+        "command": [
+          "tests/v2/test_policy_comparison.py"
+        ],
+        "exit_code": 0,
+        "id": "1793959993621252500",
+        "resources": {
+          "minimum_available_ram_bytes": 7503880192,
+          "minimum_free_disk_bytes": 50290765824,
+          "peak_additional_disk_bytes": 294392,
+          "peak_rss_bytes": 120074240,
+          "rss_includes_processing_children": true,
+          "runtime_seconds": 1.84320620005019
+        },
+        "seconds": 1.8761270000832155,
+        "status": "PASS"
+      },
+      {
+        "command": [
+          "tests/v2/test_policy_comparison.py"
+        ],
+        "exit_code": 1,
+        "id": "1793960184431371000",
+        "resources": {
+          "minimum_available_ram_bytes": 7573377024,
+          "minimum_free_disk_bytes": 50282975232,
+          "peak_additional_disk_bytes": 394341,
+          "peak_rss_bytes": 146558976,
+          "rss_includes_processing_children": true,
+          "runtime_seconds": 2.7544050000142306
+        },
+        "seconds": 2.774438500055112,
+        "status": "FAILED"
+      },
+      {
+        "command": [
+          "tests/v2/test_policy_comparison.py"
+        ],
+        "exit_code": 0,
+        "id": "1793960216334616600",
+        "resources": {
+          "minimum_available_ram_bytes": 8137363456,
+          "minimum_free_disk_bytes": 50282594304,
+          "peak_additional_disk_bytes": 496079,
+          "peak_rss_bytes": 138395648,
+          "rss_includes_processing_children": true,
+          "runtime_seconds": 2.5474050999619067
+        },
+        "seconds": 2.585596999968402,
+        "status": "PASS"
+      },
+      {
+        "command": [
+          "tests/v2/test_optimizer.py",
+          "tests/v2/test_policy_comparison.py",
+          "tests/v2/test_stage6_readers.py",
+          "tests/v2/test_simulation_artifacts.py",
+          "tests/v2/test_simulation_extraction.py",
+          "tests/v2/test_stage4_artifacts.py"
+        ],
+        "exit_code": 0,
+        "id": "1793960256094340700",
+        "resources": {
+          "minimum_available_ram_bytes": 7880683520,
+          "minimum_free_disk_bytes": 50279084032,
+          "peak_additional_disk_bytes": 2721057,
+          "peak_rss_bytes": 349896704,
+          "rss_includes_processing_children": true,
+          "runtime_seconds": 18.26964670000598
+        },
+        "seconds": 18.308497600024566,
+        "status": "PASS"
+      },
+      {
+        "command": [
+          "publish"
+        ],
+        "exit_code": 0,
+        "id": "1793960493627001200",
+        "resources": {
+          "minimum_available_ram_bytes": 7995699200,
+          "minimum_free_disk_bytes": 50297171968,
+          "peak_additional_disk_bytes": 2826128,
+          "peak_rss_bytes": 112009216,
+          "rss_includes_processing_children": true,
+          "runtime_seconds": 3.768554599955678
+        },
+        "seconds": 3.80717189994175,
+        "status": "PASS"
+      },
+      {
+        "command": [
+          "preservation_and_closure"
+        ],
+        "exit_code": 0,
+        "resources": {
+          "minimum_available_ram_bytes": 8001605632,
+          "minimum_free_disk_bytes": 52660494336,
+          "peak_additional_disk_bytes": 2927778,
+          "peak_rss_bytes": 33214464,
+          "rss_includes_processing_children": true,
+          "runtime_seconds": 4.413423500023782
+        },
+        "seconds": 4.45248239999637,
+        "status": "PASS"
+      }
+    ],
+    "authorization_sha256": "887d36506bf4f003fa7f18139f6535de0aa21f4b28174e02fe94bce6851eba5e",
+    "counters": {
+      "authentic_forecast_rows": 0,
+      "authentic_trip_rows": 0,
+      "executed_seconds": 68.76053250022233,
+      "identity_queries": 0,
+      "metadata_auth_bytes": 61838542,
+      "solver_calls": 138,
+      "solver_milliseconds_reserved": 34500,
+      "synthetic_rows": 12768
+    },
+    "metadata_accounting_note": {
+      "basis": "Conservative 48MiB logical allowance charged now for earlier synthetic fixture/provenance hashes and direct fixture hash helpers; not measured device I/O. Subsequent reference pins are individually charged.",
+      "no_backdating": true,
+      "no_refund": true,
+      "recorded_epoch": 1793960255.2534027
+    },
+    "status": "CLOSED_BATCH1_SYNTHETIC_PASS"
+  },
+  "authentic_scope": "NONE",
+  "cleanup": "NOT_EXECUTED",
+  "full_stage6_pass": false,
+  "implementation_sha256": {
+    "src/v2/contracts/optimization.py": "16df38a2022b03f80fd36d2d0a050295618f8da868ad8aa239505d734e4f4f6a",
+    "src/v2/contracts/scenario.py": "306905539ddcb07c9705a316305d9671e58951c5b37a6270c5eb0c2a023348e4",
+    "src/v2/modeling/artifacts.py": "248588093bfa9bdc99b0952da71c3b4e005c21cd8850c4e838d0002543669586",
+    "src/v2/modeling/final_acceptance.py": "94f7491693f0beeec7626dbab5dc69454482c13baedfa417992f59dcf776a67f",
+    "src/v2/operations/artifacts.py": "aad622430a434fd5f7911c27aaa4536e6cd6904e5bd78de265d3c0d66c1f32c9",
+    "src/v2/operations/compare.py": "923b34064147f8fb71e699a0dcab39df96d45d36ad0a51b98f4d9cd9d67f3e01",
+    "src/v2/operations/events.py": "37c4491a7a0cf77e6ae582851b67611de3e4556f44b4dede378e452b682a59a9",
+    "src/v2/operations/extraction.py": "eabcdecfabc8fbf54d0a20332d12439cf9179bc96936063a6a229eb595bf5286",
+    "src/v2/operations/heuristic.py": "a387216492c9014bcb99ed29ab28415904f5dc06f4532228fa5f4500258657e0",
+    "src/v2/operations/optimizer.py": "0ccd6fa33f7991217e5d4b30ff40af850bfd882c9b6454c78e4eb88e744c9433",
+    "src/v2/operations/validation.py": "b0f636aaeedf477ca12b6c7a982e88bdd87d78f599c5bdacba9408cedd8132d2",
+    "tests/v2/test_optimizer.py": "a19e95d113cf8b51778e78adc8283a8f44cc6e5b2b0c5041f177a60da8d8843a",
+    "tests/v2/test_policy_comparison.py": "5b7ea3115ddaf73259d5edd14a25657d2b84038963923177cfbd397d58325a37",
+    "tests/v2/test_stage6_readers.py": "899f0cbd9f2961fa8031b8c82117637281faad57d34363c11db398cf4be088ba"
+  },
+  "native_solver": {
+    "mapping_tested": [
+      "OPTIMAL",
+      "FEASIBLE",
+      "UNKNOWN",
+      "INFEASIBLE",
+      "MODEL_INVALID"
+    ],
+    "observed_statuses": [
+      "OPTIMAL",
+      "INFEASIBLE",
+      "MODEL_INVALID"
+    ],
+    "python": "3.13.7",
+    "real_time_limit_case": "NOT_FORCED_OR_CLAIMED",
+    "version": "9.15.6755"
+  },
+  "preservation": {
+    "V1_and_unrelated_fingerprints_unchanged": true,
+    "accepted_plans_cache": true,
+    "accepted_stage4_stage5_manifest_hashes_unchanged": true,
+    "batch2": "NOT_STARTED",
+    "changed_files": [
+      "src/v2/contracts/scenario.py",
+      "src/v2/modeling/artifacts.py",
+      "src/v2/modeling/final_acceptance.py",
+      "src/v2/operations/artifacts.py",
+      "src/v2/operations/events.py",
+      "src/v2/operations/extraction.py",
+      "src/v2/operations/validation.py",
+      "docs/HANDOFF.md",
+      "docs/PROJECT_STATUS.md",
+      "docs/VERIFICATION_LOG.md"
+    ],
+    "fingerprinted_preexisting_files": 500,
+    "source_payload_rows": 0,
+    "stage6_full_pass": false,
+    "status": "PASS_BATCH1_CLOSURE_CONSISTENCY",
+    "tests_not_rerun": true
+  },
+  "resources": {
+    "peak_additional_disk_bytes": 2927778,
+    "peak_rss_bytes": 349896704
+  },
+  "review": "One fresh read-only review. Dead-writer recovery and policy-name binding defects reproduced and fixed with focused regressions.",
+  "status": "BATCH1_SYNTHETIC_PASS",
+  "tests": {
+    "command": ".venv-v2/Scripts/python.exe -B data/v2/stage6/batch1_synthetic_v1/run_checked.py tests/v2/test_optimizer.py tests/v2/test_policy_comparison.py tests/v2/test_stage6_readers.py tests/v2/test_simulation_artifacts.py tests/v2/test_simulation_extraction.py tests/v2/test_stage4_artifacts.py",
+    "passed": 49,
+    "pytest_seconds": 16.83
+  }
+}

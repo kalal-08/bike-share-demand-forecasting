@@ -1,0 +1,35 @@
+{
+  "accepted": {
+    "bytes": 2263,
+    "path": "C:\\Users\\BIT\\Documents\\Repo\\bike-share-project\\bike-share-demand-forecasting\\data\\v2\\stage1\\source_once_april_pilot_2\\accepted\\manifest.json",
+    "sha256": "1822faed5065670829026e6ee1aa99dcc92eb626bb486544778611982c1c4e06"
+  },
+  "equivalence": {
+    "canonical": 3860371,
+    "logical_content_sha256": "2a4c531a1a9bdf9e1cd731c499332a1570309d95e1ae206b0eb45ea974eac0e3",
+    "missing_station_assignments": {
+      "arrivals": 10498,
+      "departures": 1939
+    },
+    "occurrences": 3860371,
+    "quality": 7720742,
+    "quarantine": 0,
+    "ranges": 236,
+    "status": "PASS"
+  },
+  "new_parquet_copies": 0,
+  "new_reservations": 0,
+  "resources": {
+    "minimum_available_ram_bytes": 7779500032,
+    "minimum_free_disk_bytes": 121036091392,
+    "peak_additional_disk_bytes": 17386495113,
+    "peak_rss_bytes": 965898240,
+    "rss_includes_processing_children": true,
+    "runtime_seconds": 5825.965973000042,
+    "sampled_peak_owned_bytes": 1158365353,
+    "sampled_peak_temporary_bytes": 22652610,
+    "sampled_peak_total_stage1_bytes": 17386495113
+  },
+  "source_csv_rows_parsed": 0,
+  "status": "APRIL_SOURCE_ONCE_PILOT_PASS"
+}

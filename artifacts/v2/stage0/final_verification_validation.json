@@ -1,0 +1,301 @@
+{
+  "date": "2026-10-20",
+  "scope": "Final Stage 0 verification, one separately authorized corrected cached-April retry",
+  "decision": "BLOCKED",
+  "stage1_admission_requirements_satisfied": false,
+  "stage1_authorization": "NOT_GRANTED",
+  "branch": "stage/0-admission",
+  "head": "f8b86c7141642e7b3f51451bd76b1e5b291ab07b",
+  "target_definition_version": "KNOWN_ID_RECORDED_ENDPOINTS_V1",
+  "diagnostic_scope": "SOURCE_SNAPSHOT_ONLY",
+  "source_time_policy_version": "NY_WALL_PROVISIONAL_V1",
+  "policy_basis": "OWNER_APPROVED_PROVISIONAL",
+  "provider_timezone_verified": false,
+  "tests": [
+    {
+      "command": ".venv-v2/Scripts/python.exe -B -m pytest tests/test_stage0_snapshot.py -k explicit_retry -q -p no:cacheprovider --tb=short",
+      "phase": "RED before retry implementation",
+      "exit_code": 1,
+      "failed": 1,
+      "deselected": 25,
+      "reason": "argparse rejected the new explicit retry flag"
+    },
+    {
+      "command": ".venv-v2/Scripts/python.exe -B -m pytest tests/test_stage0_snapshot.py tests/test_stage0_followup.py tests/test_stage0_audit.py -q -p no:cacheprovider --tb=short",
+      "phase": "GREEN before real retry",
+      "exit_code": 0,
+      "passed": 78,
+      "seconds": 3.79
+    },
+    {
+      "command": ".venv/Scripts/python.exe -B -m pytest -q -p no:cacheprovider --tb=short",
+      "phase": "full regression before real retry",
+      "exit_code": 0,
+      "passed": 91,
+      "seconds": 7.3
+    }
+  ],
+  "real_source_command": ".venv-v2/Scripts/python.exe -B -m scripts.stage0_snapshot --execute-approved-cached-april-retry",
+  "real_source_exit_code": 1,
+  "real_source_attempts_this_task": 1,
+  "automatic_additional_attempts": 0,
+  "run_id": "snapshot_retry-20261020T154203",
+  "source_report": "snapshot_retry_verification.json",
+  "source_report_unmodified_since_runtime": true,
+  "source_report_sha256": "ceb61f58f97ef5a57be876bc25771817f1572285d2cd02bcf44a6cdf9ce7975c",
+  "prior_source_report": "snapshot_verification.json",
+  "prior_source_report_sha256": "1323a5422cd24faa21a6285b2272fc564d27abc14a8d6966871cad5b2419d6f3",
+  "runner_sha256": "8b3c4e5455fe2c7e899e1f7240bcb0f43b5843182e823e6845c9318871524306",
+  "timestamp_helper_sha256": "95f99a8d124fcc26fbd215e735c6a8384726495e531d89581eaab1063acc651b",
+  "test_sha256": "b7f47a80e4f5d98b235b9a7817b8cf88bb75968d27f4b51483c3ed83024fc7f0",
+  "failure": {
+    "type": "PermissionError",
+    "operation": "atomic replacement of authoritative parse_budget.json",
+    "reason": "[WinError 5] Access is denied: 'C:\\\\Users\\\\BIT\\\\Documents\\\\Repo\\\\bike-share-project\\\\bike-share-demand-forecasting\\\\artifacts\\\\v2\\\\stage0\\\\parse_budget.json.pending' -> 'C:\\\\Users\\\\BIT\\\\Documents\\\\Repo\\\\bike-share-project\\\\bike-share-demand-forecasting\\\\artifacts\\\\v2\\\\stage0\\\\parse_budget.json'",
+    "effect": "Stop before decoding another batch; source snapshot remains incomplete",
+    "exact_external_holder_or_denial_cause": "NOT_VERIFIED",
+    "correction_executed_after_failure": false,
+    "no_dataset_corruption_demonstrated": true
+  },
+  "coverage": {
+    "expected_members": 4,
+    "verified_member_eofs": 1,
+    "verified_member": {
+      "bytes": 188712300,
+      "crc_status": "PASS",
+      "eof": true,
+      "member": "202604-citibike-tripdata-part1.csv",
+      "parsed_rows": 965093,
+      "sha256": "4708425c8614ffc956e18e99fe888f4408ef00fe1431c133f0b6f96eceda83d6"
+    },
+    "source_snapshot_complete": false,
+    "calendar_window_complete": "NOT_VERIFIED",
+    "historical_station_validity": "NOT_VERIFIED",
+    "production_complete_window_proof": "NOT_VERIFIED"
+  },
+  "accounting": {
+    "parsed_rows": 1226093,
+    "unique_rows": 1226093,
+    "exact_duplicates": 0,
+    "conflicting_duplicates": 0,
+    "malformed_rows": 0,
+    "missing_ride_ids": 0,
+    "endpoint_categories": {
+      "arrivals": {
+        "other_raw_id": 1221730,
+        "quarantined": 0,
+        "selected_raw_id": 3774,
+        "source_endpoints": 1226093,
+        "unassigned": 589
+      },
+      "departures": {
+        "other_raw_id": 1222703,
+        "quarantined": 0,
+        "selected_raw_id": 2854,
+        "source_endpoints": 1226093,
+        "unassigned": 536
+      }
+    },
+    "private_ledger_readonly_reconciliation": {
+      "rides": 1226093,
+      "duplicate_records": 0,
+      "selected_raw_id_endpoint_records": 6628,
+      "unassigned_endpoint_records": 1125,
+      "departures_time_ledger_total": 1226093,
+      "arrivals_time_ledger_total": 1226093
+    },
+    "scope": "Examined prefix only, not full-month counts or historical ID validity"
+  },
+  "budget": {
+    "general_limit_unchanged": 500000,
+    "check_specific_ceiling": 5000000,
+    "prior_reserved": 678001,
+    "runtime_authoritative_reserved": 1905001,
+    "failed_candidate_reserved": 1906001,
+    "closure_extra_failed_candidate_rows": 1000,
+    "final_reserved": 1906001,
+    "new_charged": 1228000,
+    "new_actual_parsed": 1226093,
+    "new_unused_or_failed_reservations": 1907,
+    "remaining_under_ceiling": 3093999,
+    "remaining_is_permission": false,
+    "status": "CLOSED_NO_RETRY",
+    "failed_candidate_archive": "snapshot_retry_failed_reservation_candidate.json",
+    "failed_candidate_sha256": "5ecdf5c26f8808ea56e12ea03b0c46c1a7fcc7600598ad1edd6bdd7192e1e567",
+    "note": "Failed candidate was not decoded, but charged conservatively without refund. Source report retains runtime value; closed receipt and authoritative budget contain final upward-only value."
+  },
+  "resources": {
+    "cumulative_peak_additional_disk_bound_bytes": 177235458,
+    "experiment_total_runtime_seconds": 529.048914300045,
+    "minimum_free_disk_bytes": 135786799104,
+    "peak_additional_disk_bytes": 143279757,
+    "peak_rss_bytes": 75612160,
+    "retained_previous_disk_charge_bytes": 33955701,
+    "rss_includes_processing_children": true,
+    "runtime_seconds": 458.43231320008636
+  },
+  "origins": [
+    {
+      "origin_utc": "2026-04-15T04:00:00+00:00",
+      "eligible": false,
+      "departures_history_rejections": 24,
+      "arrivals_history_rejections": 24,
+      "departures_target_rejections": 24,
+      "arrivals_target_rejections": 24,
+      "reason": "INCOMPLETE_SOURCE_SNAPSHOT"
+    },
+    {
+      "origin_utc": "2026-04-16T04:00:00+00:00",
+      "eligible": false,
+      "departures_history_rejections": 24,
+      "arrivals_history_rejections": 24,
+      "departures_target_rejections": 24,
+      "arrivals_target_rejections": 24,
+      "reason": "INCOMPLETE_SOURCE_SNAPSHOT"
+    },
+    {
+      "origin_utc": "2026-04-17T04:00:00+00:00",
+      "eligible": false,
+      "departures_history_rejections": 24,
+      "arrivals_history_rejections": 24,
+      "departures_target_rejections": 24,
+      "arrivals_target_rejections": 24,
+      "reason": "INCOMPLETE_SOURCE_SNAPSHOT"
+    },
+    {
+      "origin_utc": "2026-04-18T04:00:00+00:00",
+      "eligible": false,
+      "departures_history_rejections": 24,
+      "arrivals_history_rejections": 24,
+      "departures_target_rejections": 24,
+      "arrivals_target_rejections": 24,
+      "reason": "INCOMPLETE_SOURCE_SNAPSHOT"
+    },
+    {
+      "origin_utc": "2026-04-19T04:00:00+00:00",
+      "eligible": false,
+      "departures_history_rejections": 24,
+      "arrivals_history_rejections": 24,
+      "departures_target_rejections": 24,
+      "arrivals_target_rejections": 24,
+      "reason": "INCOMPLETE_SOURCE_SNAPSHOT"
+    },
+    {
+      "origin_utc": "2026-04-20T04:00:00+00:00",
+      "eligible": false,
+      "departures_history_rejections": 24,
+      "arrivals_history_rejections": 24,
+      "departures_target_rejections": 24,
+      "arrivals_target_rejections": 24,
+      "reason": "INCOMPLETE_SOURCE_SNAPSHOT"
+    },
+    {
+      "origin_utc": "2026-04-21T04:00:00+00:00",
+      "eligible": false,
+      "departures_history_rejections": 24,
+      "arrivals_history_rejections": 24,
+      "departures_target_rejections": 24,
+      "arrivals_target_rejections": 24,
+      "reason": "INCOMPLETE_SOURCE_SNAPSHOT"
+    }
+  ],
+  "baseline": {
+    "candidate_origins": 7,
+    "eligible_origins": 0,
+    "potential_diagnostic_pairs": 336,
+    "eligible_diagnostic_pairs": 0,
+    "private_grid_buckets": 672,
+    "nonnull_snapshot_counts": 0,
+    "nonnull_production_counts": 0,
+    "nonnull_predictions": 0,
+    "nonnull_labels": 0,
+    "production_evaluation": "NOT_RUN_NO_PRODUCTION_DENOMINATOR_ESTABLISHED",
+    "future_mutation_invariant": null,
+    "future_mutation_status": "NOT_VERIFIED_NO_ELIGIBLE_ORIGIN",
+    "metrics": "NOT_AVAILABLE_NO_ELIGIBLE_PAIRS"
+  },
+  "private_evidence": {
+    "directory": "data\\v2\\stage0\\snapshot_retry-20261020T154203",
+    "ledger_sha256": "c58863f3dbdbaa9d89a37899894574eade6e775678659d243dc7d9848f795a19",
+    "details_sha256": "7ab798df30164f1d3d739a24bd16b6e2d7ff9c892486716f7f97308f96738caa",
+    "git_ignored": true,
+    "public_raw_records": false
+  },
+  "metadata": "final_metadata_review.md; bounded official-source review, not exhaustive absence proof",
+  "admission_checklist": "final_verification_review.md requirement-to-evidence matrix and stage0_verdict.json",
+  "independent_review": {
+    "scope": "Scoped retry entry point and synthetic test; no Critical/Important finding",
+    "tests_rerun_by_reviewer": false,
+    "source_data_examined_by_reviewer": false
+  },
+  "source_download_bytes": 0,
+  "models_trained": 0,
+  "postgresql_writes": 0,
+  "dependency_changes": false,
+  "staged_or_committed": false,
+  "later_gates_not_promoted": "Exhaustive source integrity, full-history cohort, actual Linux runtime and hosting/tile/release checks",
+  "post_run_validation": {
+    "readonly_aggregate_and_hash_command_exit_code": 0,
+    "command_wall_seconds": 5.5365336,
+    "archive_rows_reprocessed": 0,
+    "helper_peak_rss": "NOT_SEPARATELY_INSTRUMENTED",
+    "git_diff_check_exit_code": 0,
+    "line_ending_warnings": "Existing CSV and budget normalization warnings only"
+  },
+  "final_static_and_scope_validation": {
+    "status": "PASS",
+    "checkpoint_files": 107,
+    "modified": [
+      "tests/test_stage0_snapshot.py",
+      "docs/BIKE_V2_MASTER_IMPLEMENTATION_PLAN.md",
+      "artifacts/v2/stage0/parse_budget.json",
+      "docs/adr/0007-known-id-recorded-endpoints.md",
+      "docs/adr/0005-stage0-admission-corrections.md",
+      "docs/VERIFICATION_LOG.md",
+      "docs/HANDOFF.md",
+      "AGENTS.md",
+      "scripts/stage0_snapshot.py",
+      "docs/PHASE2_CONTRACT_AMENDMENTS.md",
+      "artifacts/v2/stage0/stage0_verdict.json",
+      "docs/adr/0008-stage0-source-snapshot-admission.md",
+      "docs/PROJECT_STATUS.md"
+    ],
+    "created": [
+      "artifacts/v2/stage0/snapshot_retry_parse_exception.json",
+      "artifacts/v2/stage0/snapshot_retry_verification.json",
+      "artifacts/v2/stage0/final_verification_review.md",
+      "artifacts/v2/stage0/stage0_verdict-before-final-verification.json",
+      "artifacts/v2/stage0/snapshot_retry_failed_reservation_candidate.json",
+      "artifacts/v2/stage0/final_verification_validation.json",
+      "artifacts/v2/stage0/final_metadata_review.md"
+    ],
+    "removed": [],
+    "unchanged": 94,
+    "all_stage0_json_parse": true,
+    "budget_receipt_candidate_agree": true,
+    "original_source_report_unmodified": true,
+    "original_failure_evidence_unmodified": true,
+    "original_private_ledger_unmodified": true,
+    "prior_verdict_backup_identical_values": true,
+    "general_row_limit_unchanged": true,
+    "source_byte_budget_unmodified": true,
+    "executable_hashes_match_tested_runtime": true,
+    "nine_stage_structure_preserved": true,
+    "git_diff_check_exit_code": 0,
+    "pending_files": 0,
+    "python_processes": 0,
+    "staged_files": 0,
+    "branch_unchanged": true,
+    "head_unchanged": true,
+    "private_raw_artifacts_ignored": true,
+    "tests_reused_with_matching_code_hashes": true
+  },
+  "remaining_requirements": [
+    "Reliable durable reservation mechanism on Windows before another source attempt",
+    "All four member EOF/integrity and complete positive snapshot",
+    "Authentic historical station validity",
+    "Contributing-source/calendar coverage",
+    "Positive production-target baseline for full PASS",
+    "Explicit remaining owner decisions"
+  ]
+}

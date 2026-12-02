@@ -1,0 +1,80 @@
+{
+  "receipt": {
+    "accepted": {
+      "bytes": 75668,
+      "path": "C:\\Users\\BIT\\Documents\\Repo\\bike-share-project\\bike-share-demand-forecasting\\data\\v2\\stage4\\recovery_20261104_v1\\accepted_research_v1\\manifest.json",
+      "sha256": "53b8bd47f54a11a064066d3d14887950ea797247da217b2e48ac5126c6efdbd2"
+    },
+    "cache_source_reparse_rows": 0,
+    "counters": {
+      "derived_rows": 2698078178,
+      "hash_bytes": 24155928857,
+      "input_bytes": 2548120329,
+      "input_rows": 622036800,
+      "model_fits": 8,
+      "prediction_rows": 27873600,
+      "training_rows": 1600000
+    },
+    "elapsed_seconds": 4381.409441899974,
+    "resources": {
+      "minimum_available_ram_bytes": 8340201472,
+      "minimum_free_disk_bytes": 50310778880,
+      "peak_additional_disk_bytes": 13720665559,
+      "peak_rss_bytes": 920813568,
+      "rss_includes_processing_children": true,
+      "runtime_seconds": 10008.180440927623
+    },
+    "status": "PASS_RESEARCH_SCOPE",
+    "test_partitions": 92,
+    "trajectory_rows": 10598400
+  },
+  "metrics": {
+    "arrivals": {
+      "n": 5271600,
+      "scheduled": 5299200,
+      "mae": 5.227394800383322,
+      "rmse": 8.200298719711935,
+      "bias": -0.15444320756090282,
+      "wape_percent": 40.58217706399768,
+      "coverage": 0.7980658623567797,
+      "mean_width": 14.475153671973784,
+      "interval_n": 5271600
+    },
+    "departures": {
+      "n": 5271600,
+      "scheduled": 5299200,
+      "mae": 5.2026696841619895,
+      "rmse": 8.239743174782888,
+      "bias": -0.1881362379980008,
+      "wape_percent": 39.90235354605779,
+      "coverage": 0.7989202519159269,
+      "mean_width": 14.416960640272354,
+      "interval_n": 5271600
+    }
+  },
+  "metric_dimensions": [
+    "all",
+    "month",
+    "season",
+    "source_station_id",
+    "volume"
+  ],
+  "metric_records": 26400,
+  "heldout_label_boundary_exclusions": 55200,
+  "trajectory_label_exclusions": {
+    "AVAILABLE": 10543200,
+    "WITHHELD_WINDOW": 55200
+  },
+  "status": "PASS_RESEARCH_SCOPE",
+  "cleanup_report": "artifacts/v2/stage4/cleanup_report.json",
+  "closure_receipt": "C:\\Users\\BIT\\Documents\\Repo\\bike-share-project\\bike-share-demand-forecasting\\data\\v2\\stage4\\recovery_20261104_v1\\continuation_20261105_v2\\execution_closure.json",
+  "final_counters": {
+    "derived_rows": 2698095586,
+    "hash_bytes": 24155929830,
+    "input_bytes": 2548120329,
+    "input_rows": 622036800,
+    "model_fits": 8,
+    "prediction_rows": 27873600,
+    "training_rows": 1600000
+  }
+}

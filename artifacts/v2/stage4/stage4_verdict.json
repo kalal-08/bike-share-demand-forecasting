@@ -1,0 +1,191 @@
+{
+  "accepted_manifest": {
+    "bytes": 75668,
+    "path": "C:\\Users\\BIT\\Documents\\Repo\\bike-share-project\\bike-share-demand-forecasting\\data\\v2\\stage4\\recovery_20261104_v1\\accepted_research_v1\\manifest.json",
+    "sha256": "53b8bd47f54a11a064066d3d14887950ea797247da217b2e48ac5126c6efdbd2"
+  },
+  "bytes_freed": 0,
+  "calibration_groups_available": 48,
+  "cleanup_review_completed": true,
+  "cleanup_status": "COMPLETE_NO_ELIGIBLE_DELETIONS",
+  "closure_receipt": "C:\\Users\\BIT\\Documents\\Repo\\bike-share-project\\bike-share-demand-forecasting\\data\\v2\\stage4\\recovery_20261104_v1\\continuation_20261105_v2\\execution_closure.json",
+  "development_partitions": 577,
+  "eligible_test_cells": 10543200,
+  "files_deleted": 0,
+  "final_counters": {
+    "derived_rows": 2698095586,
+    "hash_bytes": 24155929830,
+    "input_bytes": 2548120329,
+    "input_rows": 622036800,
+    "model_fits": 8,
+    "prediction_rows": 27873600,
+    "training_rows": 1600000
+  },
+  "full_stage4_pass": true,
+  "full_stage_model_fits": 8,
+  "full_stage_pass": true,
+  "git_mutations": false,
+  "historical_checkpoint_fields": {
+    "authentic_fits": 2,
+    "authentic_grant": "GRANT_A_APPROVED_EXECUTED_CLOSED",
+    "authentic_stage4_source_rows": 240000,
+    "authenticated_holdout_materialization_preparation": {
+      "result": "1 passed",
+      "scope": "Accepted Stage 2 admission, frozen cohort, window-limited features/labels and zero-source-reread checkpoint reuse on fixtures; full integration pending",
+      "seconds": 2.77
+    },
+    "bounded_sampling_preparation": {
+      "result": "4 affected checks passed",
+      "scope": "Mature-key hash sampling, bounded native reservoir, duplicate replay idempotency and future-row independence; controller loop not yet integrated",
+      "seconds": 2.87
+    },
+    "calibration_partition_integration": {
+      "result": "13 affected checks passed",
+      "scope": "All 48 bounded calibration groups, support gate, authenticated checkpoint reuse and interval application; full end-to-end controller pending",
+      "seconds": 7.65
+    },
+    "calibration_support_preparation": {
+      "production_thresholds": "PROPOSED_NOT_ADOPTED",
+      "result": "19 affected tests passed",
+      "scope": "Configurable support assessment plus interval/controller/holdout synthetic integration",
+      "seconds": 4.57
+    },
+    "calibration_test_access": false,
+    "cleanup_executed": false,
+    "consumer_foundation": "PASS_SYNTHETIC_ONLY",
+    "current_recovery_note": "577/577 development; frozen selection/predictors recorded; calibration and test not accepted; recovery grant expired; pending failure receipt preserved.",
+    "development_pass_preparation": {
+      "result": "2 affected checks passed",
+      "scope": "Durable bounded native samples, atomic completed-member checkpoints and no reread of completed source members; full orchestration remains pending",
+      "seconds": 5.56
+    },
+    "development_stream_preparation": {
+      "full_loop": "PENDING",
+      "scope": "Single admitted member projected join; no authentic expansion"
+    },
+    "durable_fit_preparation": {
+      "result": "4 affected checks passed",
+      "scope": "UTC-native durable sample fitting and authenticated no-refit reuse; full validation/holdout orchestration pending",
+      "seconds": 4.11
+    },
+    "final_lineage_tests": {
+      "result": "2 passed",
+      "seconds": 32.0
+    },
+    "focused_tests": {
+      "command": ".venv-v2/Scripts/python.exe -B -m pytest tests/v2/test_stage4_consumer.py tests/v2/test_stage4_artifacts.py tests/v2/test_stage4_integration.py tests/v2/test_model_contract.py tests/v2/test_calibration.py tests/v2/test_metrics.py tests/v2/test_stage3_collection.py -q -p no:cacheprovider --tb=short",
+      "result": "33 passed",
+      "seconds": 24.84
+    },
+    "frozen_decision_integration": {
+      "result": "8 passed",
+      "scope": "Authenticated ordered immutable phase decisions, workload and holdout helpers; full execution loop still pending",
+      "seconds": 3.69
+    },
+    "full_integration_tests": {
+      "result": "52 passed",
+      "seconds": 66.18
+    },
+    "full_stage4_pass": false,
+    "full_stage_authorization": "C:\\Users\\BIT\\Documents\\Repo\\bike-share-project\\bike-share-demand-forecasting\\data\\v2\\stage4\\full_stage_20261102_v1\\authorization.json",
+    "full_stage_clock_started": 1793621671.1767008,
+    "full_stage_execution": "STOPPED_RUNTIME_CEILING_ACCEPTANCE_PENDING",
+    "full_stage_pass": false,
+    "git_mutations": false,
+    "holdout_continuation": {
+      "additional_authentication_bytes": 0,
+      "additional_runtime_seconds": 14400,
+      "authorization": "data\\v2\\stage4\\recovery_20261104_v1\\continuation_20261105_v2\\authorization.json",
+      "calibration_complete": 61,
+      "calibration_groups_available": 48,
+      "retained_test_complete": 69,
+      "scientific_acceptance": "PENDING",
+      "status": "IN_PROGRESS_LINKED_COMPLETION_GRANT",
+      "test_remaining": 23,
+      "worker_pid": 13516
+    },
+    "holdout_lead_preparation": {
+      "result": "3 passed",
+      "scope": "Separate origin-safe holdout predictors, distinct-hour calendar computation and evaluation labels; authenticated Stage 2 materialization and full orchestration pending",
+      "seconds": 1.03
+    },
+    "holdout_scoring_preparation": {
+      "result": "4 affected checks passed",
+      "scope": "Frozen per-direction winners, complete scheduled trajectories and zero-reprediction checkpoint reuse; calibration/test orchestration pending",
+      "seconds": 4.2
+    },
+    "join_regression": {
+      "result": "1 passed",
+      "seconds": 9.67
+    },
+    "model_calibration_foundation": "PASS_SYNTHETIC_ONLY",
+    "monitor_reuse_regression": "PASS: sequential reads restart monitoring; nested reads preserve caller monitoring",
+    "next_proposal": "artifacts/v2/stage4/remaining_stage_proposal.md",
+    "pilot_report": "artifacts/v2/stage4/pilot_report.json",
+    "pilot_runner_tests": {
+      "result": "14 passed",
+      "scope": "pilot/consumer/artifact affected checks; overlaps earlier suite",
+      "seconds": 30.29
+    },
+    "pilot_status": "PASS_RESOURCE_PILOT_ONLY",
+    "practical_calibration_thresholds": "OWNER_APPROVED",
+    "publication_comparison_foundation": "PASS_SYNTHETIC_ONLY",
+    "recovery_observation": "artifacts\\v2\\stage4\\recovery_observation_20261104.json",
+    "recovery_proof": "data\\v2\\stage4\\recovery_20261104_v1\\recovery_verified.json",
+    "recovery_replayed_members": 138,
+    "recovery_root": "data\\v2\\stage4\\recovery_20261104_v1",
+    "remaining": [
+      "Full-stage controller and holdout path implementation/synthetic verification",
+      "Explicit larger fitting-sample policy and consolidated numeric grant approval",
+      "Authentic rolling validation, final fit, calibration/test evaluation and acceptance",
+      "Post-acceptance dependency-checked cleanup and handoff"
+    ],
+    "remaining_proposal_status": "OWNER_APPROVED_CONDITIONAL",
+    "replay_required_members": 138,
+    "replayed_committed_members": 47,
+    "resource_stop_reason": "additional scratch/output disk ceiling",
+    "rolling_validation_preparation": {
+      "result": "7 affected checks passed",
+      "scope": "Cached validation, direction-specific common-cell selection, checkpoint reuse and corrupted-prediction refusal; holdout and full-controller integration pending",
+      "seconds": 6.4
+    },
+    "stage3_code_hashes_unchanged": true,
+    "stage4_status": "IN_PROGRESS_FULL_AUTHENTIC",
+    "stage5_started": false,
+    "synthetic_controller_holdout_preparation": {
+      "files": [
+        "tests/v2/test_stage4_controller.py",
+        "tests/v2/test_stage4_holdout.py",
+        "tests/v2/test_calibration.py",
+        "tests/v2/test_label_maturity.py"
+      ],
+      "result": "18 passed",
+      "scope": "Logical workload/recovery preflight and separate holdout-label primitives only; full authenticated controller integration remains pending",
+      "seconds": 1.24
+    },
+    "worker_pid": 31476,
+    "worker_present": true,
+    "worker_session": 66716
+  },
+  "historical_pilot_model_fits": 2,
+  "limitations": [
+    "Snapshot-recorded ID research activity, not verified physical-station identity or calendar-total demand.",
+    "New York wall-time semantics remain OWNER_APPROVED_PROVISIONAL, not provider verified.",
+    "Serial/cross-station dependence limits interval guarantees; reported coverage is empirical.",
+    "V1 metrics remain separate historical results; no unmatched V1 accuracy claim.",
+    "Original interrupted-worker exit cause remains unverified; all failed charges and evidence retained."
+  ],
+  "remaining": [],
+  "scientific_receipt": {
+    "bytes": 973,
+    "path": "C:\\Users\\BIT\\Documents\\Repo\\bike-share-project\\bike-share-demand-forecasting\\data\\v2\\stage4\\recovery_20261104_v1\\research_acceptance_v1\\scientific_acceptance_1793908282471861100.json",
+    "sha256": "5d04d7bdb496877a4905e2b75bf5b98b09e1b8e708385e849a62159f8f88d23b"
+  },
+  "stage4_status": "PASS_RESEARCH_SCOPE",
+  "stage5_started": false,
+  "status": "PASS_RESEARCH_SCOPE",
+  "target": "SOURCE_SNAPSHOT_RECORDED_IDS_V1",
+  "test_forecast_cells": 10598400,
+  "test_partitions": 92,
+  "worker_present": false
+}

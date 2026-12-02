@@ -1,0 +1,434 @@
+[
+  {
+    "accepted_manifest": {
+      "bytes": 1483,
+      "path": "C:\\Users\\BIT\\Documents\\Repo\\bike-share-project\\bike-share-demand-forecasting\\data\\v2\\stage5\\batch1_synthetic_v1\\runs\\canonical_v1\\manifest.json",
+      "sha256": "cd7e6c0a6208f240e8b129fd12dc98038ba665e54a17bde395a2c27ad357e80d"
+    },
+    "admission": {
+      "calendar_total_coverage": "NOT_VERIFIED",
+      "considered_trips": 3,
+      "eligible_trips": 3,
+      "excluded_directional_endpoints": {
+        "arrivals": 0,
+        "departures": 0
+      },
+      "exclusions": {
+        "ELIGIBLE_INTERNAL": 3
+      },
+      "ongoing_arrival_exclusion_rate": 0.0,
+      "ongoing_excluded_arrivals": 0,
+      "otherwise_eligible_arrivals": 3,
+      "physical_identity": "NOT_VERIFIED",
+      "unresolved_time_records": 0
+    },
+    "cache_hit_verified": true,
+    "name": "canonical_v1",
+    "result": {
+      "external_in": 0,
+      "external_out": 0,
+      "final_stock": {
+        "A": 1,
+        "B": 1
+      },
+      "ledger": [
+        {
+          "event_id": "ride1:DEPARTURE",
+          "external_in_after": 0,
+          "external_in_before": 0,
+          "external_out_after": 0,
+          "external_out_before": 0,
+          "kind": "DEPARTURE",
+          "node": "A",
+          "occurrence_id": "ride1",
+          "order_key": [
+            "2026-02-15T05:01:00+00:00",
+            1,
+            "ride1",
+            "ride1:DEPARTURE"
+          ],
+          "outcome": "DEPARTURE_ACCEPTED_INTERNAL",
+          "region": "INTERNAL",
+          "ride_key": "ride1",
+          "stock_after": 0,
+          "stock_before": 1,
+          "timestamp_utc": "2026-02-15T05:01:00+00:00",
+          "transit_after": 1,
+          "transit_before": 0
+        },
+        {
+          "event_id": "ride1:RETURN",
+          "external_in_after": 0,
+          "external_in_before": 0,
+          "external_out_after": 0,
+          "external_out_before": 0,
+          "kind": "RETURN",
+          "node": "B",
+          "occurrence_id": "ride1",
+          "order_key": [
+            "2026-02-15T05:30:00+00:00",
+            0,
+            "ride1",
+            "ride1:RETURN"
+          ],
+          "outcome": "RETURN_DOCKED_INTERNAL",
+          "region": "INTERNAL",
+          "ride_key": "ride1",
+          "stock_after": 2,
+          "stock_before": 1,
+          "timestamp_utc": "2026-02-15T05:30:00+00:00",
+          "transit_after": 0,
+          "transit_before": 1
+        },
+        {
+          "event_id": "ride2:DEPARTURE",
+          "external_in_after": 0,
+          "external_in_before": 0,
+          "external_out_after": 0,
+          "external_out_before": 0,
+          "kind": "DEPARTURE",
+          "node": "A",
+          "occurrence_id": "ride2",
+          "order_key": [
+            "2026-02-15T05:40:00+00:00",
+            1,
+            "ride2",
+            "ride2:DEPARTURE"
+          ],
+          "outcome": "DEPARTURE_REJECTED_EMPTY",
+          "region": "INTERNAL",
+          "ride_key": "ride2",
+          "stock_after": 0,
+          "stock_before": 0,
+          "timestamp_utc": "2026-02-15T05:40:00+00:00",
+          "transit_after": 0,
+          "transit_before": 0
+        },
+        {
+          "event_id": "ride2:RETURN",
+          "external_in_after": 0,
+          "external_in_before": 0,
+          "external_out_after": 0,
+          "external_out_before": 0,
+          "kind": "RETURN",
+          "node": "B",
+          "occurrence_id": "ride2",
+          "order_key": [
+            "2026-02-15T05:50:00+00:00",
+            0,
+            "ride2",
+            "ride2:RETURN"
+          ],
+          "outcome": "RETURN_SUPPRESSED",
+          "region": "INTERNAL",
+          "ride_key": "ride2",
+          "stock_after": 2,
+          "stock_before": 2,
+          "timestamp_utc": "2026-02-15T05:50:00+00:00",
+          "transit_after": 0,
+          "transit_before": 0
+        },
+        {
+          "event_id": "ride3:DEPARTURE",
+          "external_in_after": 0,
+          "external_in_before": 0,
+          "external_out_after": 0,
+          "external_out_before": 0,
+          "kind": "DEPARTURE",
+          "node": "B",
+          "occurrence_id": "ride3",
+          "order_key": [
+            "2026-02-15T06:00:00+00:00",
+            1,
+            "ride3",
+            "ride3:DEPARTURE"
+          ],
+          "outcome": "DEPARTURE_ACCEPTED_INTERNAL",
+          "region": "INTERNAL",
+          "ride_key": "ride3",
+          "stock_after": 1,
+          "stock_before": 2,
+          "timestamp_utc": "2026-02-15T06:00:00+00:00",
+          "transit_after": 1,
+          "transit_before": 0
+        },
+        {
+          "event_id": "ride3:RETURN",
+          "external_in_after": 0,
+          "external_in_before": 0,
+          "external_out_after": 0,
+          "external_out_before": 0,
+          "kind": "RETURN",
+          "node": "A",
+          "occurrence_id": "ride3",
+          "order_key": [
+            "2026-02-15T06:30:00+00:00",
+            0,
+            "ride3",
+            "ride3:RETURN"
+          ],
+          "outcome": "RETURN_DOCKED_INTERNAL",
+          "region": "INTERNAL",
+          "ride_key": "ride3",
+          "stock_after": 1,
+          "stock_before": 0,
+          "timestamp_utc": "2026-02-15T06:30:00+00:00",
+          "transit_after": 0,
+          "transit_before": 1
+        }
+      ],
+      "planning_hash": "4c73737aabb2c6a857c0412ad965468288ce107b975925967ff9797bdc64210a",
+      "policy": "DIVERSION_RECORDED_ID_REPLAY_V1",
+      "replay_hash": "e5028320b01dc9a6d3e47e97608fab0a2ef8dfbd7c4762e35dca5bbe0162ec4d",
+      "summary": {
+        "accepted_departures": 2,
+        "external_returns_rejected": 0,
+        "full_dock_return_rate": 0.0,
+        "full_dock_returns": 0,
+        "internal_diversions": 0,
+        "offered_events": 6,
+        "outstanding_internal_trips": 0,
+        "queue_status": "NOT_APPLICABLE",
+        "rejected_departures": 1,
+        "rental_rejection_rate": 0.3333333333333333,
+        "successful_returns": 2,
+        "suppressed_returns": 1
+      },
+      "transit_ids": []
+    },
+    "scenario": {
+      "capacities": {
+        "A": 2,
+        "B": 2
+      },
+      "end": "2026-02-16T05:00:00+00:00",
+      "initial_stock": {
+        "A": 1,
+        "B": 1
+      },
+      "inventory_basis": "SYNTHETIC",
+      "node_basis": "RECORDED_SOURCE_IDS_NOT_VERIFIED_PHYSICAL_STATIONS",
+      "origin": "2026-02-15T05:00:00+00:00",
+      "policy": "DIVERSION_RECORDED_ID_REPLAY_V1",
+      "scenario_id": "canonical_v1",
+      "seed": 42,
+      "tie_order": "RETURNS_FIRST"
+    },
+    "validation": {
+      "capacity_violations": 0,
+      "claim": "Synthetic replay mechanics, not observed service failures",
+      "conservation_violations": 0,
+      "events_checked": 6,
+      "planning_hash": "4c73737aabb2c6a857c0412ad965468288ce107b975925967ff9797bdc64210a",
+      "replay_hash": "e5028320b01dc9a6d3e47e97608fab0a2ef8dfbd7c4762e35dca5bbe0162ec4d",
+      "result_hash": "e36951e510a4f274bb1f8871d09c147d8d0d05425e6ee60b3613938b1c98ec8f",
+      "status": "PASS_SYNTHETIC_REPLAY"
+    }
+  },
+  {
+    "accepted_manifest": {
+      "bytes": 1479,
+      "path": "C:\\Users\\BIT\\Documents\\Repo\\bike-share-project\\bike-share-demand-forecasting\\data\\v2\\stage5\\batch1_synthetic_v1\\runs\\boundary_v1\\manifest.json",
+      "sha256": "7d743a49c204b1920561ea6bdd48f9cc4003097b0a70269545d254f84aa0ae03"
+    },
+    "admission": {
+      "calendar_total_coverage": "NOT_VERIFIED",
+      "considered_trips": 6,
+      "eligible_trips": 4,
+      "excluded_directional_endpoints": {
+        "arrivals": 2,
+        "departures": 0
+      },
+      "exclusions": {
+        "ELIGIBLE_INFLOW": 2,
+        "ELIGIBLE_INTERNAL": 1,
+        "ELIGIBLE_OUTFLOW": 1,
+        "PRE_ORIGIN_UNDERWAY": 1,
+        "UNRESOLVED_ENDPOINT": 1
+      },
+      "ongoing_arrival_exclusion_rate": 0.25,
+      "ongoing_excluded_arrivals": 1,
+      "otherwise_eligible_arrivals": 4,
+      "physical_identity": "NOT_VERIFIED",
+      "unresolved_time_records": 0
+    },
+    "cache_hit_verified": true,
+    "name": "boundary_v1",
+    "result": {
+      "external_in": 1,
+      "external_out": 2,
+      "final_stock": {
+        "A": 0,
+        "B": 1
+      },
+      "ledger": [
+        {
+          "event_id": "internal:DEPARTURE",
+          "external_in_after": 0,
+          "external_in_before": 0,
+          "external_out_after": 0,
+          "external_out_before": 0,
+          "kind": "DEPARTURE",
+          "node": "A",
+          "occurrence_id": "internal",
+          "order_key": [
+            "2026-02-15T05:01:00+00:00",
+            1,
+            "internal",
+            "internal:DEPARTURE"
+          ],
+          "outcome": "DEPARTURE_ACCEPTED_INTERNAL",
+          "region": "INTERNAL",
+          "ride_key": "internal",
+          "stock_after": 0,
+          "stock_before": 1,
+          "timestamp_utc": "2026-02-15T05:01:00+00:00",
+          "transit_after": 1,
+          "transit_before": 0
+        },
+        {
+          "event_id": "internal:RETURN",
+          "external_in_after": 0,
+          "external_in_before": 0,
+          "external_out_after": 1,
+          "external_out_before": 0,
+          "kind": "RETURN",
+          "node": "B",
+          "occurrence_id": "internal",
+          "order_key": [
+            "2026-02-15T05:05:00+00:00",
+            0,
+            "internal",
+            "internal:RETURN"
+          ],
+          "outcome": "RETURN_DIVERTED_FULL",
+          "region": "INTERNAL",
+          "ride_key": "internal",
+          "stock_after": 1,
+          "stock_before": 1,
+          "timestamp_utc": "2026-02-15T05:05:00+00:00",
+          "transit_after": 0,
+          "transit_before": 1
+        },
+        {
+          "event_id": "incoming:RETURN",
+          "external_in_after": 1,
+          "external_in_before": 0,
+          "external_out_after": 1,
+          "external_out_before": 1,
+          "kind": "RETURN",
+          "node": "A",
+          "occurrence_id": "incoming",
+          "order_key": [
+            "2026-02-15T05:06:00+00:00",
+            0,
+            "incoming",
+            "incoming:RETURN"
+          ],
+          "outcome": "RETURN_DOCKED_EXTERNAL",
+          "region": "INFLOW",
+          "ride_key": "incoming",
+          "stock_after": 1,
+          "stock_before": 0,
+          "timestamp_utc": "2026-02-15T05:06:00+00:00",
+          "transit_after": 0,
+          "transit_before": 0
+        },
+        {
+          "event_id": "full_external:RETURN",
+          "external_in_after": 1,
+          "external_in_before": 1,
+          "external_out_after": 1,
+          "external_out_before": 1,
+          "kind": "RETURN",
+          "node": "B",
+          "occurrence_id": "full_external",
+          "order_key": [
+            "2026-02-15T05:07:00+00:00",
+            0,
+            "full_external",
+            "full_external:RETURN"
+          ],
+          "outcome": "EXTERNAL_RETURN_REJECTED_FULL",
+          "region": "INFLOW",
+          "ride_key": "full_external",
+          "stock_after": 1,
+          "stock_before": 1,
+          "timestamp_utc": "2026-02-15T05:07:00+00:00",
+          "transit_after": 0,
+          "transit_before": 0
+        },
+        {
+          "event_id": "outgoing:DEPARTURE",
+          "external_in_after": 1,
+          "external_in_before": 1,
+          "external_out_after": 2,
+          "external_out_before": 1,
+          "kind": "DEPARTURE",
+          "node": "A",
+          "occurrence_id": "outgoing",
+          "order_key": [
+            "2026-02-15T05:08:00+00:00",
+            1,
+            "outgoing",
+            "outgoing:DEPARTURE"
+          ],
+          "outcome": "DEPARTURE_ACCEPTED_EXTERNAL",
+          "region": "OUTFLOW",
+          "ride_key": "outgoing",
+          "stock_after": 0,
+          "stock_before": 1,
+          "timestamp_utc": "2026-02-15T05:08:00+00:00",
+          "transit_after": 0,
+          "transit_before": 0
+        }
+      ],
+      "planning_hash": "0cb02dc967b4d3166277bc951440dd863c2175251ee0b48d0602023dba08dda7",
+      "policy": "DIVERSION_RECORDED_ID_REPLAY_V1",
+      "replay_hash": "cc75ea40096a5fc6a25d350df0ff942307591488de7d2e584392e83ed456dd27",
+      "summary": {
+        "accepted_departures": 2,
+        "external_returns_rejected": 1,
+        "full_dock_return_rate": 0.6666666666666666,
+        "full_dock_returns": 2,
+        "internal_diversions": 1,
+        "offered_events": 5,
+        "outstanding_internal_trips": 0,
+        "queue_status": "NOT_APPLICABLE",
+        "rejected_departures": 0,
+        "rental_rejection_rate": 0.0,
+        "successful_returns": 1,
+        "suppressed_returns": 0
+      },
+      "transit_ids": []
+    },
+    "scenario": {
+      "capacities": {
+        "A": 2,
+        "B": 1
+      },
+      "end": "2026-02-16T05:00:00+00:00",
+      "initial_stock": {
+        "A": 1,
+        "B": 1
+      },
+      "inventory_basis": "SYNTHETIC",
+      "node_basis": "RECORDED_SOURCE_IDS_NOT_VERIFIED_PHYSICAL_STATIONS",
+      "origin": "2026-02-15T05:00:00+00:00",
+      "policy": "DIVERSION_RECORDED_ID_REPLAY_V1",
+      "scenario_id": "boundary_v1",
+      "seed": 42,
+      "tie_order": "RETURNS_FIRST"
+    },
+    "validation": {
+      "capacity_violations": 0,
+      "claim": "Synthetic replay mechanics, not observed service failures",
+      "conservation_violations": 0,
+      "events_checked": 5,
+      "planning_hash": "0cb02dc967b4d3166277bc951440dd863c2175251ee0b48d0602023dba08dda7",
+      "replay_hash": "cc75ea40096a5fc6a25d350df0ff942307591488de7d2e584392e83ed456dd27",
+      "result_hash": "8da31e65ddff87b3f09e26edd6c9affa74587fd746d8ab4b3a04a6e75a68c5b2",
+      "status": "PASS_SYNTHETIC_REPLAY"
+    }
+  }
+]

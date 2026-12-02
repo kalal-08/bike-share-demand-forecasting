@@ -1,0 +1,34 @@
+{
+  "amendment": {
+    "additional_rows": 110400,
+    "failed_reservations_preserved": true,
+    "new_forecast_row_limit": 230400,
+    "original_authorization_sha256": "f4e7f822e3ad31ba5e51e162d4ee7b62d2dcf651aafe17401706cb66abdc3483",
+    "other_limits_changed": false,
+    "owner_response": "Approve row increase; keep other limits",
+    "recorded_epoch": 1793962401.2790337,
+    "runtime_extended": false,
+    "scope": "ONE_CORRECTED_READ_OF_SAME_JULY_FORECAST_OBJECT",
+    "status": "OWNER_APPROVED"
+  },
+  "original_authorization_sha256": "f4e7f822e3ad31ba5e51e162d4ee7b62d2dcf651aafe17401706cb66abdc3483",
+  "planning_checkpoint": {
+    "coordinate_use": "DISPLAY_ONLY_AFTER_FREEZE",
+    "planning_hash": "2b89aed66ef68fab1b5f1d67370c3fdcb4b19182c58d41cb73e287741f9251be",
+    "plans": {
+      "bytes": 1398,
+      "path": "C:\\Users\\BIT\\Documents\\Repo\\bike-share-project\\bike-share-demand-forecasting\\data\\v2\\stage6\\batch2_july_v1\\plans\\manifest.json",
+      "sha256": "3372c55ea51dbed29cc10b27301129377233a270b276ef775d2bb8d47fc5e82c"
+    },
+    "source_rows_at_freeze": 0,
+    "status": "FROZEN_BEFORE_EVALUATION"
+  },
+  "remaining_scope": "One July extraction and three cached policy evaluations; no Batch3/Stage7",
+  "route": "A_SYNTHETIC_COST1_W100_100_1",
+  "status": "JULY_PILOT_RUNNING_AFTER_APPROVED_ROW_AMENDMENT",
+  "worker": {
+    "created": 1793962401.8310864,
+    "pid": 31968,
+    "status": "RUNNING"
+  }
+}

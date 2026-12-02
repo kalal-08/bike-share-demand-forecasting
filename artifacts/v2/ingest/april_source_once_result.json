@@ -1,0 +1,99 @@
+{
+  "date": "2026-10-23",
+  "status": "BLOCKED_UNCHECKPOINTED_IDENTITY_AFTER_ORDERING_CHECK",
+  "scope": "APRIL_ONLY_SOURCE_ONCE_V1",
+  "stage0": "CONDITIONAL_PASS",
+  "stage1": "IN_PROGRESS",
+  "stage2_started": false,
+  "source_csv_rows_parsed": 0,
+  "new_source_row_reservations": 0,
+  "downloads": 0,
+  "new_parquet_copies": 0,
+  "pilot_manifest_published": false,
+  "identity_builds_started": 1,
+  "identity_rebuilds": 0,
+  "initial_identity_build_allowance_exhausted": true,
+  "bridge": {
+    "status": "PASS",
+    "seconds": 5.633335800026543,
+    "original_code_recipe_files_authenticated": 8,
+    "original_april_output_files_authenticated": 4
+  },
+  "failure": {
+    "phase": "identity_generation_and_independent_verification",
+    "seconds": 36.07306760002393,
+    "message": "ValueError: source ordinal or month differs from append-only admission order",
+    "committed_identity_rows": 73728,
+    "completed_identity_descriptor": false,
+    "observed_boundary": {
+      "group": 1,
+      "ordinal_rows_inspected_read_only": 66000,
+      "first_position": 75207,
+      "actual_record_index": 75208,
+      "minimum": 66001,
+      "maximum": 132000,
+      "unique": 66000,
+      "missing_expected_ordinals": 0
+    },
+    "assessment": "The examined row group is a complete permutation, not physically ordinal-sorted. Library enforces physical order, although ADR-0010 defines stable logical identity. No evidence here of missing records or corrupt timestamps; full source-once equivalence remains unverified."
+  },
+  "not_completed": [
+    "independent identity verification",
+    "all accepted logical projection comparisons",
+    "authentic version-pinned collection reading",
+    "authentic cache reuse",
+    "accepted manifest publication",
+    "full end-to-end capacity benchmark"
+  ],
+  "tests": {
+    "v2_full": 147,
+    "v1_and_stage0": 113,
+    "focused_after_sampler_changes": 12,
+    "synthetic_seconds_conservatively_measured": 223.2397366,
+    "synthetic_reserved_seconds": 600,
+    "synthetic_suite_peak_rss": "NOT_VERIFIED"
+  },
+  "accounting": {
+    "prior_stage1_seconds": 22173.271680399776,
+    "authentic_attempts_charged_seconds": 186.38716160005424,
+    "post_failure_diagnosis_charged_seconds": 2,
+    "post_failure_preservation_reserved_seconds": 10,
+    "pilot_authentic_and_handoff_charge_seconds": 198.38716160005424,
+    "pilot_total_charged_seconds": 798.3871616000542,
+    "stage1_cumulative_charged_seconds": 22971.65884199983,
+    "execution_limit_seconds": 7200,
+    "unused_seconds_not_rebuild_authority": 6401.612838399946,
+    "cumulative_row_reservations": 22516000,
+    "refunds": 0
+  },
+  "resources": {
+    "authentic_peak_rss_bytes": 255324160,
+    "sampled_authentic_peak_owned_bytes": 399412062,
+    "sampled_authentic_peak_temporary_bytes": 12845,
+    "sampled_authentic_peak_total_stage1_bytes": 16627541814,
+    "post_failure_total_stage1_bytes": 16628017259,
+    "post_failure_owned_pilot_bytes": 399888221,
+    "sampled_min_available_ram": 8473128960,
+    "sampled_min_free_disk": 129492758528,
+    "sampling_caveat": "Peaks sampled, not byte-perfect allocator guarantees. Synthetic suite peak RSS was not continuously recorded; no full pilot PASS is claimed."
+  },
+  "preservation": {
+    "seconds": 2.7678477,
+    "original_file_metadata_count": 399,
+    "metadata_mismatches": [],
+    "small_pin_mismatches": [],
+    "april_output_hash_mismatches": [],
+    "total_stage1_bytes": 16628017259,
+    "owned_pilot_bytes": 399888221,
+    "free_disk_bytes": 129497677824,
+    "available_ram_bytes": 9017913344,
+    "workers": [],
+    "writer_lock": false,
+    "accepted_manifest": false,
+    "identity_descriptor": false,
+    "branch": "stage/0-admission",
+    "head": "f8b86c7141642e7b3f51451bd76b1e5b291ab07b",
+    "staged": null
+  },
+  "required_next_authority": "Correct and test bounded logical ordering, preserve the failed identity and all receipts, then explicitly authorize one additional initial identity build. Remaining time is not permission to rebuild an uncheckpointed output. No May/June or 21-month execution authorized."
+}

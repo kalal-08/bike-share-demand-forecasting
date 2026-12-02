@@ -1,0 +1,243 @@
+{
+  "status": "PASS_PILOT_ONLY",
+  "output": {
+    "path": "C:\\Users\\BIT\\Documents\\Repo\\bike-share-project\\bike-share-demand-forecasting\\data\\v2\\stage3\\pilot_20261102_v1\\accepted_pilot\\manifest.json",
+    "bytes": 9171,
+    "sha256": "e6864a19fe93337bcd27155bae5524b512ae3134d3b78ed1f80a88e1b88aadd6"
+  },
+  "rows": {
+    "features.parquet": 96,
+    "leads.parquet": 2304
+  },
+  "source_row_reservations": 3504000,
+  "cache_additional_source_rows": 0,
+  "counters": {
+    "hash_bytes": 728161,
+    "origin_rows": 96,
+    "lead_rows": 2304,
+    "input_rows": 3504000,
+    "input_bytes": 12942422,
+    "derived_rows": 61416
+  },
+  "resources": {
+    "runtime_seconds": 9.287492043105885,
+    "peak_rss_bytes": 145321984,
+    "peak_additional_disk_bytes": 827993,
+    "minimum_free_disk_bytes": 75164209152,
+    "minimum_available_ram_bytes": 6931169280,
+    "rss_includes_processing_children": true
+  },
+  "pilot_population": {
+    "minimum": 1,
+    "observed": 48
+  },
+  "baseline_common_pooled_summary": [
+    {
+      "absolute_error_sum": 4663.0,
+      "baseline": "persistence",
+      "direction": "arrivals",
+      "excluded": 0,
+      "fold_id": null,
+      "label_eligible": 1152,
+      "lead": null,
+      "mae": 4.047743055555555,
+      "n": 1152,
+      "population": "COMMON",
+      "prediction_eligible": 1152,
+      "rmse": 5.226385382524587,
+      "scheduled": 1152,
+      "squared_error_sum": 31467.0,
+      "sum_actual": 4517,
+      "wape_percent": 103.23223378348462,
+      "wape_status": "AVAILABLE"
+    },
+    {
+      "absolute_error_sum": 4709.0,
+      "baseline": "persistence",
+      "direction": "departures",
+      "excluded": 0,
+      "fold_id": null,
+      "label_eligible": 1152,
+      "lead": null,
+      "mae": 4.087673611111111,
+      "n": 1152,
+      "population": "COMMON",
+      "prediction_eligible": 1152,
+      "rmse": 5.245120086539699,
+      "scheduled": 1152,
+      "squared_error_sum": 31693.0,
+      "sum_actual": 4637,
+      "wape_percent": 101.55272805693336,
+      "wape_status": "AVAILABLE"
+    },
+    {
+      "absolute_error_sum": 2192.0,
+      "baseline": "utc_day",
+      "direction": "arrivals",
+      "excluded": 0,
+      "fold_id": null,
+      "label_eligible": 1152,
+      "lead": null,
+      "mae": 1.9027777777777777,
+      "n": 1152,
+      "population": "COMMON",
+      "prediction_eligible": 1152,
+      "rmse": 3.0089565374801355,
+      "scheduled": 1152,
+      "squared_error_sum": 10430.0,
+      "sum_actual": 4517,
+      "wape_percent": 48.527783927385435,
+      "wape_status": "AVAILABLE"
+    },
+    {
+      "absolute_error_sum": 2515.0,
+      "baseline": "utc_day",
+      "direction": "departures",
+      "excluded": 0,
+      "fold_id": null,
+      "label_eligible": 1152,
+      "lead": null,
+      "mae": 2.1831597222222223,
+      "n": 1152,
+      "population": "COMMON",
+      "prediction_eligible": 1152,
+      "rmse": 3.027793705360757,
+      "scheduled": 1152,
+      "squared_error_sum": 10561.0,
+      "sum_actual": 4637,
+      "wape_percent": 54.23765365538063,
+      "wape_status": "AVAILABLE"
+    },
+    {
+      "absolute_error_sum": 2745.0,
+      "baseline": "utc_week",
+      "direction": "arrivals",
+      "excluded": 0,
+      "fold_id": null,
+      "label_eligible": 1152,
+      "lead": null,
+      "mae": 2.3828125,
+      "n": 1152,
+      "population": "COMMON",
+      "prediction_eligible": 1152,
+      "rmse": 3.5065662612368307,
+      "scheduled": 1152,
+      "squared_error_sum": 14165.0,
+      "sum_actual": 4517,
+      "wape_percent": 60.77042284702236,
+      "wape_status": "AVAILABLE"
+    },
+    {
+      "absolute_error_sum": 2652.0,
+      "baseline": "utc_week",
+      "direction": "departures",
+      "excluded": 0,
+      "fold_id": null,
+      "label_eligible": 1152,
+      "lead": null,
+      "mae": 2.3020833333333335,
+      "n": 1152,
+      "population": "COMMON",
+      "prediction_eligible": 1152,
+      "rmse": 3.352289847585113,
+      "scheduled": 1152,
+      "squared_error_sum": 12946.0,
+      "sum_actual": 4637,
+      "wape_percent": 57.192150097045506,
+      "wape_status": "AVAILABLE"
+    },
+    {
+      "absolute_error_sum": 3746.499999999995,
+      "baseline": "recent_average",
+      "direction": "arrivals",
+      "excluded": 0,
+      "fold_id": null,
+      "label_eligible": 1152,
+      "lead": null,
+      "mae": 3.2521701388888844,
+      "n": 1152,
+      "population": "COMMON",
+      "prediction_eligible": 1152,
+      "rmse": 3.8901427170216185,
+      "scheduled": 1152,
+      "squared_error_sum": 17433.458333333383,
+      "sum_actual": 4517,
+      "wape_percent": 82.9422182864732,
+      "wape_status": "AVAILABLE"
+    },
+    {
+      "absolute_error_sum": 3828.8333333333267,
+      "baseline": "recent_average",
+      "direction": "departures",
+      "excluded": 0,
+      "fold_id": null,
+      "label_eligible": 1152,
+      "lead": null,
+      "mae": 3.3236400462962905,
+      "n": 1152,
+      "population": "COMMON",
+      "prediction_eligible": 1152,
+      "rmse": 4.053604934248402,
+      "scheduled": 1152,
+      "squared_error_sum": 18929.333333333365,
+      "sum_actual": 4637,
+      "wape_percent": 82.57134641650478,
+      "wape_status": "AVAILABLE"
+    }
+  ],
+  "full_stage3_pass": false,
+  "human_review": "AWAITING_REVIEW",
+  "review_file": "data\\v2\\stage3\\pilot_20261102_v1\\two_origin_review.json",
+  "phase_timings": {
+    "operations": [
+      {
+        "operation": "prior_authentication_proofs",
+        "seconds": 0.6788716999581084,
+        "started_monotonic": 336908.9567733,
+        "status": "PASS"
+      },
+      {
+        "operation": "input_admission",
+        "seconds": 1.9874020999995992,
+        "started_monotonic": 336909.6452949,
+        "status": "PASS"
+      },
+      {
+        "operation": "scoped_input_projection",
+        "seconds": 0.9207816999987699,
+        "started_monotonic": 336911.6962842,
+        "status": "PASS"
+      },
+      {
+        "operation": "origin_features",
+        "seconds": 0.0658263000077568,
+        "started_monotonic": 336912.6684753,
+        "status": "PASS"
+      },
+      {
+        "operation": "leads_baselines_labels",
+        "seconds": 0.17382050002925098,
+        "started_monotonic": 336912.7461837,
+        "status": "PASS"
+      },
+      {
+        "operation": "verification_publication",
+        "seconds": 1.343087299959734,
+        "started_monotonic": 336912.9341457,
+        "status": "PASS"
+      },
+      {
+        "operation": "prior_authentication_proofs",
+        "seconds": 0.45440529996994883,
+        "started_monotonic": 336914.992091,
+        "status": "PASS"
+      },
+      {
+        "operation": "input_admission",
+        "seconds": 2.3854856000398286,
+        "started_monotonic": 336915.456509,
+        "status": "PASS"
+      }
+    ]
+  }
+}

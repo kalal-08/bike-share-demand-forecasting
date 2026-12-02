@@ -1,0 +1,222 @@
+{
+  "accepted": {
+    "bytes": 2433,
+    "path": "C:\\Users\\BIT\\Documents\\Repo\\bike-share-project\\bike-share-demand-forecasting\\data\\v2\\stage1\\october_202410_1\\accepted\\manifest.json",
+    "sha256": "2361ff2dd7d1d83a8ffcbab8a6c55afc0c21ab167e833acee768569ed811457d"
+  },
+  "archive_http_requests": 2,
+  "authentic_worker_resources": {
+    "charged_goal_elapsed_seconds": 7763.582865953445,
+    "minimum_available_ram_bytes": 6725451776,
+    "minimum_free_disk_bytes": 126666305536,
+    "peak_additional_disk_bytes": 21504489292,
+    "peak_rss_bytes": 335417344,
+    "rss_includes_processing_children": true,
+    "runtime_seconds": 5373.2067632,
+    "sampled_peak_all_owned_bytes": 2851147099,
+    "sampled_peak_external_raw_bytes": 1006602893,
+    "sampled_peak_owned_bytes": 1844544206,
+    "sampled_peak_temporary_bytes": 23038563,
+    "sampled_peak_total_stage1_bytes": 21504489292
+  },
+  "cached_accepted_months": 4,
+  "calendar_window_complete": "NOT_VERIFIED",
+  "charged_goal_seconds_at_validation": 10307.808659791946,
+  "cleanup": {
+    "deleted_bytes": 22391541,
+    "deleted_files": 1380,
+    "post_cleanup_source_and_public_cache": true,
+    "runtime_seconds": 163.91769270000077,
+    "zero_deletion_receipt_preserved": true
+  },
+  "counts": {
+    "affected_parent_decision_count": 0,
+    "affected_parent_decisions": [],
+    "affected_parent_decisions_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "calendar_window_complete": "NOT_VERIFIED",
+    "cumulative_endpoint_rows": 38179542,
+    "cumulative_outcomes": {
+      "CANONICAL": 19089230,
+      "CONFLICTING_RIDE_ID": 58,
+      "EXACT_DUPLICATE": 483
+    },
+    "cumulative_rows": 19089771,
+    "historical_station_validity": "NOT_VERIFIED",
+    "logical_sha256": "fbd965f8c2f7ef04dfdc162bc6f2d8f88c5cd0b7848fc2e2f24d414de13e9dc5",
+    "manifest": {
+      "bytes": 2433,
+      "path": "C:\\Users\\BIT\\Documents\\Repo\\bike-share-project\\bike-share-demand-forecasting\\data\\v2\\stage1\\october_202410_1\\accepted\\manifest.json",
+      "sha256": "2361ff2dd7d1d83a8ffcbab8a6c55afc0c21ab167e833acee768569ed811457d"
+    },
+    "member_counts": {
+      "202410-citibike-tripdata_1.csv": 1000000,
+      "202410-citibike-tripdata_2.csv": 1000000,
+      "202410-citibike-tripdata_3.csv": 1000000,
+      "202410-citibike-tripdata_4.csv": 1000000,
+      "202410-citibike-tripdata_5.csv": 1000000,
+      "202410-citibike-tripdata_6.csv": 150054
+    },
+    "monthly_endpoint_rows": 10300108,
+    "monthly_outcomes": {
+      "CANONICAL": 5150054
+    },
+    "monthly_rows": 5150054,
+    "parent_adjustments": {},
+    "production_eligible_counts": "NULL",
+    "quality": [
+      {
+        "count": 5134446,
+        "direction": "arrivals",
+        "identity_status": "HISTORICAL_VALIDITY_UNVERIFIED",
+        "raw_id_time_candidate": true,
+        "time_status": "UNAMBIGUOUS"
+      },
+      {
+        "count": 15608,
+        "direction": "arrivals",
+        "identity_status": "MISSING_STATION_ID",
+        "raw_id_time_candidate": false,
+        "time_status": "UNAMBIGUOUS"
+      },
+      {
+        "count": 5145472,
+        "direction": "departures",
+        "identity_status": "HISTORICAL_VALIDITY_UNVERIFIED",
+        "raw_id_time_candidate": true,
+        "time_status": "UNAMBIGUOUS"
+      },
+      {
+        "count": 4582,
+        "direction": "departures",
+        "identity_status": "MISSING_STATION_ID",
+        "raw_id_time_candidate": false,
+        "time_status": "UNAMBIGUOUS"
+      }
+    ],
+    "quality_ledger": "Manifest-bound read_collection(kind=quality), preserving per-endpoint provenance",
+    "scope": "SOURCE_SNAPSHOT_ONLY",
+    "status": "PASS",
+    "verifier_sha256": "d46706d9abf4efb148e33a7447fa97de217da9938ef6686cf47ee26bb38b39ad"
+  },
+  "cumulative_row_reservations": 27672000,
+  "downloaded_payload_reserved_bytes": 1007717026,
+  "full_stage1_pass": false,
+  "historical_station_validity": "NOT_VERIFIED",
+  "metadata_requests": 2,
+  "new_row_reservations": 5156000,
+  "next_proposal": "remaining20_execution_plan.md",
+  "original_goal_seconds_ceiling": 14400,
+  "parent": {
+    "path": "C:\\Users\\BIT\\Documents\\Repo\\bike-share-project\\bike-share-demand-forecasting\\data\\v2\\stage1\\source_once_june_v2\\accepted\\manifest.json",
+    "sha256": "a577d839a48ba53f0cf3055942f94e4050eef179ee419587d285bbe280db0dc4"
+  },
+  "phase_timings": {
+    "operations": [
+      {
+        "operation": "parent_authentication",
+        "seconds": 17.069035299999086,
+        "started_monotonic": 27053.4941133,
+        "status": "PASS"
+      },
+      {
+        "operation": "acquisition",
+        "seconds": 716.0045941999997,
+        "started_monotonic": 27107.492255,
+        "status": "PASS"
+      },
+      {
+        "operation": "member_byte_integrity",
+        "seconds": 6.621070100001816,
+        "started_monotonic": 27823.523985,
+        "status": "PASS"
+      },
+      {
+        "operation": "source_parse",
+        "seconds": 594.9986260999976,
+        "started_monotonic": 27830.1687667,
+        "status": "PASS"
+      },
+      {
+        "operation": "logical_ordering",
+        "seconds": 96.3766813000002,
+        "started_monotonic": 28425.195576,
+        "status": "PASS"
+      },
+      {
+        "operation": "identity_and_independent_verification",
+        "seconds": 3522.7068959999997,
+        "started_monotonic": 28521.599438,
+        "status": "PASS"
+      },
+      {
+        "operation": "endpoint_reconciliation",
+        "seconds": 350.94735840000067,
+        "started_monotonic": 32044.3331775,
+        "status": "PASS"
+      },
+      {
+        "operation": "candidate_cache_zero_source_reparse",
+        "seconds": 19.30319380000219,
+        "started_monotonic": 32395.3023535,
+        "status": "PASS"
+      },
+      {
+        "operation": "public_cache_zero_source_reparse",
+        "seconds": 8.751947600001586,
+        "started_monotonic": 32414.6584222,
+        "status": "PASS"
+      }
+    ]
+  },
+  "post_cleanup_storage": {
+    "free_disk_bytes": 131535101952,
+    "october_workspace_bytes": 1806836278,
+    "raw_zip_bytes": 3139418180,
+    "raw_zips": [
+      {
+        "bytes": 1006602893,
+        "path": "C:\\Users\\BIT\\Documents\\Repo\\bike-share-project\\bike-share-demand-forecasting\\data\\raw\\202410-citibike-tripdata.zip"
+      },
+      {
+        "bytes": 164592563,
+        "path": "C:\\Users\\BIT\\Documents\\Repo\\bike-share-project\\bike-share-demand-forecasting\\data\\raw\\202604-citibike-tripdata.zip"
+      },
+      {
+        "bytes": 916981226,
+        "path": "C:\\Users\\BIT\\Documents\\Repo\\bike-share-project\\bike-share-demand-forecasting\\data\\raw\\202605-citibike-tripdata.zip"
+      },
+      {
+        "bytes": 1051241498,
+        "path": "C:\\Users\\BIT\\Documents\\Repo\\bike-share-project\\bike-share-demand-forecasting\\data\\raw\\202606-citibike-tripdata.zip"
+      }
+    ],
+    "stage1_retained_bytes": 21466780669,
+    "temporary_bytes": 220
+  },
+  "preservation": {
+    "branch": "stage/0-admission",
+    "head": "f8b86c7141642e7b3f51451bd76b1e5b291ab07b",
+    "index_empty": true,
+    "intentionally_updated": 10,
+    "missing": 0,
+    "preexisting_files": 275,
+    "unchanged": 265
+  },
+  "production_eligible_counts": "NULL",
+  "provider_timezone_verified": false,
+  "remaining_months": 20,
+  "remaining_queue_authorized": false,
+  "report": "october_pilot_report.md",
+  "source_rows_parsed": 5150054,
+  "stage0": "CONDITIONAL_PASS",
+  "stage1": "IN_PROGRESS",
+  "stage2": "NOT_STARTED",
+  "status": "PASS_SOURCE_SNAPSHOT_ONLY_AND_SCOPED_CLOSEOUT",
+  "target_months": 24,
+  "tests": {
+    "cleanup_focused_passed": 19,
+    "focused_overlaps_broad": true,
+    "v1_stage0_separate_passed": 113,
+    "v2_broad_passed": 223
+  }
+}

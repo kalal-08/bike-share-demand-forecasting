@@ -1,0 +1,22 @@
+{
+  "date": "2026-10-20",
+  "branch": "stage/0-admission",
+  "head": "f8b86c7",
+  "source_time_policy_version": "NY_WALL_PROVISIONAL_V1",
+  "policy_basis": "OWNER_APPROVED_PROVISIONAL",
+  "provider_timezone_verified": false,
+  "commands": [
+    {"command": ".venv/Scripts/python.exe -m pytest tests/test_stage0_followup.py -q", "phase": "before implementation", "exit_code": 1, "result": "10 failed, 5 passed; expected missing accepted-policy/grid/baseline functionality"},
+    {"command": ".venv/Scripts/python.exe -m pytest tests/test_stage0_followup.py -q", "phase": "after implementation", "exit_code": 0, "result": "15 passed in 0.14s"},
+    {"command": ".venv-v2/Scripts/python.exe -m scripts.stage0_followup --approved-spike", "phase": "initial and final bounded spike", "exit_code": 0, "executions": 2, "result": "Both reports CONDITIONAL_PASS; initial evidence preserved, final private grid includes explicit ambiguity flag; 10000 parsed rows charged, zero download bytes"},
+    {"command": ".venv/Scripts/python.exe -m pytest tests/test_stage0_followup.py tests/test_stage0_audit.py -q", "exit_code": 0, "result": "26 passed in 1.52s"},
+    {"command": ".venv/Scripts/python.exe -m pytest -q", "exit_code": 0, "result": "39 passed in 12.59s"},
+    {"command": "git diff --check", "exit_code": 0, "result": "No whitespace errors; existing CSV line-ending normalization warnings only"},
+    {"command": "git diff --name-only -- src sql requirements.txt .github/workflows tests/test_evaluate.py tests/test_features.py tests/test_load_trips.py tests/test_models.py tests/test_rebalancing.py", "exit_code": 0, "result": "Empty output; V1 protected paths unchanged"},
+    {"command": "git diff --cached --name-only", "exit_code": 0, "result": "Empty output; index untouched"},
+    {"command": "git check-ignore data/v2/stage0/approved_timestamp_rows.parquet data/v2/stage0/approved_station_hours.parquet", "exit_code": 0, "result": "Both private Parquet outputs ignored"},
+    {"command": "Read-only Python/Polars evidence assertions", "exit_code": 0, "result": "30 evidence JSON files parse; private SHA-256 hashes match; 13440 NULL grid counts, 8 explicit ambiguity flags, 24 unassigned endpoint UTC values and OWNER_APPROVED_PROVISIONAL labels reconcile"}
+  ],
+  "not_run": ["model training", "simulator replay", "source downloads", "database writes", "actual Linux runtime or CI", "full-member throughput", "Stage 1", "git staging/commit/push/merge"],
+  "remaining_condition": "Positive eligible real-source baseline NOT_VERIFIED; partial-source station-hours have NULL counts and zero evaluation denominator"
+}

@@ -1,0 +1,60 @@
+{
+  "status": "STOPPED_GRANT_EXPIRED_RECOVERY_REQUIRED",
+  "observed_epoch": 1793896025.7040381,
+  "terminal_session": {
+    "session_id": 6961,
+    "exit_code": 1,
+    "output_available": false
+  },
+  "worker_pid": 8472,
+  "worker_present": false,
+  "exit_cause": "NOT_VERIFIED; monitor host generation reset observed, but no worker traceback or new resource-stop receipt is available",
+  "authorization_sha256": "e1fc6c62f89d552869d2b15ae39ff476083ccaf749dc99714bb26f0dde655cd3",
+  "authorization_expires_epoch": 1793886633.4290543,
+  "last_progress": {
+    "completed_partitions": 69,
+    "counters": {
+      "derived_rows": 2328475594,
+      "hash_bytes": 23470344555,
+      "input_bytes": 2250444623,
+      "input_rows": 541444800,
+      "model_fits": 8,
+      "prediction_rows": 25224000,
+      "training_rows": 1600000
+    },
+    "elapsed_seconds": 16137.83369069721,
+    "phase": "TEST"
+  },
+  "current_counters": {
+    "derived_rows": 2328475594,
+    "hash_bytes": 23470344555,
+    "input_bytes": 2250444623,
+    "input_rows": 541444800,
+    "model_fits": 8,
+    "prediction_rows": 25224000,
+    "training_rows": 1600000
+  },
+  "cumulative_authentication_ceiling": 30973253137,
+  "remaining_authentication_bytes": 7502908582,
+  "completed_test_exports": 69,
+  "completed_test_materializations": 69,
+  "next_partition_source_intent_exists": false,
+  "remaining_nominal_holdout": {
+    "input_rows": 80592000,
+    "input_bytes": 297675706,
+    "prediction_rows": 2649600,
+    "derived_holdout_rows": 68889600
+  },
+  "nominal_final_counts": {
+    "input_rows": 622036800,
+    "input_bytes": 2548120329,
+    "prediction_rows": 27873600
+  },
+  "recovery_workspace_bytes": 704856666,
+  "prior_workspace_bytes": 12869667179,
+  "combined_owned_bytes": 13574523845,
+  "free_disk_bytes": 49875623936,
+  "available_ram_bytes": 10888949760,
+  "previous_grant_status": "EXPIRED; original grant and all reservations retained; no refunds or clock resets",
+  "required_next_authority": "14400 additional seconds only, linked versioned grant; all other ceilings unchanged"
+}

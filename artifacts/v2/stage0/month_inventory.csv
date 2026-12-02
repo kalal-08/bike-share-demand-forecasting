@@ -12,12 +12,12 @@ source_month,archive_url,size_bytes,status,integrity,zip_sha256,remote_byte_iden
 2025-08,https://s3.amazonaws.com/tripdata/202508-citibike-tripdata.zip,1000258641,LISTED_NOT_DOWNLOADED,NOT_VERIFIED,,,
 2025-09,https://s3.amazonaws.com/tripdata/202509-citibike-tripdata.zip,1032411368,LISTED_NOT_DOWNLOADED,NOT_VERIFIED,,,
 2025-10,https://s3.amazonaws.com/tripdata/202510-citibike-tripdata.zip,924115389,LISTED_NOT_DOWNLOADED,NOT_VERIFIED,,,
-2025-11,https://s3.amazonaws.com/tripdata/202511-citibike-tripdata.zip,667113932,PARTIAL_DOWNLOAD_TIMEOUT,NOT_VERIFIED,,,
+2025-11,https://s3.amazonaws.com/tripdata/202511-citibike-tripdata.zip,667113932,OFFICIAL_RANGE_SAMPLES_VERIFIED,NOT_VERIFIED,,,
 2025-12,https://s3.amazonaws.com/tripdata/202512-citibike-tripdata.zip,407790791,LISTED_NOT_DOWNLOADED,NOT_VERIFIED,,,
 2026-01,https://s3.amazonaws.com/tripdata/202601-citibike-tripdata.zip,353829139,LISTED_NOT_DOWNLOADED,NOT_VERIFIED,,,
 2026-02,https://s3.amazonaws.com/tripdata/202602-citibike-tripdata.zip,237639864,LISTED_NOT_DOWNLOADED,NOT_VERIFIED,,,
-2026-03,https://s3.amazonaws.com/tripdata/202603-citibike-tripdata.zip,574841304,LISTED_NOT_DOWNLOADED,NOT_VERIFIED,,,
-2026-04,https://s3.amazonaws.com/tripdata/202604-citibike-tripdata.zip,164592563,CACHED_LOCAL_BYTES_VERIFIED,LOCAL_ZIP_MEMBER_CRC_SHA256_PASS,fefc1fca369818baeb9206792e02a098b71b59f263064b6627b42317965e2ffb,NOT_VERIFIED,NOT_VERIFIED
+2026-03,https://s3.amazonaws.com/tripdata/202603-citibike-tripdata.zip,574841304,OFFICIAL_RANGE_SAMPLES_VERIFIED,NOT_VERIFIED,,,
+2026-04,https://s3.amazonaws.com/tripdata/202604-citibike-tripdata.zip,164592563,CACHED_FULL_SNAPSHOT_VERIFIED,LOCAL_ZIP_MEMBER_CRC_SHA256_FULL_CSV_PASS,fefc1fca369818baeb9206792e02a098b71b59f263064b6627b42317965e2ffb,NOT_VERIFIED,3860371
 2026-05,https://s3.amazonaws.com/tripdata/202605-citibike-tripdata.zip,916981226,LISTED_NOT_DOWNLOADED,NOT_VERIFIED,,,
 2026-06,https://s3.amazonaws.com/tripdata/202606-citibike-tripdata.zip,1051241498,LISTED_NOT_DOWNLOADED,NOT_VERIFIED,,,
 2026-07,https://s3.amazonaws.com/tripdata/202607-citibike-tripdata.zip,974302094,LISTED_NOT_DOWNLOADED,NOT_VERIFIED,,,

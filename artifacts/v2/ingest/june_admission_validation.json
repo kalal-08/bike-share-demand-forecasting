@@ -1,0 +1,167 @@
+{
+  "date": "2026-10-22",
+  "task_status": "PARTIALLY_COMPLETED_BLOCKED_RESOURCE_BOUNDARY",
+  "full_goal_achieved": false,
+  "june_accepted": false,
+  "remaining21_plan_prepared": true,
+  "remaining21_execution_ready": false,
+  "requirement_audit": {
+    "existing_goal_reused": "PASS",
+    "branch_head_preserved": "PASS",
+    "original_grants_and_failed_debt_preserved": "PASS_SMALL_PINS_AND_CODE",
+    "new_prospective_10_gib_receipt": "PASS",
+    "original_source_and_transformation_lineage": "PASS_AUTHENTICATED",
+    "current_verification_code": "PASS_22_PINS",
+    "output_descriptor_before_comparison": "PASS_DURABLE",
+    "independent_identity_reuse": "PASS_PINNED",
+    "worst_case_phase_reservation": "PASS_PREFLIGHT_EXECUTED",
+    "full_output_correspondence": "NOT_ACHIEVED_RUNTIME_BOUNDARY",
+    "typed_verification": "NOT_EXECUTED",
+    "post_verification_large_file_preservation": "NOT_EXECUTED",
+    "zero_reparse_cache": "NOT_EXECUTED",
+    "atomic_acceptance": "NOT_EXECUTED",
+    "source_once_pilot_and_remaining21_plan": "PREPARED_PROPOSAL_NOT_EXECUTED",
+    "evidence_verdict_status_handoff": "UPDATED",
+    "no_further_months_or_stage2": "PASS",
+    "no_csv_rows_downloads_dependencies_pg_git_mutations": "PASS",
+    "exact_original_mtime_preservation": "NOT_VERIFIED_NUMERIC_PRECISION_LOSS_DISCLOSED"
+  },
+  "tests": [
+    {
+      "command": ".venv-v2/Scripts/python.exe -B -m pytest tests/v2/test_june_admission.py -q -p no:cacheprovider --tb=short",
+      "passed": 8,
+      "seconds": 11.68
+    },
+    {
+      "command": ".venv-v2/Scripts/python.exe -B -m pytest tests/v2/test_verification_safeguards.py tests/v2/test_collections.py tests/v2/test_june_finalize.py -q -p no:cacheprovider --tb=short",
+      "passed": 34,
+      "seconds": 31.31
+    },
+    {
+      "command": ".venv-v2/Scripts/python.exe -B -X faulthandler -m pytest tests/v2 -q -p no:cacheprovider --tb=short",
+      "passed": 137,
+      "seconds": 116.93
+    },
+    {
+      "command": ".venv/Scripts/python.exe -B -m pytest tests --ignore=tests/v2 -q -p no:cacheprovider --tb=short",
+      "passed": 113,
+      "seconds": 11.2
+    }
+  ],
+  "earlier_test_failure": {
+    "test": "test_abrupt_cache_exit_has_no_accepted_manifest",
+    "observed_native_exit": 3221225477,
+    "expected_exit": 91,
+    "cause": "NOT_VERIFIED",
+    "isolated_and_final_reruns": "PASS",
+    "not_fixed_or_hidden": true
+  },
+  "real_execution": {
+    "command": ".venv-v2/Scripts/python.exe -B -X faulthandler -m src.v2.data.june_admit --execute-approved-june-admission",
+    "session": 64438,
+    "exit_code": 1,
+    "outcome": "BLOCKED_JUNE_RUNTIME_BOUNDARY",
+    "charged_seconds": 3062.2889724000124,
+    "remaining_seconds": 0,
+    "last_observed_progress_rows": 11500000,
+    "progress_not_complete_proof": true,
+    "csv_rows": 0,
+    "row_reservations": 0,
+    "downloads": 0,
+    "source_workers": []
+  },
+  "preservation": {
+    "code_pin_mismatches": [],
+    "old_small_receipts_checked": 60,
+    "original_code_files_checked": 17,
+    "rounded_timestamp_mismatches": [],
+    "verification_code_files_checked": 22,
+    "timestamp_precision_note": "Grant numeric mtime_ticks exceeded the JavaScript safe-integer range and lost sub-microsecond precision during JSON serialization. No grant was rewritten. Size/path and rounded-time comparisons pass; this is not an exact timestamp preservation proof. Future ticks must be strings.",
+    "original_private_files": 239,
+    "raw_data_deleted": false,
+    "old_failed_receipts_rewritten": false,
+    "size_mismatches": [],
+    "old_small_pin_mismatches": [],
+    "post_stop_large_file_hashes_recomputed": false,
+    "prior_8_gib_overshoot_preserved": true
+  },
+  "resources": {
+    "minimum_available_ram_bytes": 4403748864,
+    "minimum_free_disk_bytes": 129244078080,
+    "peak_additional_disk_bytes": 8822602808,
+    "peak_rss_bytes": 1674543104,
+    "reason": "runtime ceiling",
+    "rss_includes_processing_children": true,
+    "runtime_seconds": 3062.2889724000124,
+    "source_snapshot_complete": false,
+    "status": "BLOCKED"
+  },
+  "retained_stage1_bytes": 16225378582,
+  "inventory_check": {
+    "unique_target_months": 24,
+    "cached_full_archives": 3,
+    "missing_full_archives": 21,
+    "recorded_missing_zip_bytes": 15253342419,
+    "metadata_remotely_refreshed": false,
+    "table_matches_inventory": true
+  },
+  "review": {
+    "fresh_reviewers": 1,
+    "important_findings": 2,
+    "findings_fixed": [
+      "Pinned phase continuation with inherited terminal debt",
+      "Fail-closed accounting/reader after post-publication resource failure"
+    ],
+    "synthetic_regressions": "PASS",
+    "rereview_dispatched": false
+  },
+  "git": {
+    "branch": "stage/0-admission",
+    "head": "f8b86c7141642e7b3f51451bd76b1e5b291ab07b",
+    "index_empty": true,
+    "v1_tracked_code_tests_sql_readme_requirements_workflows_changed": false,
+    "changes_left_unstaged_uncommitted": true,
+    "diff_check": "PASS_PREEXISTING_CRLF_WARNINGS_ONLY"
+  },
+  "files": {
+    "code_and_tests": [
+      "src/v2/data/june_admit.py",
+      "src/v2/data/verification.py",
+      "src/v2/data/ingest.py",
+      "src/v2/data/collections.py",
+      "src/v2/data/source_verify.py",
+      "tests/v2/test_june_admission.py"
+    ],
+    "docs": [
+      "docs/HANDOFF.md",
+      "docs/PROJECT_STATUS.md",
+      "docs/VERIFICATION_LOG.md",
+      "docs/BIKE_V2_MASTER_IMPLEMENTATION_PLAN.md",
+      "docs/STAGE1_INGESTION.md"
+    ],
+    "new_evidence": [
+      "artifacts/v2/ingest/june_admission_authorization.json",
+      "artifacts/v2/ingest/june_admission_execution.md",
+      "artifacts/v2/ingest/june_admission_closure.json",
+      "artifacts/v2/ingest/june_admission_validation.json",
+      "artifacts/v2/ingest/remaining21_execution_plan.md",
+      "artifacts/v2/ingest/next_june_admission_proposal.md"
+    ],
+    "updated_evidence": [
+      "artifacts/v2/ingest/stage1_verdict.json",
+      "artifacts/v2/ingest/source_inventory.json",
+      "artifacts/v2/ingest/remaining21_budget_proposal.md"
+    ],
+    "ignored_backup_files": 12,
+    "new_private_attempt_files": 8,
+    "existing_material_files_deleted": 0
+  },
+  "next_approval": "Proposed 5400 additional June-only verification seconds; zero rows/downloads and unchanged physical caps. Not approved or executed. Preserve partial progress as diagnostic only.",
+  "unrelated_findings_not_touched": [],
+  "known_unverified": [
+    "Provider checksum, remote byte identity and independent provider member list",
+    "Historical station validity and calendar-window completeness",
+    "Full historical Stage 1 admission and Linux/CI execution",
+    "Authentic source-once integration and pilot resource feasibility"
+  ]
+}

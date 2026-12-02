@@ -1,0 +1,86 @@
+{
+  "status": "PASS_BOUNDED_EXPANSION_ONLY",
+  "output": {
+    "path": "C:\\Users\\BIT\\Documents\\Repo\\bike-share-project\\bike-share-demand-forecasting\\data\\v2\\stage3\\expansion_20261102_v1\\accepted_expansion\\manifest.json",
+    "bytes": 10933,
+    "sha256": "f3be4010a4cb7c151e61b1bbda41e4cd43519597f491b04ca3d6232566f3290b"
+  },
+  "rows": {
+    "features.parquet": 4800,
+    "leads.parquet": 115200
+  },
+  "counters": {
+    "hash_bytes": 7007051,
+    "origin_rows": 4800,
+    "lead_rows": 115200,
+    "input_rows": 3504000,
+    "input_bytes": 12942422,
+    "derived_rows": 3300000
+  },
+  "resources": {
+    "runtime_seconds": 34.226239489158615,
+    "peak_rss_bytes": 538574848,
+    "peak_additional_disk_bytes": 7111420,
+    "minimum_free_disk_bytes": 75170435072,
+    "minimum_available_ram_bytes": 6749863936,
+    "rss_includes_processing_children": true
+  },
+  "cache_additional_source_rows": 0,
+  "full_stage3_pass": false,
+  "pilot_population": {
+    "minimum": 1,
+    "observed": 2400
+  },
+  "phase_timings": {
+    "operations": [
+      {
+        "operation": "prior_authentication_proofs",
+        "seconds": 0.5441741999820806,
+        "started_monotonic": 337091.7069812,
+        "status": "PASS"
+      },
+      {
+        "operation": "input_admission",
+        "seconds": 1.9443525000242516,
+        "started_monotonic": 337092.2605077,
+        "status": "PASS"
+      },
+      {
+        "operation": "scoped_input_projection",
+        "seconds": 0.8101507999817841,
+        "started_monotonic": 337094.2860811,
+        "status": "PASS"
+      },
+      {
+        "operation": "origin_features",
+        "seconds": 0.18102610000642017,
+        "started_monotonic": 337095.1704063,
+        "status": "PASS"
+      },
+      {
+        "operation": "leads_baselines_labels",
+        "seconds": 23.67854360002093,
+        "started_monotonic": 337095.3616529,
+        "status": "PASS"
+      },
+      {
+        "operation": "verification_publication",
+        "seconds": 2.7179272000212222,
+        "started_monotonic": 337119.0831819,
+        "status": "PASS"
+      },
+      {
+        "operation": "prior_authentication_proofs",
+        "seconds": 0.5245758999953978,
+        "started_monotonic": 337122.5569217,
+        "status": "PASS"
+      },
+      {
+        "operation": "input_admission",
+        "seconds": 2.414803599996958,
+        "started_monotonic": 337123.0931441,
+        "status": "PASS"
+      }
+    ]
+  }
+}

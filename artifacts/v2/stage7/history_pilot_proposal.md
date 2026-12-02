@@ -1,0 +1,26 @@
+# Stage 7 all-station history pilot proposal
+
+Status **PILOT_PASS**. The owner approved one execution and the runner completed the authorized November ledger-only pilot. The preflight figures below are historical. See `history_full_run_proposal.md` for measured results and the separate full-run grant. The existing Stage 2/4/6 authorizations remain closed. The source scope here is one source partition for engineering verification. It does not support full 24-month or calendar coverage claims.
+
+## Checked evidence
+
+- Repository branch `stage/0-admission`, HEAD `f8b86c7141642e7b3f51451bd76b1e5b291ab07b`. Existing working changes remain intact. No matching Stage 7 processing worker was observed.
+- Accepted Stage 2, Stage 4 and Stage 6 manifest SHA-256 and sizes matched the pinned receipts. All 24 Stage 2 endpoint ledgers are present and match their manifest sizes, totaling 4,200,747,615 bytes. Their full-content authentication is reserved for execution.
+- November 2025 ledger footer records 6,834,104 directional rows and 209 row groups. The accepted November counts and masks have 748,816 and 1,820 rows respectively. The accepted source-ID metadata has 108,555 rows. The ledger, counts, masks, source-ID metadata and cohort JSON pins total 161,633,546 bytes before output and small manifest authentication.
+- The Stage 2 label path in `src/v2/data/stage2_repair.py` assigns `OUT_OF_COHORT` only after an in-window endpoint was classified `COUNTED`. Its ledger preserves the timestamp, candidate hours, exact source ID and final disposition. The stored ledger omits explicit station identity status. For this version, the canonical ingestion identity gate is syntactic and the accepted catalog retains exact eligible source ID strings. Reconstruct mask eligibility by exact membership in that catalog and prove exact mask parity against the frozen cohort. If parity fails, diagnose the missing distinction. The projected Stage 1 fallback needs each endpoint's raw ID, identity status, UTC instant, candidate hours, time status, row status, quality reasons, provenance and pinned ride-ID decision.
+- In-memory DuckDB smoke passed on ten synthetic rows, with two countable rows and four exact mask keys. It covered out-of-cohort counting, duplicate exclusion, missing IDs, conflict handling, both fall-back hours, unbounded uncertainty and out-of-window exclusion. Authentic parity and throughput were pending at preflight.
+- Preflight observed approximately 52.05 GiB free disk and 7.51 GiB available RAM. Recheck before execution.
+
+## Proposed single pilot grant
+
+- Source scope is the existing November 2025 endpoint ledger only, with at most 13,668,208 ledger-row reservations. Reserve at most 859,191 reference metadata/count/mask rows separately for one read of each reference. No Stage 1 trip rows, downloads, or CSV parsing.
+- Runtime is 2,700 seconds from the start of authenticated execution, including verification and closeout. Authentication ceiling is 512 MiB. Aggregate RSS ceiling is 2 GiB. DuckDB uses one thread, a 512 MiB memory limit and 1 GiB spill ceiling.
+- New disk ceiling is 3 GiB including scratch and failed output. Reserve 10 GiB free disk. Require 1 GiB available system RAM before launch and 512 MiB during execution. Keep one worker and record reservations durably before reads.
+- Aggregate sparse counts from `COUNTED` and `OUT_OF_COHORT` at exact station/direction/UTC hour. Compare cohort counts after summing accepted row-group aggregates and compare masks as deduplicated key/reason sets. Verify an observed non-cohort ID and reconcile each direction by disposition. Use focused fixtures for any DST, cross-month, or unknown-versus-zero case absent from the accepted source partition. Do not claim complete-window zeros from a one-partition pilot.
+- Record phase timings, rows and bytes read, peak RSS, scratch and retained output. Keep any accepted pilot checkpoint reusable and local. Stop on parity, integrity, resource or contract failure. Propose one measured full-run grant before other source partitions or web integration. No publication or Git mutations.
+
+## Runner readiness
+
+The scoped entry point is `scripts/stage7_history_pilot.py`. It requires an owner-approved JSON authorization with the exact proposed limits and the accepted Stage 2 manifest SHA-256. The owner approval was recorded in `history_pilot_authorization_202511_v1.json`. The runner refuses an existing work directory and reserves ledger, reference and authentication work before reading. The pilot receipt reports phase costs and the compressed size of the projected Parquet columns as a metadata estimate. It does not claim that estimate is measured device I/O.
+
+Focused command: `.venv-v2/Scripts/python.exe -B -m pytest tests/v2/test_stage7_history_pilot.py tests/v2/test_research_scope.py -q -p no:cacheprovider`. Thirteen tests passed. They exercise unapproved-run refusal, bidirectional exact parity, cross-month bucketing, DST candidate masks, unbounded uncertainty and fail-closed disposition handling. The end-to-end synthetic Parquet fixture also verifies manifest authentication, exact reservation totals, output hashes, matching receipt and budget status, and refusal to reuse a completed namespace. Authentic execution later passed, as recorded in the linked full-run proposal.

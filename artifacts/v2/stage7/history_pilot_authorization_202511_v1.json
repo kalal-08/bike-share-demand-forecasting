@@ -1,0 +1,18 @@
+{
+  "scope": "STAGE7_HISTORY_NOVEMBER_2025_LEDGER_PILOT",
+  "status": "OWNER_APPROVED",
+  "limits": {
+    "seconds": 2700,
+    "ledger_rows": 13668208,
+    "reference_rows": 859191,
+    "authentication_bytes": 536870912,
+    "rss_bytes": 2147483648,
+    "disk_bytes": 3221225472,
+    "free_disk_bytes": 10737418240,
+    "launch_ram_bytes": 1073741824,
+    "running_ram_bytes": 536870912
+  },
+  "source_manifest_sha256": "f0e5a684e4276b64ad705f5eaaa78fd584a95356273ac03e2747e82d01553648",
+  "recorded_at_utc": "2026-11-09T10:57:35.337039+00:00",
+  "decision": "Owner approved one November 2025 ledger-only pilot in this thread."
+}

@@ -1,0 +1,148 @@
+{
+  "date": "2026-10-21",
+  "result": "SYNTHETIC_TESTS_AND_LOCAL_CACHE_AUDIT_PASS_AUTHENTIC_INGESTION_BLOCKED",
+  "tests": [
+    {
+      "command": ".venv-v2/Scripts/python.exe -B -m pytest tests/v2 -q -p no:cacheprovider --tb=short",
+      "passed": 51,
+      "seconds": 19.12,
+      "exit_code": 0
+    },
+    {
+      "command": ".venv/Scripts/python.exe -B -m pytest --ignore=tests/v2 -q -p no:cacheprovider --tb=short",
+      "passed": 113,
+      "seconds": 11.42,
+      "exit_code": 0
+    },
+    {
+      "command": ".venv-v2/Scripts/python.exe -B -m pytest --ignore=tests/test_load_trips.py -q -p no:cacheprovider --tb=short",
+      "passed": 160,
+      "seconds": 29.02,
+      "exit_code": 0
+    }
+  ],
+  "distinct_test_union": 164,
+  "test_scope": "Executed after the synthetic-only spill/error fixes, before subsequent documentation/cache-audit artifacts. No production code was changed by that audit.",
+  "single_environment_full_suite": "NOT_PASSING_COLLECTION_V2_MISSING_DOTENV_V1_MISSING_DUCKDB",
+  "linux_ci_runtime": "NOT_VERIFIED",
+  "cache_audit": {
+    "result": "LOCAL_INTEGRITY_AND_HEADER_COMPATIBILITY_PASS",
+    "archives": 3,
+    "members": 15,
+    "trip_rows_parsed": 0,
+    "network_requests": 0,
+    "downloads": 0,
+    "original_http_provenance": "NOT_VERIFIED",
+    "provider_checksum": "NOT_VERIFIED",
+    "calendar_completeness": "NOT_VERIFIED",
+    "measured_processing_seconds": 11.15401820000261,
+    "source_clock_reservation_seconds": 60,
+    "reservation_note": "Conservative additional source-audit accounting, including metadata inspection, both successful byte/header passes, startup and receipt handling. No refund, no reset of the closed failed ingestion receipt; this is not another ingestion attempt."
+  },
+  "aggregate_stage1_clock": {
+    "closed_failed_ingestion_seconds": 1320.6988183999201,
+    "local_cache_audit_reserved_seconds": 60,
+    "total_charged_or_reserved_seconds": 1380.6988183999201,
+    "ceiling_seconds": 3600,
+    "remaining_seconds": 2219.30118160008,
+    "remaining_is_retry_authorization": false
+  },
+  "parsed_row_budget": {
+    "reserved": 3864000,
+    "ceiling": 5000000,
+    "additional_rows_this_audit": 0,
+    "remaining": 1136000,
+    "remaining_is_retry_authorization": false
+  },
+  "preservation": {
+    "baseline_files": 129,
+    "preexisting_changed_only": [
+      "docs/BIKE_V2_MASTER_IMPLEMENTATION_PLAN.md",
+      "docs/VERIFICATION_LOG.md",
+      "docs/HANDOFF.md",
+      "docs/PROJECT_STATUS.md"
+    ],
+    "unchanged_other_preexisting": 125,
+    "v1_unchanged": true,
+    "stage0_evidence_unchanged": true,
+    "closed_ingestion_accounting_unchanged": true,
+    "raw_originals_modified": false,
+    "git_index_empty": true,
+    "branch": "stage/0-admission",
+    "head": "f8b86c7141642e7b3f51451bd76b1e5b291ab07b",
+    "deleted_preexisting_files": [],
+    "new_files": [
+      "artifacts/v2/ingest/authorization.json",
+      "artifacts/v2/ingest/execution.md",
+      "artifacts/v2/ingest/initial_failure.json",
+      "artifacts/v2/ingest/local_cache_audit.json",
+      "artifacts/v2/ingest/local_cache_audit.md",
+      "artifacts/v2/ingest/requirements.md",
+      "artifacts/v2/ingest/source_inventory.json",
+      "artifacts/v2/ingest/stage1_verdict.json",
+      "configs/v2/sources.json",
+      "docs/STAGE1_INGESTION.md",
+      "src/v2/cli.py",
+      "src/v2/contracts/archive.py",
+      "src/v2/contracts/trip.py",
+      "src/v2/data/archive.py",
+      "src/v2/data/canonical.py",
+      "src/v2/data/ingest.py",
+      "src/v2/data/zipstream.py",
+      "tests/v2/conftest.py",
+      "tests/v2/test_archive.py",
+      "tests/v2/test_cli.py",
+      "tests/v2/test_dst.py",
+      "tests/v2/test_ingest.py",
+      "artifacts/v2/ingest/validation.json",
+      "artifacts/v2/ingest/artifact_hashes.json"
+    ]
+  },
+  "checks": [
+    {
+      "command": "git diff --check",
+      "result": "PASS; existing LF-to-CRLF notices only"
+    },
+    {
+      "command": "git diff --cached --name-only",
+      "result": "EMPTY"
+    },
+    {
+      "command": "git check-ignore <three raw ZIPs and private accounting/checkpoint>",
+      "result": "ALL_PRIVATE_PATHS_IGNORED"
+    },
+    {
+      "command": "Read-only SHA-256 comparison against 129-file pre-change fingerprint",
+      "result": "Only four authorized shared docs changed; other 125 unchanged"
+    },
+    {
+      "command": "Exact 2024-10..2026-09 month sequence, uniqueness and cache/required reconciliation assertions",
+      "result": "PASS_24_UNIQUE_3_CACHED_21_REQUIRED"
+    },
+    {
+      "command": "Inspect FAILED_NO_RETRY accounting, missing accepted manifest and absent writer lock",
+      "result": "FAILURE_CLOSED_NO_RETRY_NO_PUBLICATION"
+    },
+    {
+      "command": "Compare executed-source backups with authorization code hashes",
+      "result": "ALL_MATCH; corrected cli.py and data/ingest.py have separate current hashes"
+    },
+    {
+      "command": "Get-Process python* after source/audit command completion",
+      "result": "NO_PYTHON_WORKER_REPORTED"
+    }
+  ],
+  "authentic_result": "BLOCKED_NO_ACCEPTED_MANIFEST_OR_CACHE_HIT",
+  "source_attempts": 1,
+  "post_failure_source_reparse": false,
+  "additional_ingestion": false,
+  "stage2_started": false,
+  "next_step": "Owner-authorized verification-only recovery of retained April candidates; preserve original transformation hashes and all cumulative debt. Future May/June ingestion must reuse the pinned originals in separately approved bounded batches.",
+  "limitations": [
+    "Exact terminal source-stage counts not durably recorded",
+    "Original full-run resource peaks unavailable",
+    "May/June trip rows/duplicate reconciliation not inspected",
+    "Official member sets and remote byte authentication not independently verified",
+    "Historical station validity and contributing-calendar completeness remain later gates"
+  ]
+}

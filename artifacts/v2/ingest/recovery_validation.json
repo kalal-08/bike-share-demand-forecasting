@@ -1,0 +1,147 @@
+{
+  "date": "2026-10-21",
+  "scope": "Approved single April verification-only recovery and offline fixes after fail-closed stop",
+  "verdict": "BLOCKED",
+  "authentic_retry_count": 0,
+  "stage2_started": false,
+  "source_attempt": {
+    "session_id": 92349,
+    "exit_code": 1,
+    "stopped_by_controller": true,
+    "last_progress_rows": 3800000,
+    "accepted_manifest_exists": false,
+    "reason": "Independent static review found unanchored acceptance-time reference-ledger provenance and COMPLETE-before-cache abrupt-termination hazard. Owner required fail-closed behavior; stopped without retry.",
+    "source_csv_rows_parsed": 0,
+    "downloaded_bytes": 0,
+    "additional_months": 0,
+    "published_manifests": 0,
+    "cache_reuse_checks_completed": 0
+  },
+  "review": {
+    "reviewer": "/root/april_recovery_review",
+    "critical": 0,
+    "important": 2,
+    "minor": 1,
+    "disposition": "Abrupt-publication and NULL replay issues fixed synthetically; unproven acceptance-time reference-ledger pin remains BLOCKED. No second review or authentic execution of fixes."
+  },
+  "tests": [
+    {
+      "phase": "pre-source focused",
+      "command": ".venv-v2/Scripts/python.exe -B -m pytest tests/v2 -q -p no:cacheprovider --tb=short",
+      "passed": 60,
+      "seconds": 28.84,
+      "exit_code": 0
+    },
+    {
+      "phase": "pre-source prior regressions",
+      "command": ".venv/Scripts/python.exe -B -m pytest --ignore=tests/v2 -q -p no:cacheprovider --tb=short",
+      "passed": 113,
+      "seconds": 12.26,
+      "exit_code": 0
+    },
+    {
+      "phase": "pre-source V2-environment regressions",
+      "command": ".venv-v2/Scripts/python.exe -B -m pytest --ignore=tests/test_load_trips.py -q -p no:cacheprovider --tb=short",
+      "passed": 169,
+      "seconds": 41.85,
+      "exit_code": 0
+    },
+    {
+      "phase": "RED review regressions",
+      "command": ".venv-v2/Scripts/python.exe -B -m pytest tests/v2/test_recovery.py -k 'reference_pin_missing or replay_null or abrupt_stop' -q -p no:cacheprovider --tb=short",
+      "failed": 3,
+      "exit_code": 1
+    },
+    {
+      "phase": "GREEN review regressions",
+      "command": ".venv-v2/Scripts/python.exe -B -m pytest tests/v2/test_recovery.py -q -p no:cacheprovider --tb=short",
+      "passed": 11,
+      "seconds": 15.7,
+      "exit_code": 0
+    },
+    {
+      "phase": "final focused after synthetic corrections",
+      "command": ".venv-v2/Scripts/python.exe -B -m pytest tests/v2 -q -p no:cacheprovider --tb=short",
+      "passed": 63,
+      "seconds": 34.54,
+      "exit_code": 0
+    },
+    {
+      "phase": "bare full-suite check",
+      "command": ".venv-v2/Scripts/python.exe -B -m pytest -q -p no:cacheprovider --tb=short",
+      "exit_code": 1,
+      "collection_errors": 1,
+      "seconds": 3.37,
+      "error": "tests/test_load_trips.py: ModuleNotFoundError: No module named 'dotenv' (existing unchanged environment limitation)"
+    }
+  ],
+  "preservation": {
+    "baseline_files": 129,
+    "changed_preexisting_only": [
+      "docs/BIKE_V2_MASTER_IMPLEMENTATION_PLAN.md",
+      "docs/VERIFICATION_LOG.md",
+      "docs/HANDOFF.md",
+      "docs/PROJECT_STATUS.md"
+    ],
+    "other_preexisting_unchanged": 125,
+    "executed_backup_pins_match": true,
+    "original_and_interrupted_receipts_unchanged": true,
+    "accepted_manifests": 0,
+    "source_inventory_unique_months": 24,
+    "cached_months": 3,
+    "remaining_archives": 21,
+    "head_branch_preserved": true,
+    "git_index_empty": true
+  },
+  "counters": {
+    "initial_failed_seconds": 1320.6988183999201,
+    "prior_cache_audit_reserved_seconds": 60,
+    "recovery_runtime_conservative_upper_charge_seconds": 633,
+    "cumulative_charged_or_reserved_seconds": 2013.6988183999201,
+    "ceiling_seconds": 3600,
+    "recovery_charge_basis": "Ceiling of wall time from grant-file creation 2026-10-21T10:20:01.7439359Z through confirmed-terminal observation 2026-10-21T10:30:32.5296069Z, plus two seconds. Includes prelaunch/post-stop headroom; not an exact measured runtime. Worker namespace was created at 10:20:38.4858369Z.",
+    "remaining_is_authorization": false
+  },
+  "csv_rows": {
+    "reserved": 3864000,
+    "ceiling": 5000000,
+    "additional_source_csv_rows_parsed": 0,
+    "last_printed_retained_transform_checkpoint": 3800000,
+    "total_retained_rows_verified": "NOT_DURABLY_RECORDED_AT_TERMINATION"
+  },
+  "software_changes": [
+    "New isolated data/recovery.py lifecycle and explicit CLI opt-in; no change to scientific definitions or dependencies",
+    "Require authoritative acceptance-time reference-ledger hash rather than adopting a current hash",
+    "Keep candidate/accounting provisional through fresh zero-reparse cache checking; no COMPLETE/manifest on abrupt termination",
+    "Reject NULL replay flags using IS DISTINCT FROM FALSE",
+    "Preserve original code/receipts and record terminal/debt closure without overwriting the interrupted ACTIVE file"
+  ],
+  "files_changed": [
+    "src/v2/data/recovery.py",
+    "src/v2/cli.py",
+    "src/v2/data/ingest.py",
+    "tests/v2/test_recovery.py",
+    "tests/v2/test_cli.py",
+    "docs/STAGE1_INGESTION.md",
+    "docs/PROJECT_STATUS.md",
+    "docs/HANDOFF.md",
+    "docs/VERIFICATION_LOG.md",
+    "docs/BIKE_V2_MASTER_IMPLEMENTATION_PLAN.md",
+    "artifacts/v2/ingest/requirements.md",
+    "artifacts/v2/ingest/execution.md",
+    "artifacts/v2/ingest/stage1_verdict.json",
+    "new recovery authorization/review/closure/result/validation/checksum artifacts and preserved prior verdict"
+  ],
+  "data_quality": "No corruption or source-unavailability finding. Local cached ZIP integrity/header checks remain valid; their ingestion and historical production completeness are separate.",
+  "remaining_blocker": "The inspected evidence has no acceptance-time byte/logical fingerprint hash for the full Stage0 reference ledger. Older ledger pins are for different partial/failed folders.",
+  "not_verified": [
+    "Final retained-data reconciliation",
+    "Authentic candidate cache check/publication",
+    "Corrected recovery on real data",
+    "Full 24-month ingestion",
+    "Historical station and calendar completeness",
+    "Linux runtime/CI",
+    "Unified full-suite environment"
+  ],
+  "stop": "One approved attempt consumed. No further source processing, downloads, other months, Stage2 or Git actions."
+}

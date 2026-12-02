@@ -1,0 +1,1095 @@
+{
+  "status": "METADATA_READINESS_DIAGNOSTICS",
+  "catalog_ids": 2674,
+  "cohort_ids": 100,
+  "rows": [
+    {
+      "month": "2026-07",
+      "zone": "Lower Manhattan",
+      "mapped_ids": 234,
+      "cohort_ids": 37,
+      "indexed_common_origin_ids": 37,
+      "origin": "2026-07-15T04:00:00+00:00",
+      "candidate_graph": {
+        "components": [
+          [
+            "5294.04",
+            "5303.06",
+            "5303.08",
+            "5343.11",
+            "5374.01",
+            "5382.06",
+            "5382.07",
+            "5414.06",
+            "5445.02",
+            "5492.05",
+            "5515.02",
+            "5561.04",
+            "5593.01",
+            "5626.07",
+            "5626.15",
+            "5636.11",
+            "5679.08",
+            "5712.03",
+            "5763.03",
+            "5779.11",
+            "5788.15",
+            "5805.07",
+            "5820.08",
+            "5854.09",
+            "5863.07",
+            "5880.02",
+            "5905.12",
+            "5905.14",
+            "5980.10",
+            "5980.11",
+            "5989.02",
+            "6039.06",
+            "6064.08",
+            "6072.06",
+            "6098.10"
+          ],
+          [
+            "5184.08",
+            "5297.02"
+          ]
+        ],
+        "directed_candidate_arcs": 410,
+        "isolated_ids": []
+      },
+      "additional_training_threshold_candidates": 185,
+      "training_threshold_failures": 5,
+      "training_summary_unavailable": 7,
+      "planning_geometry": "NOT_VERIFIED_MONTHLY_RETROSPECTIVE_OBSERVATIONS",
+      "trajectory_proof": "ACCEPTED_EXPORT_INDEX_ONLY",
+      "candidate_radius_metres": 1000
+    },
+    {
+      "month": "2026-07",
+      "zone": "Midtown Manhattan",
+      "mapped_ids": 236,
+      "cohort_ids": 51,
+      "indexed_common_origin_ids": 51,
+      "origin": "2026-07-15T04:00:00+00:00",
+      "candidate_graph": {
+        "components": [
+          [
+            "6072.11",
+            "6122.09",
+            "6140.05",
+            "6157.04",
+            "6173.08",
+            "6182.02",
+            "6197.08",
+            "6215.07",
+            "6230.02",
+            "6233.04",
+            "6239.08",
+            "6248.08",
+            "6257.03",
+            "6257.06",
+            "6280.12",
+            "6289.06",
+            "6306.06",
+            "6331.01",
+            "6364.07",
+            "6389.09",
+            "6425.04",
+            "6432.09",
+            "6450.05",
+            "6459.04",
+            "6459.07",
+            "6474.11",
+            "6492.08",
+            "6526.05",
+            "6535.04",
+            "6551.11",
+            "6602.03",
+            "6611.02",
+            "6676.02",
+            "6708.04",
+            "6726.01",
+            "6747.07",
+            "6756.01",
+            "6765.01",
+            "6876.04",
+            "6912.01",
+            "6948.10",
+            "6955.05",
+            "7059.08",
+            "7116.04",
+            "7175.05",
+            "7207.08",
+            "7260.09"
+          ],
+          [
+            "6822.09",
+            "6889.12",
+            "6925.09",
+            "7100.07"
+          ]
+        ],
+        "directed_candidate_arcs": 484,
+        "isolated_ids": []
+      },
+      "additional_training_threshold_candidates": 174,
+      "training_threshold_failures": 3,
+      "training_summary_unavailable": 8,
+      "planning_geometry": "NOT_VERIFIED_MONTHLY_RETROSPECTIVE_OBSERVATIONS",
+      "trajectory_proof": "ACCEPTED_EXPORT_INDEX_ONLY",
+      "candidate_radius_metres": 1000
+    },
+    {
+      "month": "2026-07",
+      "zone": "Upper Manhattan",
+      "mapped_ids": 235,
+      "cohort_ids": 0,
+      "indexed_common_origin_ids": 0,
+      "origin": "2026-07-15T04:00:00+00:00",
+      "candidate_graph": {
+        "components": [],
+        "directed_candidate_arcs": 0,
+        "isolated_ids": []
+      },
+      "additional_training_threshold_candidates": 222,
+      "training_threshold_failures": 9,
+      "training_summary_unavailable": 4,
+      "planning_geometry": "NOT_VERIFIED_MONTHLY_RETROSPECTIVE_OBSERVATIONS",
+      "trajectory_proof": "ACCEPTED_EXPORT_INDEX_ONLY",
+      "candidate_radius_metres": 1000
+    },
+    {
+      "month": "2026-07",
+      "zone": "South Brooklyn",
+      "mapped_ids": 253,
+      "cohort_ids": 0,
+      "indexed_common_origin_ids": 0,
+      "origin": "2026-07-15T04:00:00+00:00",
+      "candidate_graph": {
+        "components": [],
+        "directed_candidate_arcs": 0,
+        "isolated_ids": []
+      },
+      "additional_training_threshold_candidates": 179,
+      "training_threshold_failures": 64,
+      "training_summary_unavailable": 10,
+      "planning_geometry": "NOT_VERIFIED_MONTHLY_RETROSPECTIVE_OBSERVATIONS",
+      "trajectory_proof": "ACCEPTED_EXPORT_INDEX_ONLY",
+      "candidate_radius_metres": 1000
+    },
+    {
+      "month": "2026-07",
+      "zone": "Central Brooklyn",
+      "mapped_ids": 243,
+      "cohort_ids": 1,
+      "indexed_common_origin_ids": 1,
+      "origin": "2026-07-15T04:00:00+00:00",
+      "candidate_graph": {
+        "components": [
+          [
+            "4395.07"
+          ]
+        ],
+        "directed_candidate_arcs": 0,
+        "isolated_ids": [
+          "4395.07"
+        ]
+      },
+      "additional_training_threshold_candidates": 236,
+      "training_threshold_failures": 3,
+      "training_summary_unavailable": 3,
+      "planning_geometry": "NOT_VERIFIED_MONTHLY_RETROSPECTIVE_OBSERVATIONS",
+      "trajectory_proof": "ACCEPTED_EXPORT_INDEX_ONLY",
+      "candidate_radius_metres": 1000
+    },
+    {
+      "month": "2026-07",
+      "zone": "North Brooklyn",
+      "mapped_ids": 282,
+      "cohort_ids": 4,
+      "indexed_common_origin_ids": 4,
+      "origin": "2026-07-15T04:00:00+00:00",
+      "candidate_graph": {
+        "components": [
+          [
+            "5204.05",
+            "5276.04",
+            "5308.04",
+            "5340.01"
+          ]
+        ],
+        "directed_candidate_arcs": 12,
+        "isolated_ids": []
+      },
+      "additional_training_threshold_candidates": 268,
+      "training_threshold_failures": 7,
+      "training_summary_unavailable": 3,
+      "planning_geometry": "NOT_VERIFIED_MONTHLY_RETROSPECTIVE_OBSERVATIONS",
+      "trajectory_proof": "ACCEPTED_EXPORT_INDEX_ONLY",
+      "candidate_radius_metres": 1000
+    },
+    {
+      "month": "2026-07",
+      "zone": "Western Queens",
+      "mapped_ids": 248,
+      "cohort_ids": 0,
+      "indexed_common_origin_ids": 0,
+      "origin": "2026-07-15T04:00:00+00:00",
+      "candidate_graph": {
+        "components": [],
+        "directed_candidate_arcs": 0,
+        "isolated_ids": []
+      },
+      "additional_training_threshold_candidates": 239,
+      "training_threshold_failures": 7,
+      "training_summary_unavailable": 2,
+      "planning_geometry": "NOT_VERIFIED_MONTHLY_RETROSPECTIVE_OBSERVATIONS",
+      "trajectory_proof": "ACCEPTED_EXPORT_INDEX_ONLY",
+      "candidate_radius_metres": 1000
+    },
+    {
+      "month": "2026-07",
+      "zone": "Eastern Queens",
+      "mapped_ids": 259,
+      "cohort_ids": 0,
+      "indexed_common_origin_ids": 0,
+      "origin": "2026-07-15T04:00:00+00:00",
+      "candidate_graph": {
+        "components": [],
+        "directed_candidate_arcs": 0,
+        "isolated_ids": []
+      },
+      "additional_training_threshold_candidates": 206,
+      "training_threshold_failures": 7,
+      "training_summary_unavailable": 46,
+      "planning_geometry": "NOT_VERIFIED_MONTHLY_RETROSPECTIVE_OBSERVATIONS",
+      "trajectory_proof": "ACCEPTED_EXPORT_INDEX_ONLY",
+      "candidate_radius_metres": 1000
+    },
+    {
+      "month": "2026-07",
+      "zone": "South Bronx",
+      "mapped_ids": 176,
+      "cohort_ids": 0,
+      "indexed_common_origin_ids": 0,
+      "origin": "2026-07-15T04:00:00+00:00",
+      "candidate_graph": {
+        "components": [],
+        "directed_candidate_arcs": 0,
+        "isolated_ids": []
+      },
+      "additional_training_threshold_candidates": 167,
+      "training_threshold_failures": 7,
+      "training_summary_unavailable": 2,
+      "planning_geometry": "NOT_VERIFIED_MONTHLY_RETROSPECTIVE_OBSERVATIONS",
+      "trajectory_proof": "ACCEPTED_EXPORT_INDEX_ONLY",
+      "candidate_radius_metres": 1000
+    },
+    {
+      "month": "2026-07",
+      "zone": "North Bronx",
+      "mapped_ids": 188,
+      "cohort_ids": 0,
+      "indexed_common_origin_ids": 0,
+      "origin": "2026-07-15T04:00:00+00:00",
+      "candidate_graph": {
+        "components": [],
+        "directed_candidate_arcs": 0,
+        "isolated_ids": []
+      },
+      "additional_training_threshold_candidates": 142,
+      "training_threshold_failures": 10,
+      "training_summary_unavailable": 36,
+      "planning_geometry": "NOT_VERIFIED_MONTHLY_RETROSPECTIVE_OBSERVATIONS",
+      "trajectory_proof": "ACCEPTED_EXPORT_INDEX_ONLY",
+      "candidate_radius_metres": 1000
+    },
+    {
+      "month": "2026-07",
+      "zone": "Other mapped areas",
+      "mapped_ids": 27,
+      "cohort_ids": 0,
+      "indexed_common_origin_ids": 0,
+      "origin": "2026-07-15T04:00:00+00:00",
+      "candidate_graph": {
+        "components": [],
+        "directed_candidate_arcs": 0,
+        "isolated_ids": []
+      },
+      "additional_training_threshold_candidates": 1,
+      "training_threshold_failures": 25,
+      "training_summary_unavailable": 1,
+      "planning_geometry": "NOT_VERIFIED_MONTHLY_RETROSPECTIVE_OBSERVATIONS",
+      "trajectory_proof": "ACCEPTED_EXPORT_INDEX_ONLY",
+      "candidate_radius_metres": 1000
+    },
+    {
+      "month": "2026-07",
+      "zone": "Staten Island",
+      "mapped_ids": 0,
+      "cohort_ids": 0,
+      "indexed_common_origin_ids": 0,
+      "origin": "2026-07-15T04:00:00+00:00",
+      "candidate_graph": {
+        "components": [],
+        "directed_candidate_arcs": 0,
+        "isolated_ids": []
+      },
+      "additional_training_threshold_candidates": 0,
+      "training_threshold_failures": 0,
+      "training_summary_unavailable": 0,
+      "planning_geometry": "NOT_VERIFIED_MONTHLY_RETROSPECTIVE_OBSERVATIONS",
+      "trajectory_proof": "ACCEPTED_EXPORT_INDEX_ONLY",
+      "candidate_radius_metres": 1000
+    },
+    {
+      "month": "2026-08",
+      "zone": "Lower Manhattan",
+      "mapped_ids": 239,
+      "cohort_ids": 37,
+      "indexed_common_origin_ids": 37,
+      "origin": "2026-08-15T04:00:00+00:00",
+      "candidate_graph": {
+        "components": [
+          [
+            "5294.04",
+            "5303.06",
+            "5303.08",
+            "5343.11",
+            "5374.01",
+            "5382.06",
+            "5382.07",
+            "5414.06",
+            "5445.02",
+            "5492.05",
+            "5515.02",
+            "5561.04",
+            "5593.01",
+            "5626.07",
+            "5626.15",
+            "5636.11",
+            "5679.08",
+            "5712.03",
+            "5763.03",
+            "5779.11",
+            "5788.15",
+            "5805.07",
+            "5820.08",
+            "5854.09",
+            "5863.07",
+            "5880.02",
+            "5905.12",
+            "5905.14",
+            "5980.10",
+            "5980.11",
+            "5989.02",
+            "6039.06",
+            "6064.08",
+            "6072.06",
+            "6098.10"
+          ],
+          [
+            "5184.08",
+            "5297.02"
+          ]
+        ],
+        "directed_candidate_arcs": 410,
+        "isolated_ids": []
+      },
+      "additional_training_threshold_candidates": 189,
+      "training_threshold_failures": 4,
+      "training_summary_unavailable": 9,
+      "planning_geometry": "NOT_VERIFIED_MONTHLY_RETROSPECTIVE_OBSERVATIONS",
+      "trajectory_proof": "ACCEPTED_EXPORT_INDEX_ONLY",
+      "candidate_radius_metres": 1000
+    },
+    {
+      "month": "2026-08",
+      "zone": "Midtown Manhattan",
+      "mapped_ids": 241,
+      "cohort_ids": 52,
+      "indexed_common_origin_ids": 52,
+      "origin": "2026-08-15T04:00:00+00:00",
+      "candidate_graph": {
+        "components": [
+          [
+            "6072.11",
+            "6122.09",
+            "6140.05",
+            "6157.04",
+            "6173.08",
+            "6182.02",
+            "6197.08",
+            "6215.07",
+            "6230.02",
+            "6233.04",
+            "6239.08",
+            "6248.08",
+            "6257.03",
+            "6257.06",
+            "6280.12",
+            "6289.06",
+            "6306.06",
+            "6331.01",
+            "6364.07",
+            "6389.09",
+            "6425.04",
+            "6432.09",
+            "6450.05",
+            "6459.04",
+            "6459.07",
+            "6474.11",
+            "6492.08",
+            "6526.05",
+            "6535.04",
+            "6551.11",
+            "6602.03",
+            "6611.02",
+            "6676.02",
+            "6708.04",
+            "6726.01",
+            "6747.07",
+            "6756.01",
+            "6765.01",
+            "6839.15",
+            "6876.04",
+            "6912.01",
+            "6948.10",
+            "6955.05",
+            "7059.08",
+            "7116.04",
+            "7175.05",
+            "7207.08",
+            "7260.09"
+          ],
+          [
+            "6822.09",
+            "6889.12",
+            "6925.09",
+            "7100.07"
+          ]
+        ],
+        "directed_candidate_arcs": 490,
+        "isolated_ids": []
+      },
+      "additional_training_threshold_candidates": 176,
+      "training_threshold_failures": 5,
+      "training_summary_unavailable": 8,
+      "planning_geometry": "NOT_VERIFIED_MONTHLY_RETROSPECTIVE_OBSERVATIONS",
+      "trajectory_proof": "ACCEPTED_EXPORT_INDEX_ONLY",
+      "candidate_radius_metres": 1000
+    },
+    {
+      "month": "2026-08",
+      "zone": "Upper Manhattan",
+      "mapped_ids": 238,
+      "cohort_ids": 0,
+      "indexed_common_origin_ids": 0,
+      "origin": "2026-08-15T04:00:00+00:00",
+      "candidate_graph": {
+        "components": [],
+        "directed_candidate_arcs": 0,
+        "isolated_ids": []
+      },
+      "additional_training_threshold_candidates": 223,
+      "training_threshold_failures": 12,
+      "training_summary_unavailable": 3,
+      "planning_geometry": "NOT_VERIFIED_MONTHLY_RETROSPECTIVE_OBSERVATIONS",
+      "trajectory_proof": "ACCEPTED_EXPORT_INDEX_ONLY",
+      "candidate_radius_metres": 1000
+    },
+    {
+      "month": "2026-08",
+      "zone": "South Brooklyn",
+      "mapped_ids": 275,
+      "cohort_ids": 0,
+      "indexed_common_origin_ids": 0,
+      "origin": "2026-08-15T04:00:00+00:00",
+      "candidate_graph": {
+        "components": [],
+        "directed_candidate_arcs": 0,
+        "isolated_ids": []
+      },
+      "additional_training_threshold_candidates": 178,
+      "training_threshold_failures": 63,
+      "training_summary_unavailable": 34,
+      "planning_geometry": "NOT_VERIFIED_MONTHLY_RETROSPECTIVE_OBSERVATIONS",
+      "trajectory_proof": "ACCEPTED_EXPORT_INDEX_ONLY",
+      "candidate_radius_metres": 1000
+    },
+    {
+      "month": "2026-08",
+      "zone": "Central Brooklyn",
+      "mapped_ids": 264,
+      "cohort_ids": 1,
+      "indexed_common_origin_ids": 1,
+      "origin": "2026-08-15T04:00:00+00:00",
+      "candidate_graph": {
+        "components": [
+          [
+            "4395.07"
+          ]
+        ],
+        "directed_candidate_arcs": 0,
+        "isolated_ids": [
+          "4395.07"
+        ]
+      },
+      "additional_training_threshold_candidates": 234,
+      "training_threshold_failures": 4,
+      "training_summary_unavailable": 25,
+      "planning_geometry": "NOT_VERIFIED_MONTHLY_RETROSPECTIVE_OBSERVATIONS",
+      "trajectory_proof": "ACCEPTED_EXPORT_INDEX_ONLY",
+      "candidate_radius_metres": 1000
+    },
+    {
+      "month": "2026-08",
+      "zone": "North Brooklyn",
+      "mapped_ids": 290,
+      "cohort_ids": 4,
+      "indexed_common_origin_ids": 4,
+      "origin": "2026-08-15T04:00:00+00:00",
+      "candidate_graph": {
+        "components": [
+          [
+            "5204.05",
+            "5276.04",
+            "5308.04",
+            "5340.01"
+          ]
+        ],
+        "directed_candidate_arcs": 12,
+        "isolated_ids": []
+      },
+      "additional_training_threshold_candidates": 273,
+      "training_threshold_failures": 7,
+      "training_summary_unavailable": 6,
+      "planning_geometry": "NOT_VERIFIED_MONTHLY_RETROSPECTIVE_OBSERVATIONS",
+      "trajectory_proof": "ACCEPTED_EXPORT_INDEX_ONLY",
+      "candidate_radius_metres": 1000
+    },
+    {
+      "month": "2026-08",
+      "zone": "Western Queens",
+      "mapped_ids": 247,
+      "cohort_ids": 0,
+      "indexed_common_origin_ids": 0,
+      "origin": "2026-08-15T04:00:00+00:00",
+      "candidate_graph": {
+        "components": [],
+        "directed_candidate_arcs": 0,
+        "isolated_ids": []
+      },
+      "additional_training_threshold_candidates": 236,
+      "training_threshold_failures": 8,
+      "training_summary_unavailable": 3,
+      "planning_geometry": "NOT_VERIFIED_MONTHLY_RETROSPECTIVE_OBSERVATIONS",
+      "trajectory_proof": "ACCEPTED_EXPORT_INDEX_ONLY",
+      "candidate_radius_metres": 1000
+    },
+    {
+      "month": "2026-08",
+      "zone": "Eastern Queens",
+      "mapped_ids": 259,
+      "cohort_ids": 0,
+      "indexed_common_origin_ids": 0,
+      "origin": "2026-08-15T04:00:00+00:00",
+      "candidate_graph": {
+        "components": [],
+        "directed_candidate_arcs": 0,
+        "isolated_ids": []
+      },
+      "additional_training_threshold_candidates": 206,
+      "training_threshold_failures": 5,
+      "training_summary_unavailable": 48,
+      "planning_geometry": "NOT_VERIFIED_MONTHLY_RETROSPECTIVE_OBSERVATIONS",
+      "trajectory_proof": "ACCEPTED_EXPORT_INDEX_ONLY",
+      "candidate_radius_metres": 1000
+    },
+    {
+      "month": "2026-08",
+      "zone": "South Bronx",
+      "mapped_ids": 177,
+      "cohort_ids": 0,
+      "indexed_common_origin_ids": 0,
+      "origin": "2026-08-15T04:00:00+00:00",
+      "candidate_graph": {
+        "components": [],
+        "directed_candidate_arcs": 0,
+        "isolated_ids": []
+      },
+      "additional_training_threshold_candidates": 167,
+      "training_threshold_failures": 8,
+      "training_summary_unavailable": 2,
+      "planning_geometry": "NOT_VERIFIED_MONTHLY_RETROSPECTIVE_OBSERVATIONS",
+      "trajectory_proof": "ACCEPTED_EXPORT_INDEX_ONLY",
+      "candidate_radius_metres": 1000
+    },
+    {
+      "month": "2026-08",
+      "zone": "North Bronx",
+      "mapped_ids": 186,
+      "cohort_ids": 0,
+      "indexed_common_origin_ids": 0,
+      "origin": "2026-08-15T04:00:00+00:00",
+      "candidate_graph": {
+        "components": [],
+        "directed_candidate_arcs": 0,
+        "isolated_ids": []
+      },
+      "additional_training_threshold_candidates": 142,
+      "training_threshold_failures": 7,
+      "training_summary_unavailable": 37,
+      "planning_geometry": "NOT_VERIFIED_MONTHLY_RETROSPECTIVE_OBSERVATIONS",
+      "trajectory_proof": "ACCEPTED_EXPORT_INDEX_ONLY",
+      "candidate_radius_metres": 1000
+    },
+    {
+      "month": "2026-08",
+      "zone": "Other mapped areas",
+      "mapped_ids": 31,
+      "cohort_ids": 0,
+      "indexed_common_origin_ids": 0,
+      "origin": "2026-08-15T04:00:00+00:00",
+      "candidate_graph": {
+        "components": [],
+        "directed_candidate_arcs": 0,
+        "isolated_ids": []
+      },
+      "additional_training_threshold_candidates": 1,
+      "training_threshold_failures": 29,
+      "training_summary_unavailable": 1,
+      "planning_geometry": "NOT_VERIFIED_MONTHLY_RETROSPECTIVE_OBSERVATIONS",
+      "trajectory_proof": "ACCEPTED_EXPORT_INDEX_ONLY",
+      "candidate_radius_metres": 1000
+    },
+    {
+      "month": "2026-08",
+      "zone": "Staten Island",
+      "mapped_ids": 0,
+      "cohort_ids": 0,
+      "indexed_common_origin_ids": 0,
+      "origin": "2026-08-15T04:00:00+00:00",
+      "candidate_graph": {
+        "components": [],
+        "directed_candidate_arcs": 0,
+        "isolated_ids": []
+      },
+      "additional_training_threshold_candidates": 0,
+      "training_threshold_failures": 0,
+      "training_summary_unavailable": 0,
+      "planning_geometry": "NOT_VERIFIED_MONTHLY_RETROSPECTIVE_OBSERVATIONS",
+      "trajectory_proof": "ACCEPTED_EXPORT_INDEX_ONLY",
+      "candidate_radius_metres": 1000
+    },
+    {
+      "month": "2026-09",
+      "zone": "Lower Manhattan",
+      "mapped_ids": 236,
+      "cohort_ids": 37,
+      "indexed_common_origin_ids": 37,
+      "origin": "2026-09-15T04:00:00+00:00",
+      "candidate_graph": {
+        "components": [
+          [
+            "5294.04",
+            "5303.06",
+            "5303.08",
+            "5343.11",
+            "5374.01",
+            "5382.06",
+            "5382.07",
+            "5414.06",
+            "5445.02",
+            "5492.05",
+            "5515.02",
+            "5561.04",
+            "5593.01",
+            "5626.07",
+            "5626.15",
+            "5636.11",
+            "5679.08",
+            "5712.03",
+            "5763.03",
+            "5779.11",
+            "5788.15",
+            "5805.07",
+            "5820.08",
+            "5854.09",
+            "5863.07",
+            "5880.02",
+            "5905.12",
+            "5905.14",
+            "5980.10",
+            "5980.11",
+            "5989.02",
+            "6039.06",
+            "6064.08",
+            "6072.06",
+            "6098.10"
+          ],
+          [
+            "5184.08",
+            "5297.02"
+          ]
+        ],
+        "directed_candidate_arcs": 410,
+        "isolated_ids": []
+      },
+      "additional_training_threshold_candidates": 187,
+      "training_threshold_failures": 3,
+      "training_summary_unavailable": 9,
+      "planning_geometry": "NOT_VERIFIED_MONTHLY_RETROSPECTIVE_OBSERVATIONS",
+      "trajectory_proof": "ACCEPTED_EXPORT_INDEX_ONLY",
+      "candidate_radius_metres": 1000
+    },
+    {
+      "month": "2026-09",
+      "zone": "Midtown Manhattan",
+      "mapped_ids": 238,
+      "cohort_ids": 51,
+      "indexed_common_origin_ids": 51,
+      "origin": "2026-09-15T04:00:00+00:00",
+      "candidate_graph": {
+        "components": [
+          [
+            "6072.11",
+            "6122.09",
+            "6140.05",
+            "6157.04",
+            "6173.08",
+            "6182.02",
+            "6197.08",
+            "6215.07",
+            "6230.02",
+            "6233.04",
+            "6239.08",
+            "6248.08",
+            "6257.03",
+            "6257.06",
+            "6280.12",
+            "6289.06",
+            "6306.06",
+            "6331.01",
+            "6364.07",
+            "6389.09",
+            "6425.04",
+            "6432.09",
+            "6450.05",
+            "6459.04",
+            "6459.07",
+            "6474.11",
+            "6492.08",
+            "6526.05",
+            "6535.04",
+            "6551.11",
+            "6602.03",
+            "6611.02",
+            "6676.02",
+            "6708.04",
+            "6726.01",
+            "6747.07",
+            "6756.01",
+            "6765.01",
+            "6839.15",
+            "6876.04",
+            "6912.01",
+            "6948.10",
+            "6955.05",
+            "7059.08",
+            "7116.04",
+            "7175.05",
+            "7207.08",
+            "7260.09"
+          ],
+          [
+            "6822.09",
+            "6889.12"
+          ],
+          [
+            "7100.07"
+          ]
+        ],
+        "directed_candidate_arcs": 484,
+        "isolated_ids": [
+          "7100.07"
+        ]
+      },
+      "additional_training_threshold_candidates": 174,
+      "training_threshold_failures": 3,
+      "training_summary_unavailable": 10,
+      "planning_geometry": "NOT_VERIFIED_MONTHLY_RETROSPECTIVE_OBSERVATIONS",
+      "trajectory_proof": "ACCEPTED_EXPORT_INDEX_ONLY",
+      "candidate_radius_metres": 1000
+    },
+    {
+      "month": "2026-09",
+      "zone": "Upper Manhattan",
+      "mapped_ids": 237,
+      "cohort_ids": 0,
+      "indexed_common_origin_ids": 0,
+      "origin": "2026-09-15T04:00:00+00:00",
+      "candidate_graph": {
+        "components": [],
+        "directed_candidate_arcs": 0,
+        "isolated_ids": []
+      },
+      "additional_training_threshold_candidates": 222,
+      "training_threshold_failures": 11,
+      "training_summary_unavailable": 4,
+      "planning_geometry": "NOT_VERIFIED_MONTHLY_RETROSPECTIVE_OBSERVATIONS",
+      "trajectory_proof": "ACCEPTED_EXPORT_INDEX_ONLY",
+      "candidate_radius_metres": 1000
+    },
+    {
+      "month": "2026-09",
+      "zone": "South Brooklyn",
+      "mapped_ids": 284,
+      "cohort_ids": 0,
+      "indexed_common_origin_ids": 0,
+      "origin": "2026-09-15T04:00:00+00:00",
+      "candidate_graph": {
+        "components": [],
+        "directed_candidate_arcs": 0,
+        "isolated_ids": []
+      },
+      "additional_training_threshold_candidates": 174,
+      "training_threshold_failures": 62,
+      "training_summary_unavailable": 48,
+      "planning_geometry": "NOT_VERIFIED_MONTHLY_RETROSPECTIVE_OBSERVATIONS",
+      "trajectory_proof": "ACCEPTED_EXPORT_INDEX_ONLY",
+      "candidate_radius_metres": 1000
+    },
+    {
+      "month": "2026-09",
+      "zone": "Central Brooklyn",
+      "mapped_ids": 290,
+      "cohort_ids": 1,
+      "indexed_common_origin_ids": 1,
+      "origin": "2026-09-15T04:00:00+00:00",
+      "candidate_graph": {
+        "components": [
+          [
+            "4395.07"
+          ]
+        ],
+        "directed_candidate_arcs": 0,
+        "isolated_ids": [
+          "4395.07"
+        ]
+      },
+      "additional_training_threshold_candidates": 235,
+      "training_threshold_failures": 4,
+      "training_summary_unavailable": 50,
+      "planning_geometry": "NOT_VERIFIED_MONTHLY_RETROSPECTIVE_OBSERVATIONS",
+      "trajectory_proof": "ACCEPTED_EXPORT_INDEX_ONLY",
+      "candidate_radius_metres": 1000
+    },
+    {
+      "month": "2026-09",
+      "zone": "North Brooklyn",
+      "mapped_ids": 289,
+      "cohort_ids": 4,
+      "indexed_common_origin_ids": 4,
+      "origin": "2026-09-15T04:00:00+00:00",
+      "candidate_graph": {
+        "components": [
+          [
+            "5204.05",
+            "5276.04",
+            "5308.04",
+            "5340.01"
+          ]
+        ],
+        "directed_candidate_arcs": 12,
+        "isolated_ids": []
+      },
+      "additional_training_threshold_candidates": 272,
+      "training_threshold_failures": 8,
+      "training_summary_unavailable": 5,
+      "planning_geometry": "NOT_VERIFIED_MONTHLY_RETROSPECTIVE_OBSERVATIONS",
+      "trajectory_proof": "ACCEPTED_EXPORT_INDEX_ONLY",
+      "candidate_radius_metres": 1000
+    },
+    {
+      "month": "2026-09",
+      "zone": "Western Queens",
+      "mapped_ids": 243,
+      "cohort_ids": 0,
+      "indexed_common_origin_ids": 0,
+      "origin": "2026-09-15T04:00:00+00:00",
+      "candidate_graph": {
+        "components": [],
+        "directed_candidate_arcs": 0,
+        "isolated_ids": []
+      },
+      "additional_training_threshold_candidates": 234,
+      "training_threshold_failures": 6,
+      "training_summary_unavailable": 3,
+      "planning_geometry": "NOT_VERIFIED_MONTHLY_RETROSPECTIVE_OBSERVATIONS",
+      "trajectory_proof": "ACCEPTED_EXPORT_INDEX_ONLY",
+      "candidate_radius_metres": 1000
+    },
+    {
+      "month": "2026-09",
+      "zone": "Eastern Queens",
+      "mapped_ids": 252,
+      "cohort_ids": 0,
+      "indexed_common_origin_ids": 0,
+      "origin": "2026-09-15T04:00:00+00:00",
+      "candidate_graph": {
+        "components": [],
+        "directed_candidate_arcs": 0,
+        "isolated_ids": []
+      },
+      "additional_training_threshold_candidates": 200,
+      "training_threshold_failures": 4,
+      "training_summary_unavailable": 48,
+      "planning_geometry": "NOT_VERIFIED_MONTHLY_RETROSPECTIVE_OBSERVATIONS",
+      "trajectory_proof": "ACCEPTED_EXPORT_INDEX_ONLY",
+      "candidate_radius_metres": 1000
+    },
+    {
+      "month": "2026-09",
+      "zone": "South Bronx",
+      "mapped_ids": 178,
+      "cohort_ids": 0,
+      "indexed_common_origin_ids": 0,
+      "origin": "2026-09-15T04:00:00+00:00",
+      "candidate_graph": {
+        "components": [],
+        "directed_candidate_arcs": 0,
+        "isolated_ids": []
+      },
+      "additional_training_threshold_candidates": 169,
+      "training_threshold_failures": 7,
+      "training_summary_unavailable": 2,
+      "planning_geometry": "NOT_VERIFIED_MONTHLY_RETROSPECTIVE_OBSERVATIONS",
+      "trajectory_proof": "ACCEPTED_EXPORT_INDEX_ONLY",
+      "candidate_radius_metres": 1000
+    },
+    {
+      "month": "2026-09",
+      "zone": "North Bronx",
+      "mapped_ids": 189,
+      "cohort_ids": 0,
+      "indexed_common_origin_ids": 0,
+      "origin": "2026-09-15T04:00:00+00:00",
+      "candidate_graph": {
+        "components": [],
+        "directed_candidate_arcs": 0,
+        "isolated_ids": []
+      },
+      "additional_training_threshold_candidates": 142,
+      "training_threshold_failures": 10,
+      "training_summary_unavailable": 37,
+      "planning_geometry": "NOT_VERIFIED_MONTHLY_RETROSPECTIVE_OBSERVATIONS",
+      "trajectory_proof": "ACCEPTED_EXPORT_INDEX_ONLY",
+      "candidate_radius_metres": 1000
+    },
+    {
+      "month": "2026-09",
+      "zone": "Other mapped areas",
+      "mapped_ids": 28,
+      "cohort_ids": 0,
+      "indexed_common_origin_ids": 0,
+      "origin": "2026-09-15T04:00:00+00:00",
+      "candidate_graph": {
+        "components": [],
+        "directed_candidate_arcs": 0,
+        "isolated_ids": []
+      },
+      "additional_training_threshold_candidates": 1,
+      "training_threshold_failures": 26,
+      "training_summary_unavailable": 1,
+      "planning_geometry": "NOT_VERIFIED_MONTHLY_RETROSPECTIVE_OBSERVATIONS",
+      "trajectory_proof": "ACCEPTED_EXPORT_INDEX_ONLY",
+      "candidate_radius_metres": 1000
+    },
+    {
+      "month": "2026-09",
+      "zone": "Staten Island",
+      "mapped_ids": 0,
+      "cohort_ids": 0,
+      "indexed_common_origin_ids": 0,
+      "origin": "2026-09-15T04:00:00+00:00",
+      "candidate_graph": {
+        "components": [],
+        "directed_candidate_arcs": 0,
+        "isolated_ids": []
+      },
+      "additional_training_threshold_candidates": 0,
+      "training_threshold_failures": 0,
+      "training_summary_unavailable": 0,
+      "planning_geometry": "NOT_VERIFIED_MONTHLY_RETROSPECTIVE_OBSERVATIONS",
+      "trajectory_proof": "ACCEPTED_EXPORT_INDEX_ONLY",
+      "candidate_radius_metres": 1000
+    }
+  ],
+  "inputs": [
+    {
+      "path": "data\\v2\\stage7\\history_full_v1\\web\\manifest.json",
+      "bytes": 974370,
+      "sha256": "f0ff44df302e4b53549761ffae1b961efe408ef14cfc9d9f7b8e2c3fdb304e92"
+    },
+    {
+      "path": "data\\v2\\stage7\\history_full_v1\\web\\catalog.json",
+      "bytes": 248082,
+      "sha256": "403aaff6444f1616d499fb340572ab7c7b7c9708f70291f475cb6b05e5218252"
+    },
+    {
+      "path": "data\\v2\\stage2\\full_stage_20261101_v3\\accepted\\manifest.json",
+      "bytes": 34347,
+      "sha256": "f0e5a684e4276b64ad705f5eaaa78fd584a95356273ac03e2747e82d01553648"
+    },
+    {
+      "path": "data\\v2\\stage2\\full_stage_20261101_v3\\training_cohort.json",
+      "bytes": 324592,
+      "sha256": "d0b213c4cd53f8e89da2e1bb727a147aa05af35b08340d0859fa2caf5513acfb"
+    },
+    {
+      "path": "data\\v2\\stage4\\recovery_20261104_v1\\accepted_research_v1\\manifest.json",
+      "bytes": 75668,
+      "sha256": "53b8bd47f54a11a064066d3d14887950ea797247da217b2e48ac5126c6efdbd2"
+    },
+    {
+      "path": "data\\v2\\stage7\\coordinate_expansion_v1\\web\\manifest.json",
+      "bytes": 16048,
+      "sha256": "78ea3ba081854ea1a9b43e9e99f0ca722f98f2b122c5b0e75feef2dc07ac6c9c"
+    },
+    {
+      "path": "data\\v2\\stage7\\preview\\explore-candidate.html",
+      "bytes": 148015,
+      "sha256": "dad59c57a2c27dce26f1c468edb39e5b511c73047004c35cf07631193d9fe2d7"
+    },
+    {
+      "path": "data\\v2\\stage7\\preview\\nyc-borough-outline.json",
+      "bytes": 68311,
+      "sha256": "dc1e4a5bb3ca09bee709d535e075c99fd71acc429533c99cbb2eefe14643e086"
+    },
+    {
+      "path": "data\\v2\\stage7\\coordinate_expansion_v1\\web\\2026-07.json",
+      "bytes": 575857,
+      "sha256": "11e521f54848804543b13c13945bd64c2676c09e23fc5e84ee1bcaa614cf9485"
+    },
+    {
+      "path": "data\\v2\\stage7\\coordinate_expansion_v1\\web\\2026-08.json",
+      "bytes": 588732,
+      "sha256": "f0696c3c4624a32781c51d13c47a676dd5227b9f2c0e83f3097382254f001f8a"
+    },
+    {
+      "path": "data\\v2\\stage7\\coordinate_expansion_v1\\web\\2026-09.json",
+      "bytes": 593833,
+      "sha256": "50de31bc2b0da2ecfab8913d6bd34de7a262fe0fc56c51a2ce13025dc755ddfe"
+    }
+  ],
+  "bytes_read": 3647855,
+  "elapsed_seconds": 2.3117087999999058,
+  "scope": "CATALOG_ONLY_NO_TRIP_FEATURE_OR_PREDICTION_PARTITION_READS",
+  "limitations": [
+    "Candidate distance graph is not road or truck feasibility.",
+    "Monthly display points and September-derived zone cuts are not origin-safe planning evidence.",
+    "Forecast index coverage does not independently reverify forecast cells.",
+    "Training-threshold candidates have not received expanded forecasts or calibration."
+  ]
+}

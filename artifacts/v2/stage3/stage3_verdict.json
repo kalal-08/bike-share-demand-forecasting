@@ -1,0 +1,119 @@
+{
+  "accepted_collection": {
+    "bytes": 247199,
+    "path": "C:\\Users\\BIT\\Documents\\Repo\\bike-share-project\\bike-share-demand-forecasting\\data\\v2\\stage3\\full_stage_20261102_v1\\accepted_collection.json",
+    "sha256": "6df6c0d7fe9e155c9f50c3298eaad21504be4536116a3fad68d2c64197731509"
+  },
+  "active_scope": "AUTHENTIC_STAGE3_RESEARCH_SCOPE",
+  "authentic_expansion": "PASS_BOUNDED_EXPANSION_ONLY",
+  "authentic_pilot": "PASS_PILOT_ONLY",
+  "changed_files": [
+    "src/v2/forecasting/artifacts.py",
+    "src/v2/forecasting/baselines.py",
+    "src/v2/forecasting/features.py",
+    "src/v2/forecasting/folds.py",
+    "src/v2/forecasting/origins.py",
+    "src/v2/forecasting/pipeline.py",
+    "src/v2/forecasting/__init__.py",
+    "tests/v2/test_forecast_origin.py",
+    "tests/v2/test_folds.py",
+    "tests/v2/test_label_maturity.py",
+    "tests/v2/test_baselines.py",
+    "tests/v2/test_stage3_trajectories.py",
+    "tests/v2/test_stage3_artifacts.py",
+    "docs/superpowers/plans/2026-11-02-stage3-origin-baselines.md",
+    "docs/BIKE_V2_MASTER_IMPLEMENTATION_PLAN.md",
+    "docs/PROJECT_STATUS.md",
+    "docs/HANDOFF.md",
+    "docs/VERIFICATION_LOG.md",
+    "artifacts/v2/stage3/proposed_contract.json",
+    "artifacts/v2/stage3/proposed_pilot_limits.json",
+    "artifacts/v2/stage3/authentic_pilot_proposal.md",
+    "artifacts/v2/stage3/stage3_verdict.json"
+  ],
+  "cleanup_executed": true,
+  "cohort_file_sha256": "d0b213c4cd53f8e89da2e1bb727a147aa05af35b08340d0859fa2caf5513acfb",
+  "cohort_semantic_hash": "b690012a60efc552cc8bb94e8de6d72da9689a1faec73899d951a1eb41146c6d",
+  "contract_hash": "872ebd86a4fd9021e423e9f8212c47bae4e66bb0f9b628ca1f41e7735eec03f3",
+  "contract_path": "data/v2/stage3/full_stage_20261102_v1/approved_contract.json",
+  "contract_status": "OWNER_APPROVED",
+  "expansion_report": "artifacts/v2/stage3/expansion_report.json",
+  "full_stage3_pass": true,
+  "full_stage_authorization": "data/v2/stage3/full_stage_20261102_v1/authorization.json",
+  "full_stage_authorization_status": "OWNER_APPROVED",
+  "full_stage_execution": "ACCEPTED",
+  "full_stage_report": "artifacts\\v2\\stage3\\full_stage_report.json",
+  "git_mutations": 0,
+  "historical_pilot_contract": {
+    "classification": "HISTORICAL_PILOT_EVIDENCE",
+    "fields": {
+      "authentic_panel_row_reservations": 3504000,
+      "authentic_panel_rows_decoded": "NOT_SEPARATELY_INSTRUMENTED; 3,504,000 conservative physical-row reservations; 478 scoped rows materialized",
+      "authentic_payload_bytes_hashed": 728161,
+      "code_hashes": {
+        "__init__.py": "06e8ea5c57e1368dc8a4567d7f10de1bb294f59444451cd3ba8fd9dcc48db748",
+        "artifacts.py": "8f43a95a3e93a9f38cd3a30fb824822baeae59183776ef442dd6556fcd86f863",
+        "baselines.py": "faddb07ea0ac2908a3769099d532be1d67dac0239e21401a0c92a8f420368b83",
+        "features.py": "2e0b8f5c9d9e392c2e3d2d94d8fd6c027d3e9b3bcae535a658daa5c5d80e0a12",
+        "folds.py": "e26d9fab00054466f5cf013a1c11ca921dc62ce6160303b6e643a5c87d98d63b",
+        "origins.py": "ae0fffb3acbbf02123ee51ed9958d1d156bca69ba80fa2a5ed8e946f01bfb1a2",
+        "pipeline.py": "73f45112d486197a3d2ec5247586ed4cf8db78fde2b88550a98e8c5308344dba"
+      },
+      "contract_hash": "79fccc8350a63679dd0f26b1af45d686e9f91f30d91aa2818f4e8481794d5c71",
+      "contract_status": "PROPOSED_NOT_AUTHORIZED",
+      "proposal": "artifacts/v2/stage3/authentic_pilot_proposal.md",
+      "runtime_versions": {
+        "duckdb": "1.5.6",
+        "pyarrow": "26.0.0",
+        "python": "3.13.7"
+      }
+    }
+  },
+  "human_review": "OWNER_ACCEPTED",
+  "human_review_document": "artifacts/v2/stage3/two_origin_review.md",
+  "human_review_receipt": "artifacts/v2/stage3/human_review_acceptance.json",
+  "implementation_status": "PASS_SYNTHETIC",
+  "limitations": [
+    "provider timezone unverified",
+    "physical-station identity and calendar totals unverified",
+    "retrospective snapshot availability",
+    "no real observed inventory implied"
+  ],
+  "pilot_report": "artifacts/v2/stage3/pilot_report.json",
+  "preservation": {
+    "only_expected_existing_docs_modified": [
+      "docs/BIKE_V2_MASTER_IMPLEMENTATION_PLAN.md",
+      "docs/HANDOFF.md",
+      "docs/PROJECT_STATUS.md",
+      "docs/VERIFICATION_LOG.md"
+    ],
+    "prior_files_still_present": 365,
+    "stage2_budget_sha_unchanged": true
+  },
+  "remaining": [
+    "Stage 4 requires separate authorization"
+  ],
+  "review": {
+    "authentic_runtime_reviewed": false,
+    "finding": "Manifest-before-acceptance registry crash window",
+    "fix": "Exclusive recovery authenticates the durable exact-verification anchor and output pins before completing acceptance",
+    "status": "ONE_MATERIAL_FINDING_FIXED_WITH_RED_GREEN_REGRESSION"
+  },
+  "source_collection_hash": "44f2733bb7c788813631eebe5b4834bc1ac0c5c5a3151f0a2fdc2bac1bd054dc",
+  "source_manifest_sha256": "f0e5a684e4276b64ad705f5eaaa78fd584a95356273ac03e2747e82d01553648",
+  "source_target": "SOURCE_SNAPSHOT_RECORDED_IDS_V1",
+  "stage2_accounting_changed": false,
+  "stage3_status": "PASS_RESEARCH_SCOPE",
+  "stage4_reader_prerequisite": "The collection reader is bound to the Stage 3 producer grant; provide and verify a separately authorized consumer path before Stage 4 reads after that grant expires.",
+  "stage4_started": false,
+  "tests": {
+    "final_affected_path_checks": 12,
+    "final_affected_path_note": "12 overlapping feature/artifact checks rerun after row-level provenance additions; do not add them to the 38 distinct focused checks.",
+    "final_affected_path_xml": "data/v2/stage3/implementation_20261102/final_lineage_regressions.xml",
+    "v1_original_environment": 6,
+    "v1_xml": "data/v2/stage3/implementation_20261102/v1_regression_results.xml",
+    "v2_focused": 38,
+    "v2_xml": "data/v2/stage3/implementation_20261102/final_synthetic_results.xml",
+    "v2_xml_seconds": 21.979
+  }
+}

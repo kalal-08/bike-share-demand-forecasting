@@ -1,0 +1,21 @@
+{
+  "status": "OWNER_APPROVED",
+  "scope": "STAGE7_ALL_STATION_HISTORY_EXPLORE_V1",
+  "limits": {
+    "seconds": 5400,
+    "ledger_rows": 188106820,
+    "reference_rows": 22186600,
+    "forecast_rows": 10713600,
+    "authentication_bytes": 8589934592,
+    "rss_bytes": 2147483648,
+    "disk_bytes": 8589934592,
+    "free_disk_bytes": 10737418240
+  },
+  "decision": "Owner requested all 24 months under the discussed prompt in the current thread.",
+  "recorded_at_utc": "2026-11-09T11:13:54.681163+00:00",
+  "inputs": {
+    "stage2": "f0e5a684e4276b64ad705f5eaaa78fd584a95356273ac03e2747e82d01553648",
+    "stage4": "53b8bd47f54a11a064066d3d14887950ea797247da217b2e48ac5126c6efdbd2",
+    "pilot": "7ce54ab92dd51dac48309140d448db8bc0ec0dce4afc41fdec288c8cf945806e"
+  }
+}

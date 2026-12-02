@@ -1,0 +1,40 @@
+{
+  "status": "STOPPED_RUNTIME_AUTHORITY_EXPIRED",
+  "observed_epoch": 1793792728.8686883,
+  "worker_pid": 31476,
+  "worker_present": false,
+  "python_workers_observed": 0,
+  "completed_development_partitions": 138,
+  "scheduled_development_partitions": 577,
+  "last_recorded_elapsed_seconds": 4112.776565979002,
+  "authorization_deadline_epoch": 1793636071.1767008,
+  "counters": {
+    "derived_rows": 296457136,
+    "hash_bytes": 908482065,
+    "input_bytes": 108402111,
+    "input_rows": 16680000
+  },
+  "termination_reason": "additional scratch/output disk ceiling",
+  "source_reprocessing_performed": false,
+  "restart_performed": false,
+  "required_next_decision": "Versioned runtime recovery authorization preserving original grant and all counters; authenticate checkpoints and evaluate in-flight partition before restart.",
+  "resource_stop": {
+    "minimum_available_ram_bytes": 8225656832,
+    "minimum_free_disk_bytes": 57660874752,
+    "peak_additional_disk_bytes": 12868880383,
+    "peak_rss_bytes": 964763648,
+    "reason": "additional scratch/output disk ceiling",
+    "rss_includes_processing_children": true,
+    "runtime_seconds": 4113.498818978958,
+    "source_snapshot_complete": false,
+    "status": "BLOCKED"
+  },
+  "recovery_boundaries": [
+    "Unresolved disk resource stop",
+    "Expired wall-clock grant",
+    "In-flight part_0138 intent without completed checkpoint; no automatic reread"
+  ],
+  "database_bytes": 12859224064,
+  "wal_bytes": 9044354,
+  "recovery_proposal": "Inspect compact checkpoint metadata under a separately approved bounded recovery grant; preserve original database/WAL and accounting. Test bounded sample-storage repair synthetically before authentic recovery. Do not reopen source reads or remove stop evidence automatically."
+}

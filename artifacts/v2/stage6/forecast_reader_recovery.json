@@ -1,0 +1,31 @@
+{
+  "accepted_pilot": {
+    "bytes": 4445,
+    "path": "C:\\Users\\BIT\\Documents\\Repo\\bike-share-project\\bike-share-demand-forecasting\\data\\v2\\stage6\\batch2_july_v1\\accepted_manifest.json",
+    "sha256": "71b2f88c55d49e35d73b1b65b1fde953d39ca1378b5a7e75371acf53f3afb028"
+  },
+  "additional_rows_needed": 110400,
+  "cause": "Accepted scored output uses prediction_status; selected reader requested status and PyArrow silently omitted it. Admission then failed before native plans/source extraction.",
+  "fixes": [
+    "Normalize accepted prediction_status to canonical planning status",
+    "Validate all physical columns before native row decoding",
+    "Reserve whole selected-object rows before decoder iteration",
+    "Persist selected projection before admission"
+  ],
+  "forecast_byte_limit": 16777216,
+  "forecast_bytes_reserved": 4576496,
+  "forecast_rows_reserved": 115200,
+  "native_solves": 0,
+  "one_corrected_read_rows": 115200,
+  "original_authorization_sha256": "f4e7f822e3ad31ba5e51e162d4ee7b62d2dcf651aafe17401706cb66abdc3483",
+  "original_limit": 120000,
+  "other_limit_increases_requested": false,
+  "proposed_amended_cumulative_limit": 230400,
+  "remaining_original_runtime_seconds": 2724.548660516739,
+  "replay_evaluations": 0,
+  "runtime_increase_requested": false,
+  "source_rows": 0,
+  "status": "RESOLVED_BY_APPROVED_ROW_AMENDMENT_AND_ACCEPTED_PILOT",
+  "tests": "7 reader regressions passed in2.42s; earlier paired-coordinate/checkpoint tests2 passed",
+  "unused_original_rows": 4800
+}

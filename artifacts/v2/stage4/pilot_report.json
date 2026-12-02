@@ -1,0 +1,151 @@
+{
+  "accepted": {
+    "bytes": 4001,
+    "path": "C:\\Users\\BIT\\Documents\\Repo\\bike-share-project\\bike-share-demand-forecasting\\data\\v2\\stage4\\grant_a_20261102_v1\\pilot_v1\\manifest.json",
+    "sha256": "6376f1c0c025c388d2771c1af5af908eae34d04f0b287a15c2e339d293bf887d"
+  },
+  "authorization": "C:\\Users\\BIT\\Documents\\Repo\\bike-share-project\\bike-share-demand-forecasting\\data\\v2\\stage4\\grant_a_20261102_v1\\authorization.json",
+  "available_predictions": 115200,
+  "cache_status": "PASS_ZERO_SOURCE_REPARSE_ZERO_REFIT",
+  "calibration_test_access": false,
+  "cleanup_executed": false,
+  "counters": {
+    "derived_rows": 1507200,
+    "hash_bytes": 17116613,
+    "input_bytes": 1414827,
+    "input_rows": 240000,
+    "model_fits": 2,
+    "prediction_rows": 115200,
+    "training_rows": 40000
+  },
+  "cumulative_grant_wall_seconds": 515.533,
+  "execution_revision_amendment": "C:\\Users\\BIT\\Documents\\Repo\\bike-share-project\\bike-share-demand-forecasting\\data\\v2\\stage4\\grant_a_20261102_v1\\execution_revision_amendment.json",
+  "failures_preserved": [
+    "failed_pilot_1793613590300611100.json",
+    "verification_failure.json"
+  ],
+  "fits": 2,
+  "full_stage4_pass": false,
+  "git_mutations": false,
+  "limitations": [
+    "One fitting day and one validation day; resource evidence only, not model selection",
+    "20,000 mature hashed training samples per direction",
+    "Retrospective snapshot-recorded ID target; provider timezone, physical identity and calendar totals unverified"
+  ],
+  "main_run_resources": {
+    "minimum_available_ram_bytes": 7980130304,
+    "minimum_free_disk_bytes": 65630588928,
+    "peak_additional_disk_bytes": 2190467,
+    "peak_rss_bytes": 407945216,
+    "rss_includes_processing_children": true,
+    "runtime_seconds": 143.92130514694145
+  },
+  "metrics_summary": [
+    {
+      "direction": "arrivals",
+      "mae": 1.8204622879060535,
+      "n": 57600,
+      "predictor": "point",
+      "scheduled": 57600,
+      "wape_percent": 51.23352345427164
+    },
+    {
+      "direction": "arrivals",
+      "mae": 3.8511458333333333,
+      "n": 57600,
+      "predictor": "persistence",
+      "scheduled": 57600,
+      "wape_percent": 108.38333300760256
+    },
+    {
+      "direction": "arrivals",
+      "mae": 2.2226041666666667,
+      "n": 57600,
+      "predictor": "utc_day",
+      "scheduled": 57600,
+      "wape_percent": 62.55105829929447
+    },
+    {
+      "direction": "arrivals",
+      "mae": 2.4630034722222223,
+      "n": 57600,
+      "predictor": "utc_week",
+      "scheduled": 57600,
+      "wape_percent": 69.31664940293548
+    },
+    {
+      "direction": "arrivals",
+      "mae": 3.1185373263888887,
+      "n": 57600,
+      "predictor": "recent_average",
+      "scheduled": 57600,
+      "wape_percent": 87.7654298669064
+    },
+    {
+      "direction": "departures",
+      "mae": 1.872995570338598,
+      "n": 57600,
+      "predictor": "point",
+      "scheduled": 57600,
+      "wape_percent": 52.91570769644067
+    },
+    {
+      "direction": "departures",
+      "mae": 3.8507291666666665,
+      "n": 57600,
+      "predictor": "persistence",
+      "scheduled": 57600,
+      "wape_percent": 108.79046497939964
+    },
+    {
+      "direction": "departures",
+      "mae": 2.2485069444444443,
+      "n": 57600,
+      "predictor": "utc_day",
+      "scheduled": 57600,
+      "wape_percent": 63.52462232685894
+    },
+    {
+      "direction": "departures",
+      "mae": 2.4647569444444444,
+      "n": 57600,
+      "predictor": "utc_week",
+      "scheduled": 57600,
+      "wape_percent": 69.63409848930743
+    },
+    {
+      "direction": "departures",
+      "mae": 3.130597511574074,
+      "n": 57600,
+      "predictor": "recent_average",
+      "scheduled": 57600,
+      "wape_percent": 88.44536819043881
+    }
+  ],
+  "next_proposal": "artifacts/v2/stage4/remaining_stage_proposal.md",
+  "phase_seconds": {
+    "arrivals_fit_and_predict_seconds": 1.5473002000362612,
+    "departures_fit_and_predict_seconds": 1.4442674000165425,
+    "source_projection_seconds": 0.1448441999964416
+  },
+  "predictions": 115200,
+  "source_members": [
+    "part_0487",
+    "part_0502"
+  ],
+  "source_reparse_during_recovery": false,
+  "source_rows": 240000,
+  "stage3_code_and_accounting_unchanged": true,
+  "status": "PASS_RESOURCE_PILOT_ONLY",
+  "successful_recovery_execution_seconds": 4.109132100013085,
+  "telemetry_limitation": "Main runner monitored continuously; standalone verification measurements are sampled separately.",
+  "training_samples": 40000,
+  "verification_resources": {
+    "minimum_available_ram_bytes": 8015564800,
+    "minimum_free_disk_bytes": 65629720576,
+    "peak_additional_disk_bytes": 2279899,
+    "peak_rss_bytes": 302100480,
+    "rss_includes_processing_children": true,
+    "runtime_seconds": 217.00535463466076
+  }
+}

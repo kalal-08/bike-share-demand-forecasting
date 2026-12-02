@@ -1,0 +1,32 @@
+{
+  "date": "2026-10-23",
+  "scope": "SOURCE_ONCE_INTEGRATION_IMPLEMENTATION_BEFORE_AUTHENTIC_BUILDS",
+  "v2": {
+    "command": ".venv-v2/Scripts/python.exe -B -m pytest tests/v2 -q -p no:cacheprovider --tb=short --basetemp=data/v2/stage1/source_once_may_1/synthetic-v2-011",
+    "passed": 166,
+    "pytest_seconds": 166.05,
+    "guard_runtime_seconds": 167.77097299997695,
+    "sampled_peak_aggregate_rss_bytes": 571252736
+  },
+  "v1_stage0": {
+    "command": ".venv/Scripts/python.exe -B -m pytest tests --ignore=tests/v2 -q -p no:cacheprovider --tb=short --basetemp=data/v2/stage1/source_once_may_1/synthetic-v1-012",
+    "passed": 113,
+    "pytest_seconds": 31.14,
+    "guard_runtime_seconds": 34.95466909999959,
+    "sampled_peak_aggregate_rss_bytes": 273842176
+  },
+  "synthetic_accounting": {
+    "charged_to_month": "2026-05",
+    "reserved_seconds_without_refund": 600,
+    "recorded_guard_runtime_seconds": 410.79129260010086,
+    "additional_conservative_startup_and_unmonitored_seconds": 40,
+    "conservative_seconds": 450.79129260010086,
+    "short_unguarded_red_check_rss": "NOT_VERIFIED",
+    "reservation_charged_once": true
+  },
+  "git_diff_check": "PASS_WITH_EXISTING_STAGE0_CRLF_WARNINGS",
+  "new_source_csv_rows": 0,
+  "downloads": 0,
+  "new_identity_acceptance": "NOT_YET_VERIFIED",
+  "environment_note": "Two existing compatible environments; no claim that bare pytest in either alone collects the entire combined suite."
+}

@@ -1,0 +1,50 @@
+{
+  "producer": "Controller after confirmed terminal worker; not a successful CLI ingestion report",
+  "verdict": "BLOCKED",
+  "session_id": 92349,
+  "exit_code": 1,
+  "stopped_by_controller": true,
+  "last_progress_rows": 3800000,
+  "accepted_manifest_exists": false,
+  "reason": "Independent static review found unanchored acceptance-time reference-ledger provenance and COMPLETE-before-cache abrupt-termination hazard. Owner required fail-closed behavior; stopped without retry.",
+  "cache_reuse": "NOT_REACHED",
+  "recovered_artifacts_accepted": false,
+  "downloads": 0,
+  "csv_trip_rows_reparsed": 0,
+  "additional_months": 0,
+  "executed_authorization": "recovery_authorization.json",
+  "terminal_accounting": "recovery_closure.json",
+  "review": {
+    "critical": [],
+    "important": [
+      {
+        "location": "src/v2/data/recovery.py (executed version) COMPLETE before cache check",
+        "status": "FIXED_SYNTHETIC_ONLY_63_FOCUSED_PASSED",
+        "ruling": "No accepted manifest or COMPLETE state until the fresh candidate-cache check finishes. Abrupt-exit regression reproduced the old gap."
+      },
+      {
+        "location": "accepted Stage 0 raw reference ledger",
+        "status": "UNRESOLVED_BLOCKER",
+        "ruling": "Accepted report authenticates path/counts, not acceptance-time bytes or a full logical fingerprint digest. Current hashing cannot backdate identity. Found ledger pins in older different failed folders, not this full ledger. Require an authoritative historical pin or separately approved fresh source proof; do not rebuild/retry."
+      }
+    ],
+    "minor": [
+      {
+        "location": "src/v2/data/ingest.py replay_eligible NULL",
+        "status": "FIXED_SYNTHETIC_ONLY",
+        "ruling": "IS DISTINCT FROM FALSE; exact NULL-damage regression observed RED before fix."
+      }
+    ],
+    "declined": [
+      "actual worker result/integrity/resources",
+      "fresh test execution",
+      "historical station/production eligibility"
+    ],
+    "reviewer": "/root/april_recovery_review",
+    "raw_report_saved_later": true
+  },
+  "corrected_code_real_data_verified": false,
+  "original_failed_receipt_unchanged": true,
+  "old_interrupted_recovery_receipt_preserved": true,
+  "scope_stop": "No retry, rebuild, Stage 2, commit, push or merge. Focused synthetic corrections/tests and handoff only."
+}

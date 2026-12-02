@@ -1,20 +1,178 @@
 # Citi Bike Forecasting & Rebalancing V2
+
+**Current Stage 3 execution, 2026-11-02:** Implementation/synthetic verification only. Authentic policy/numeric approval remains pending in `../artifacts/v2/stage3/authentic_pilot_proposal.md`; no full Stage 3 PASS or Stage 4 authority. The revised stage prompt incorporates all eight audit corrections without changing Stages 0–8 or the approved scientific gates.
+
+## Current acceptance — 2026-11-01: PASS_RESEARCH_SCOPE (V3)
+
+Stage 2 is complete for ADR-0011's `SOURCE_SNAPSHOT_RECORDED_IDS_V1` research
+contract. Stage 0 remains CONDITIONAL_PASS and accepted Stage 1 is preserved.
+Stage 3 has not started and requires separate authorization.
+
+The V3 accepted manifest is `data/v2/stage2/full_stage_20261101_v3/accepted/manifest.json`
+(SHA-256 `f0e5a684e4276b64ad705f5eaaa78fd584a95356273ac03e2747e82d01553648`).
+Its authentic admission and post-cleanup reader receipts support all five research
+gates: 24 source months, 92,085,994 physical source occurrences, 100 frozen
+training-selected raw IDs and 3,504,000 station-hour-direction rows. Independent
+panel comparison found zero differences. The cohort hash is
+`b690012a60efc552cc8bb94e8de6d72da9689a1faec73899d951a1eb41146c6d`.
+See `artifacts/v2/stage2/stage2_v3_closure.json` for current metrics and receipts.
+
+The separate cleanup retired 5,296 dependency-cleared Parquet files, freeing
+3,743,002,208 bytes (3.49 GiB). All 107 protected pins and the source budget remained
+unchanged. V1, raw/Stage 1 objects, accepted V3 files, accounting, code snapshots,
+compact historical evidence and imported legacy helpers remain. Historical v1/v2
+bulk is retired and cannot be reproduced in full from its retained files; its
+reported PASS claims remain withdrawn. The normal V3 reader returned all
+3,504,000 rows after cleanup with zero source reparse. Final focused regression:
+82 passed in 38.76 seconds; earlier overlapping runs are not added to that total.
+
+This verifies snapshot-recorded ID activity, not historical physical-station
+validity, calendar-total demand, observed inventory or provider-confirmed timezone.
+Original unsupported counts remain NULL. Timestamp semantics remain
+OWNER_APPROVED_PROVISIONAL. No downloads, dependency or database changes, Git
+mutations, training or Stage 3 execution occurred. Both execution grants are
+closed; remaining headroom does not authorize another run.
+
+The dated execution notices below are historical; the approved architecture,
+contracts and Stages 0–8 remain canonical. No scientific acceptance gate changed.
+
+**Historical verification correction, 2026-11-01:** Stage 2 is IN_PROGRESS_REPAIR.
+The full-stage v1/v2 completion notice below is a withdrawn historical claim,
+not current acceptance. Preserve Stages 0–8 and ADR-0011; no scientific gate is
+changed. Only versioned repair and synthetic tests are currently authorized.
+Authentic verification needs a separate numeric grant; Stage 3 is unstarted.
+
+
+**Historical withdrawn Stage 2 completion claim (v2, 2026-11-01):**
+Prior attempt full_stage_20261031_v1/ was audited and marked SUPERSEDED. Repaired execution under
+data/v2/stage2/full_stage_20261101_v2/ completed with verdict PASS_RESEARCH_SCOPE.
+The top 100 qualifying cohort stations are frozen (hash 1034ae4d3d0f17e1483408cce634c904f9597cabd8849984794a1428f63a9f73).
+Full 17,520-hour UTC dense panel (3,504,000 station-hour-direction rows) is published in
+data/v2/stage2/full_stage_20261101_v2/accepted_research_v2/manifest.json (SHA-256 ed7b823794de09807075a1e4d68a57d986863daa8c3f2858b9e102b5b4189a79)
+and verified via stage2_validation.json (SHA-256 6fdd62afbf84b6320e9282a5f033a67380b06a07acbdb968a135c2bba3809afa).
+Lineage binds to 24-generation collection root SHA-256 44f2733bb7c788813631eebe5b4834bc1ac0c5c5a3151f0a2fdc2bac1bd054dc.
+All 56 distinct Stage 2 tests pass. Directional quality accounting published (92,085,994 departures and arrivals).
+See artifacts/v2/stage2/stage2_audit_and_repair_report.md and PROJECT_STATUS/HANDOFF. Stage 3 remains unauthorized until explicit owner grant.
+
+
+**Owner-approved Stage 2 research direction and conditional pilot (2026-10-28):**
+[ADR-0011](adr/0011-snapshot-scoped-recorded-id-research-target.md) and the current
+[resume package](../artifacts/v2/stage2/next_pilot_proposal.md) consolidate the
+source-snapshot target, separate correction/training vintages, downstream claims
+and research Section G gate. The latest owner instruction authorizes one bounded
+pilot only after amendments and focused tests pass. Strict old-target requirements
+below remain historical for that target, not blockers for the narrowed research
+branch. Current stage evidence is in
+PROJECT_STATUS/HANDOFF, not the older execution summaries below.
+
 ## Corrected Phase 3 Master Implementation Plan | Phase 4 Agent Edition
 
-**Edition:** 2026-10-18, amended 2026-10-20 | **Status:** Owner approved Stage 0 execution and the ten corrections in ADR-0005. Later implementation gates remain evidence-dependent.
+**Historical edition checkpoint:** 2026-10-18, amended 2026-10-21 | **Historical status:** Stage 0 remains CONDITIONAL_PASS under ADR-0008, not full PASS. Stage 1 is IN_PROGRESS, with April's initial batch accepted after fresh-source verification. The owner authorized one bounded cached May–June sequence under `../artifacts/v2/ingest/may_june_authorization.json`; this is not a full-history backfill or Stage 2 authorization. Historical station validity, calendar-window completeness and a positive production-target baseline remain unverified. Current execution evidence, rather than historical test totals or failures, is recorded in PROJECT_STATUS, HANDOFF and `../artifacts/v2/ingest/`.
 
 **Canonical editable file:** `docs/BIKE_V2_MASTER_IMPLEMENTATION_PLAN.md` inside the existing repository. The Downloads file is the historical imported source.
 
-**Original repository:** <https://github.com/kalal-08/bike-share-demand-forecasting> — preserve repository identity, history, old results and tests. **Do not rename it now.**
-**Scope:** Citi Bike V2 alone, not the Finance Agent. This is an execution specification and research-based revision, **not** evidence that Phase 4 has begun or that datasets/models/deployments have been tested.
+**Historical execution, 2026-10-23:** June's separately authorized 5,400-second,
+zero-CSV verification extension passed correspondence, typed/cache verification,
+preservation and atomic publication in 2,985.67375419999 charged seconds. All three
+cached monthly source snapshots are accepted, not production labels. Stage 1
+remains IN_PROGRESS; Stage 0 CONDITIONAL_PASS; Stage 2 NOT_STARTED. See
+`../artifacts/v2/ingest/june_verification_extension_closure.json` and the updated
+remaining-21-month plan. No other month, pilot, resource expansion or Stage 2 is
+authorized. This execution note changes no architecture, scientific contract or gate.
 
-> **Evidence boundary.** The separately generated Citi Bike Phase 3 Deep Research report was not accessible as a retrievable file during this revision. Consequently, this document is a *corrected replacement master plan*, not a line-by-line redline of that inaccessible report. It is grounded in the full 89-page Wave 1 Phase 2.2 final reference/source-verification PDF, the actual connected V1 GitHub files inspected on 18 October 2026, the Bike Phase 3 master planning prompt, and specified official docs. Source ZIP/DST/benchmark gates remain open. The user should compare the separately generated report before treating this as a literal supersession of all of its contents.
+**Previous execution, 2026-10-22:** The separately approved prospective June-only
+10-GiB continuation exhausted its remaining clock during full-field output
+comparison. Source/identity proof reuse and durable output descriptors passed;
+typed/cache/publication did not run. June is BLOCKED_RUNTIME and unaccepted;
+April/May remain accepted source snapshots. Preserve all old grants, reservations
+and measured overshoots. See `../artifacts/v2/ingest/june_admission_closure.json`
+and `../artifacts/v2/ingest/remaining21_execution_plan.md`. No other month or Stage 2 is authorized.
+This factual update changes no scientific contract, architecture or stage gate.
+
+**Previous execution, 2026-10-22:** The owner-approved June-only 4,800-second recovery
+used 1,737.8410190999275 seconds and zero CSV rows. Source/identity authentication
+and full finalization completed; typed verification stopped at the unchanged
+8-GiB June disk cap with a recorded sampling overshoot. June remains BLOCKED_DISK
+and unaccepted. Source-only April/May are accepted; Stage 1 remains IN_PROGRESS.
+See `../artifacts/v2/ingest/june_finalization_closure.json` and execution report.
+Unused time does not authorize a disk increase, another month or Stage 2. The
+remaining-history storage/runtime proposal is planning only; no architecture,
+scientific definition or stage gate is changed by these execution notes.
+
+**Current execution authorization, 2026-10-21:** The owner subsequently submitted
+the audited Stage 1 kickoff for implementation and one cached-April initial batch.
+That narrow authorization supersedes the earlier no-Stage-1 execution status
+above, not the scientific contracts, stage gates or historical source evidence.
+Stage 0 stays CONDITIONAL_PASS. Current Stage 1 status is IN_PROGRESS — April
+INITIAL BATCH PASS after the separately authorized fresh-source verification.
+All four members, 3,860,371 rows, output reconciliation and the zero-reparse cache
+check passed; the accepted manifest is authenticated by COMPLETE accounting.
+Evidence is `../artifacts/v2/ingest/fresh_verification_result.json` and current
+PROJECT_STATUS/HANDOFF. This does not establish full Stage 1 PASS or production
+historical identity/calendar completeness.
+
+Historical initial failure: the attempted final provenance join exhausted its
+internal spill cap before manifest publication; its then-bounded correction had
+synthetic proof only. Those failed artifacts and accounting remain unchanged. Fresh limits,
+preservation and source scope are recorded in `../artifacts/v2/ingest/authorization.json`
+and current PROJECT_STATUS/HANDOFF. No Stage 2, backfill, Git mutation or release
+is authorized. Stages 0–8 and all acceptance requirements remain unchanged.
+The subsequent local-cache audit inventories April–June originals for reuse in
+future authorized batches; it grants no additional ingestion or downloads.
+The current 24-month cache inventory is `../artifacts/v2/ingest/source_inventory.json`.
+The subsequently approved single verification-only recovery stopped BLOCKED before
+publication: acceptance-time provenance for its full reference ledger was unproven.
+`../artifacts/v2/ingest/recovery_closure.json` records the consumed attempt and debt;
+no retry, additional month or download is authorized by that closed grant.
+
+The owner subsequently authorized the recorded combined May–June scope/budgets
+and automatic task-related defect correction within those bounds. One attempt
+per cached month may proceed automatically after the preceding month passes.
+`../artifacts/v2/ingest/may_june_authorization.json` records the grant and executable
+pins; the earlier proposal remains historical. New reservation ceilings are
+5,500,000 May and 6,500,000 June, 12,000,000 combined and 19,728,000 including
+closed April debt. New processing time is at most 3,600 seconds per month and
+7,200 combined. New disk is at most 6/8 GiB respectively, 14 GiB combined and
+18 GiB total retained Stage 1 disk; RSS remains 2 GiB and free-disk reserve 10 GiB.
+No prior source CSV reparse, download, other month, model, Git mutation or Stage 2
+is authorized. Accepted snapshots and historical failures remain immutable;
+new collection versions must exclude every conflicting variant, including earlier
+occurrences. Provider checksum, remote identity and independent member-list
+evidence stay NOT_VERIFIED. No scientific or quality gate is changed.
+
+**Current execution, 2026-10-22:** The separately approved 1,800-second May
+verification extension completed source-only snapshot admission with zero CSV
+reparsing. Manifest hash is
+`9cdda66509fc0a768ff09b2873f30d857d5b6a0f00bee618577cd3c2aa31138e`.
+June subsequently reached all six member EOF checks and saved its source
+checkpoint, then stopped at the 3,600-second runtime ceiling during derived output
+finalization. It is BLOCKED and not accepted. Further checkpoint-based finalization
+requires a separate runtime amendment; no source CSV reparse is proposed. This
+updates execution status only, not scientific contracts or Stage 1/full-history gates. Current
+receipts are `may_verification_extension-001.json` and
+`may_verification_extension_execution.md` and `may_verification_extension_closure.json`
+under `../artifacts/v2/ingest/`.
+
+**Previous execution checkpoint, 2026-10-22:** The separately approved fresh May
+comparison earned a durable new source proof for all 4,694,878 rows/five members.
+The corrected verifier compared all 8,555,249 April–May occurrences, then stopped
+at the approved runtime boundary during final preserved-file authentication.
+No candidate/accepted May manifest or cache admission exists; June did not start.
+The missing original anchor was not backdated. All old debt is retained; the next
+proposal is verification-only, with zero new CSV rows/downloads. See
+PROJECT_STATUS/HANDOFF and `../artifacts/v2/ingest/may_comparison_closure.json`.
+No scientific contract, stage gate, physical limit or historical target changed.
+
+**Original repository:** <https://github.com/kalal-08/bike-share-demand-forecasting> — preserve repository identity, history, old results and tests. **Do not rename it now.**
+**Scope:** Citi Bike V2 alone, not the Finance Agent. Phase 4 Stage 0 has begun and its bounded work is recorded in `PROJECT_STATUS.md`, `HANDOFF.md` and source/evaluation evidence. This execution specification does not establish completion of later stages, trained V2 model results or deployment; planned acceptance tests remain unexecuted unless an explicit validation record says otherwise.
+
+> **Historical authoring evidence (2026-10-18).** The separately generated Citi Bike Phase 3 Deep Research report was not accessible as a retrievable file during original authoring. Consequently, this document was a *corrected replacement master plan*, not a line-by-line redline of that inaccessible report. It was grounded in the full 89-page Wave 1 Phase 2.2 final reference/source-verification PDF, the actual connected V1 GitHub files inspected on 18 October 2026, the Bike Phase 3 master planning prompt, and specified official docs. The then-open source ZIP/DST/benchmark checks are historical authoring state, not the current Stage 0 verdict. Subsequent accepted ADRs and execution evidence govern current status; see `../artifacts/v2/stage0/revision_review.md` for the document cross-check and remaining gates.
 
 ---
 
 # A. Executive verdict and required corrections
 
-**Canonical authority:** This repository copy is the original master plan with owner-approved corrections, not a second roadmap. Downloads Markdown and PDFs are historical inputs. ADR-0005 and `PHASE2_CONTRACT_AMENDMENTS.md` explicitly supersede conflicting historical wording. This amendment does not authorize Stage 1 execution.
+**Canonical authority:** This repository copy is the original master plan with owner-approved corrections, not a second roadmap. Downloads Markdown and PDFs are historical inputs. ADR-0005 through ADR-0009 and `PHASE2_CONTRACT_AMENDMENTS.md` supersede conflicting historical wording. ADR-0008 permits a separately labelled source-snapshot diagnostic for conditional Stage 0 admission only; ADR-0009 records the current execution exception and exact accepted architectural directions. Neither changes production scientific definitions or authorizes Stage 1. The primary V2 target is `KNOWN_ID_RECORDED_ENDPOINTS_V1`: recorded completed-trip activity with known, valid, time-appropriate station IDs, not all trip demand. Generic forecasting references to demand below mean this recorded-activity proxy; preserved V1 claims retain their historical definitions.
 
 **Recommendation:** Adopt the nine dependency-derived engineering stages, **Stage 0 through Stage 8**, below. Stage 0 is a mandatory source, contract and environment admission stage. Later stages have strong executable handoff boundaries. Nine stages here are a risk-based grouping, not a target number: canonical source correctness; time/station semantics; information sets; modeling; simulation; optimization; public proof; final independent release each require distinct acceptance evidence.
 
@@ -52,7 +210,7 @@ Source files, read 18 Oct 2026: [V1 README](https://github.com/kalal-08/bike-sha
 
 **Boundaries:**
 
-- *Observed*: officially published completed historical rentals and returns (start/end events), with quality and licensing restrictions.
+- *Observed*: officially published completed historical rentals and returns (start/end events), with quality and licensing restrictions. Forecast departures and arrivals use independently qualifying known-ID endpoints; unassigned endpoints remain in a separate quality ledger, not silently attributed or discarded.
 - *Retrospective forecast*: hypothetical availability of all **previous completed hours** at origin O; monthly archives actually published later. Show `RETROSPECTIVE_HISTORICAL_OBSERVATIONS`, never assert a production historical forecast feed existed.
 - *Synthetic operations*: scenario initial stock/capacity/transfer plan and completed-event-based counterfactual simulator; real missed requests are unknown and not reconstructed.
 - *Public site*: finite, versioned, previously evaluated JSON packs; filters genuinely change stored outcomes but do **not** invoke unrestricted inference or solver.
@@ -122,13 +280,30 @@ original_timestamp_text: string         -- preserve before parsing
 source_time_policy_version: string
 ```
 
-Ingestion may preserve an arrival observation if start station is missing, or a departure if end station is missing, **if** the approved directional eligibility policy explicitly allows it; such a record cannot be used for internal bike-conservation replay unless endpoints are categorised inside/outside. Separately count start-side and end-side valid-event exclusions. Exact duplicate (`ride_id`, canonical content hash equal) is idempotent; conflicting duplicate same ride ID but different times/stations is **quarantined for explicit resolution**, not last-write-wins. V1 used `ON CONFLICT DO NOTHING` for its scope; V2 logs more evidence.
+Under ADR-0007, evaluate departure and arrival endpoint eligibility independently. A valid, time-appropriate start ID can contribute a departure when the end ID is missing; a valid end ID can contribute an arrival when the start ID is missing. Preserve the full source record and every unassigned endpoint in the quality ledger. A usable forecasting endpoint does not make its trip conservation-safe: replay requires separately validated endpoint/boundary classification. Never invent IDs from station names or coordinates; recovery needs independent, approved, time-valid evidence. Exact duplicate (`ride_id`, canonical content hash equal) is idempotent; conflicting duplicate same ride ID but different times/stations is **quarantined for explicit resolution**, not last-write-wins. V1 used `ON CONFLICT DO NOTHING` for its scope; V2 logs more evidence.
+
+**Stage 1 storage amendment (ADR-0010):** Monthly objects retain every source
+occurrence once. Immutable collection manifests pin membership, parent generation
+and identity-delta hashes. Preserve append-only occurrence indices and the existing
+first-admitted exact-duplicate representative; quarantine every conflicting
+variant in the applicable generation. Manifest-bound readers apply identical
+decisions to canonical, quarantine and endpoint views. Old accepted generations
+remain reproducible; no mutable latest state may reinterpret them. This changes
+storage, not the C2–C8 scientific targets or eligibility safeguards.
+
+Physical Parquet order is not occurrence identity. Pin a validated bounded logical-
+ordering descriptor to source hashes and collection membership before identity
+allocation; prove exact ordinal coverage rather than trusting min/max statistics.
+Use that descriptor consistently across identity construction and logical views,
+without renumbering records or weakening member/provenance reconciliation.
 
 ## C3. Source timestamp and DST policy
 
-**Canonical** timestamps are UTC-aware instants; hourly index is `(station_version, direction, bucket_start_utc)` with `[start, end)` bounds and `end=start+3600s`. Convert **only after** raw-source timezone semantics are evidenced by docs and samples; do not guess that naive trip timestamps are UTC or local. Preserve original strings/format and inferred/verified offset confidence. When a **naive New York local timestamp** lies in repeated fall `01:00` and no disambiguating source field exists, **quarantine** rather than invent `fold`. Likewise do not coerce nonexistent spring local `02:00` to another hour without authority.
+**Canonical** timestamps are UTC-aware instants; hourly index is `(station_version, direction, bucket_start_utc)` with `[start, end)` bounds and `end=start+3600s`. ADR-0006 authorizes `NY_WALL_PROVISIONAL_V1`: provisionally interpret offset-free source text as `America/New_York`, preserving raw strings, sample/archive/member/row provenance and policy version. Label the basis `OWNER_APPROVED_PROVISIONAL` and provider_timezone_verified=false; this is not provider confirmation. Convert only unambiguous valid timestamps. Quarantine repeated fall `01:xx` endpoints rather than inventing a fold, and flag both candidate station/direction UTC hours incomplete with count NULL. Never coerce nonexistent spring local `02:xx` forward; unbounded times taint the affected partition/direction. Provider confirmation remains a follow-up; contradictory evidence requires versioned V2 rederivation, not a silent policy change.
 
 **Exact deterministic DST fixtures, independent of archive access:**
+
+ADR-0007 changes only station-assignment treatment, not timestamp classification. All ambiguous endpoints remain quarantined with raw text and candidate instants. Otherwise qualifying known-ID endpoints still taint both candidate hours; unbounded temporal uncertainty affecting the target still taints the affected partition/direction. An unassigned endpoint keeps its temporal uncertainty in the ledger and is excluded from this target; absence of its station ID alone is not a reason to taint every station's known-ID count.
 
 - **Fall back 2025-11-02**, `America/New_York`: local day spans **25 elapsed UTC hourly buckets**; local `01:00` with `-04:00` is **2025-11-02 05:00 UTC**, and local `01:00` with `-05:00` is **06:00 UTC**; these must remain separate keys.
 - **Spring forward 2026-03-08**: local day spans **23 elapsed UTC hourly buckets**; `02:00` local does **not exist**; never synthesize that bucket. Local display uses time zone + offset + fold where available.
@@ -137,19 +312,40 @@ Ingestion may preserve an arrival observation if start station is missing, or a 
 
 ## C4. Station entity/time validity and zero/missing
 
-**Approved quality propagation:** Quarantined events never silently disappear into complete-source zeros. Mark every candidate UTC bucket for an unresolved local timestamp as `PARTIAL_SOURCE`; if time cannot be bounded, mark the affected source partition/direction partial. With a missing station endpoint, retain a separately valid opposite-direction event, but mark the unresolved side as unassigned coverage loss across potentially affected cohort buckets. Unknown endpoint is not automatically EXTERNAL. Directional eligible counts, exclusions and unknown assignments must reconcile to source rows. Any required historical window touching a partial bucket is ineligible unless a separately approved missingness method applies. Exclude partial labels from evaluation and report excluded numerator and denominator counts. Complete zeros require byte-complete source and no unresolved assignable events.
+**Active research branch, ADR-0011:** use exact source-reported ID entities and
+`snapshot_recorded_endpoint_count` qualified by frozen source scope and correction
+vintage. Do not infer physical validity/calendar completeness; keep original known-ID
+fields NULL where unsupported. Full-hour, reason-specific quality and NULL/zero rules
+remain. Cohort selection uses its independent frozen training scope/vintage, not
+later global outcomes. The stricter physical-station clauses below are retained
+for the original target and are not research-pilot admission requirements.
+
+**Approved primary target (ADR-0007):** `KNOWN_ID_RECORDED_ENDPOINTS_V1` counts recorded completed-trip endpoints with valid, time-appropriate station IDs independently by direction. Missing station attribution alone is outside this target and must not mark every station's known-ID count incomplete. This supersedes the earlier strict station-attribution forecasting rule; it does not claim complete attribution of all recorded trips or measure latent attempted demand.
+
+**Unassigned-endpoint ledger:** Retain every endpoint without a valid time-appropriate station assignment, keyed by source manifest/member/row/direction, with raw identity fields, timestamp text/status/candidates, reason flags and provenance. No identity may be invented from names or coordinates. Report counts and rates by direction, bounded time and supported dimensions such as rideable type; unresolved time gets an explicit unknown-time category, never a guessed hour. State source scope, denominator and duplicate/reject accounting basis for each rate; distinguish overlapping reason flags and reconcile counts to source rows. Label partial-source rates as partial, not full-month estimates. Ledger records remain private subject to artifact rights; public summaries require content review. Missingness may be systematic: an aggregate missing-ID rate does not bound station-level bias.
+
+For a declared accounting population, `unassigned_rate = unassigned_endpoint_count / source_endpoint_count` with matching direction/time scope and duplicate/reject basis. A zero or unknown denominator yields unavailable, not 0%. Do not assign an unknown endpoint to a station merely to produce a station-specific rate.
+
+**Unchanged quality safeguards:** Incomplete or missing source coverage remains NULL, not zero. Malformed source records and temporal uncertainty that could affect qualifying known-ID endpoints still propagate partial state to relevant candidate hours or the affected partition/direction under C3. Unassigned endpoints retain timestamp quarantine in the ledger. Unknown endpoint is not automatically EXTERNAL. Any required historical input touching an incomplete bucket is ineligible; exclude incomplete labels from evaluation and report denominators. Zero is allowed only with source-complete coverage, no unresolved uncertainty affecting qualifying endpoints, and no qualifying known-ID events. It means zero known-ID recorded endpoints, not zero total activity, attempted demand or unmet requests.
 
 `station_version=(canonical_station_id, valid_from_utc, valid_to_utc, source_evidence_hash)`, carrying raw aliases, coordinates, relocation/merger reasoning, and source status evidence. Select cohort **only from train-time** stability/coverage and minimum activity thresholds established in Stage 0, not by full 24m future activity. Never retroactively apply today's GBFS capacity/status to past times as measured truth.
 
-`station_hour` includes `station_version`, `direction`, `bucket_start_utc`, `bucket_end_utc`, `completed_trip_count int|null`, `observation_state`, `source_completeness`, `station_service_state`, `source_manifest_id`. Accepted observation states: `OBSERVED_COUNT`, `ZERO_COMPLETED_RIDES_WITH_COMPLETE_SOURCE`, `PARTIAL_SOURCE`, `SOURCE_MISSING`; independent operating status includes `STATION_SERVICE_UNKNOWN` and `VERIFIED_OUT_OF_SERVICE` only where independently evidenced. **Zero is a count of completed recorded rides, not proof of attempted demand or operating stock.** `NULL` missing/incomplete excludes evaluation and feature windows unless an explicit missingness method and its audit is approved.
+`station_hour` includes `station_version`, `direction`, `bucket_start_utc`, `bucket_end_utc`, `completed_trip_count int|null`, `target_definition_version=KNOWN_ID_RECORDED_ENDPOINTS_V1`, `observation_state`, `source_completeness`, `station_service_state`, `source_manifest_id`, and a reference to the unassigned-endpoint quality summary. Existing proposed state names `OBSERVED_COUNT` and `ZERO_COMPLETED_RIDES_WITH_COMPLETE_SOURCE` are qualified by this target version; `PARTIAL_SOURCE` and `SOURCE_MISSING` still represent unknown counts. Independent operating status includes `STATION_SERVICE_UNKNOWN` and `VERIFIED_OUT_OF_SERVICE` only where evidenced. Neither zero nor ID availability proves station operation or stock. These are downstream documentation requirements, not implemented schema changes.
 
 ## C5. Origin-safe feature, label, trajectory and availability contracts
+
+**Research qualification, ADR-0011:** the active target is
+`SOURCE_SNAPSHOT_RECORDED_IDS_V1`, with explicit source-scope and label-vintage
+hashes. The original known-ID target illustration below is historical. Its
+origin/horizon, feature-cutoff, label-maturity and retrospective-availability
+rules remain applicable; no future event becomes a feature or cohort selector.
 
 For an integer UTC-hour origin **O** and each integer lead **h in 1..H, 1<=H<=24**:
 
 ```text
 B(O,h) = [ O + (h-1)*3600 seconds , O + h*3600 seconds )
-y(station,direction,O,h) = count of accepted source events in B(O,h)
+y(station,direction,O,h) = count of independently qualifying known-ID endpoints in B(O,h)
+target_definition_version = KNOWN_ID_RECORDED_ENDPOINTS_V1
 feature_event_bucket_end_utc <= O   (every demand-derived lag/rolling feature)
 source_available_at_utc <= O        (only if independently evidenced)
 training_label_end_utc <= model_fit_cutoff_utc (every fitted sample)
@@ -163,17 +359,30 @@ The complete trajectory grain is `(run_id, station_version, origin_utc, directio
 
 ## C6. Run, fold, interval and metrics contracts
 
+**Research qualification, ADR-0011:** run/label/metric artifacts carry the research
+target, selected source scope, final label vintage and separate frozen training
+cohort vintage. Compare only matching populations; never claim physical-station
+or calendar-total accuracy. All calibration, test-isolation and denominator rules
+remain. The accepted V3 cohort is frozen; use its separate training-vintage and semantic/file hashes. Future feature or fold proposals do not authorize cohort reselection.
+
 **Approved quantile correction:** Use `k=ceil((n+1)*0.8)` without capping. If `k>n`, `n=0`, or the declared minimum sample count is unmet, return `INSUFFICIENT_CALIBRATION`. Only a predeclared eligible pooled fallback may replace the group. This supersedes the capped-rank and alternate status wording below; empirical coverage remains mandatory and is not guaranteed by the nominal level.
 
 `run_manifest`: `run_id`, `git_sha`, `data_snapshot_hash`, `station_cohort_hash`, `feature_contract_version`, `folds`, `train_label_cutoffs`, `model_id`, `hyperparams`, `seed`, `calibration_cutoff`, `interval_method_id`, `prediction_sha256`, `metrics_sha256`, `license_version`, Python/dependency lock hash, warnings, plus human-readable run status. All result artifacts are immutable after publication; a rerun with changed inputs gets a new `run_id`.
 
 Chronological evaluation must explicitly allocate **training**, **model selection/tuning validation**, **interval calibration**, and **untouched final test** time blocks; choose actual dates only after Stage 0 final window. Suggested *planning illustration* on fully validated 24 contiguous months: earliest **16 months train**, next **3 months tuning**, next **2 months calibration**, final **3 months test**. Validated 12-month fallback: **7 train / 2 tune / 1 calibration / 2 final test**. These are not yet accepted folds: verify season/holiday/DST representation and rolling-origin counts, and document limited seasonal claims for short windows. For each refit at C, filter training rows by **target end <= C**. Use expanding rolling-origin validation to tune, then freeze method and calibrate only on earlier eligible calibration origins. A purported final test with hidden tuning must be rejected.
 
-**Metrics, separately by direction and lead**: `MAE=sum_i |p_i-y_i|/n`, `WAPE=100*sum_i|p_i-y_i|/sum_i y_i` only where denominator positive; report `n`, denominator and excluded counts. Compute WAPE from pooled sums, **never** average independent station-WAPEs. Supplement `RMSE`, per-station/volume-bin/NYC-hour/weekday/month and prediction-positive rate. Count baselines and fitted variants only over **identical eligible origin/station/direction/lead rows**. No claimed V2 superiority if comparison data/folds differ from V1 original tests.
+**Metrics, separately by direction and lead**: `MAE=sum_i |p_i-y_i|/n`, `WAPE=100*sum_i|p_i-y_i|/sum_i y_i` only where denominator positive; report `n`, denominator and excluded counts. Compute WAPE from pooled sums, **never** average independent station-WAPEs. Supplement `RMSE`, per-station/volume-bin/NYC-hour/weekday/month and prediction-positive rate. Count baselines and fitted variants only over **identical eligible origin/station/direction/lead rows and target definitions**. Carry `target_definition_version` and an unassigned-quality-summary reference in station-hours, labels, trajectories, model/run manifests, metrics and comparison artifacts. MAE/WAPE and calibrated intervals describe known-ID recorded activity only; omitted unassigned endpoints are not forecast errors against total activity. Report their quality rates separately without assuming random missingness or correcting unknown station totals. No claimed V2 superiority if target, data, folds or denominators differ from V1/strict-policy results; historical artifacts retain their original lineage.
 
 **P0 uncertainty:** nonnegative split-conformal-style absolute residual intervals for each `(direction, lead)` pooling across training-cohort stations on a **calibration-only** interval. For each group with `n` valid residuals `r_i=abs(y_i-p_i)`, use rank `k=ceil((n+1)*0.8)` without capping and `q=sorted(r)[k-1]` only if k<=n; otherwise return `INSUFFICIENT_CALIBRATION`. For ordinary finite q, interval `low=max(0,p-q)`, `high=p+q` with `p` included. Require a predeclared minimum sample count (candidate >=100/group), with `INSUFFICIENT_CALIBRATION` and documented pooled fallback if unmet. Quantile coverage on held-out test: `mean(low<=y<=high)`, `mean(high-low)`, `n`, volume/horizon subgroup. This is a *pragmatic* calibration recipe; autocorrelated time-series errors violate simple exchangeability assumptions, so do **not** promise exact theoretical 80% guarantee; report empirical holdout coverage, autocorrelation diagnostics and uncertainty. Future 90% or sophisticated methods are P1.
 
 ## C7. Synthetic inventory, optimizer and planning/evaluation firewall
+
+**Research branch, ADR-0011:** forecast net flow and later optimization describe
+the declared source-ID snapshot graph, not verified physical-station operations.
+Inventory/capacity remain synthetic unless independently evidenced. Keep the
+planning/replay firewall and do not claim measured operator benefit.
+
+Forecast departures/arrivals are known-ID recorded-activity proxies with explicit target-version lineage. Predicted net flow is their arrivals-minus-departures difference, not observed fleet movement or complete total activity; directional assignment bias can distort that imbalance. Do not correct it from an overall missingness rate or claim real operational benefit from the narrower target.
 
 **Approved interpretation:** Feasibility means feasibility under the declared instantaneous-transfer abstraction. Vehicle capacity, truck routing, loading schedules and travel-time feasibility are outside P0. Shortage/overflow slacks are surrogate optimization terms, not observed operational failures; report deterministic replay outcomes separately. Keep an independent verifier for stock, capacity, allowed arcs, integer moves and budget.
 
@@ -190,7 +399,7 @@ x_ij = 0 for disallowed arcs
 sum_i I'_i = sum_i I_i^0                  # within-cohort bike conservation
 ```
 
-A pickup/drop-off **must be feasible simultaneously under this one-shot assumption**; no mid-route reuse of arriving bikes to authorize extra outgoing moves. If moving trucks or departure timing later matters, that is a **new P1 routing product** with a separate ADR. Candidate P0 **OR-Tools CP-SAT** status handling: `OPTIMAL`, `FEASIBLE`, `INFEASIBLE`, `MODEL_INVALID`, `UNKNOWN`; never label `FEASIBLE` as proven optimal or `UNKNOWN` as a safe dispatch plan. Integer cost coefficients/scaling are versioned. No `time_limit` result is published as optimal unless the solver proves it.
+A pickup/drop-off **must be feasible simultaneously under this one-shot assumption**; no mid-route reuse of arriving bikes to authorize extra outgoing moves. If moving trucks or departure timing later matters, that is a separately approved routing extension with its own ADR, not part of P0. Native **OR-Tools CP-SAT** statuses are `OPTIMAL`, `FEASIBLE`, `INFEASIBLE`, `MODEL_INVALID`, `UNKNOWN`. Read solution values only for `OPTIMAL` or `FEASIBLE`, then independently verify all hard constraints. Record the configured time limit, elapsed solve time, native status and termination reason where actually available. `TIME_LIMIT` is termination metadata, not a native CP-SAT status; never infer timeout solely from `FEASIBLE`, publish `UNKNOWN` as a usable plan, or claim optimality without `OPTIMAL`. Any application-level timeout label must preserve the native status and evidence of the stopping reason. Integer cost coefficients/scaling are versioned.
 
 **Explicit objective** (proxy—not replay-measured ground truth): per station i and lead h, convert forecast departures/arrivals to deterministic **nonnegative integer expected counts** using a documented rounding rule, e.g. decimal half-up at pre-plan time; store the original floats and `rounding_version`. For predicted hourly state `S_i,h` and penalty slacks `uD_i,h, uA_i,h >=0`, solve:
 
@@ -209,9 +418,15 @@ minimize Wd*sum(uD) + Wa*sum(uA) + Wmove*sum(cost_ij*x_ij)
 
 ## C8. Deterministic event-based simulator and ledger
 
+**Research branch, ADR-0011:** later replay needs its separately declared
+source-snapshot linked-trip population and source-graph boundary. No endpoint
+forecast eligibility implies replay eligibility. Conservation, invalid/unknown
+exclusions, pre-origin handling and deterministic event rules below are retained;
+unknown IDs must never be converted into synthetic external inflows.
+
 **Approved MVP boundary:** Exclude every ride satisfying `started_at < origin < ended_at` from evaluation-only replay. Count its excluded within-horizon arrival and report percentage against all otherwise eligible within-horizon arrivals before this exclusion, including external-to-cohort rides. A ride starting exactly at origin is not excluded; a return exactly at origin requires an explicit half-open event policy. Exclusion makes the initial zero-transit assumption coherent but omits real ongoing arrivals, so report this limitation for each case and policy. Compute exclusion metrics only in the evaluator after plan freezing; no future replay outcomes may enter forecasting, scenario selection or planning inputs.
 
-**Regions:** selected stations form a cohort; endpoints outside cohort are explicit `EXTERNAL`. A trip internal->internal contributes both potential rental and a dependent return; an internal->external trip potentially removes a bike from cohort; external->internal potentially adds a bike from outside. Trips wholly external are irrelevant. Replay source completed trips as **counterfactual offered-trip probes**; we cannot infer genuine unobserved attempted demand or substitute forecast demand for the observed event list.
+**Regions and separate replay eligibility (ADR-0007):** selected stations form a cohort; only valid, independently classified endpoints outside it are `EXTERNAL`. Missing or unresolved endpoints are never automatically external. A trip with unresolved identity/time cannot enter conservation replay merely because its opposite endpoint is a valid forecasting event. Exclude the unresolved trip as a linked unit under the replay contract, report excluded trips and directional endpoints with explicit denominators, and never remove a return while retaining an unexplained bike loss. Independent forecasting endpoint counts can therefore cover a different population from eligible paired-trip replay; record both scopes and do not equate their metrics. Apply evaluation-only exclusions after plan freezing, not to select forecasting/planning inputs using future trip information. A trip internal->internal contributes both potential rental and a dependent return; internal->external potentially removes a bike; external->internal potentially adds one. Trips wholly external are irrelevant. These remain **counterfactual offered-trip probes**, not all attempted demand or measured operational savings.
 
 At simulation start, place `I_i^0` or `I'_i` at stations, `internal_in_transit=0`, `net_external_in=0`, `net_external_out=0`. On an **internal->internal** departure with stock>0, decrement station, increment `internal_in_transit`, and schedule its observed return only **if this rental was accepted**; rejected rental cancels its linked return (no phantom bike). On an **internal->external** accepted rental, decrement station and increment `net_external_out` immediately (cohort exits at departure). On an **external->internal** return with free dock, increment stock and `net_external_in`; on full dock flag overflow/queue without inventing a docked bike. At an accepted **internal->internal** return with space, decrement `internal_in_transit`, increment destination stock. At a full return, keep the bike in queued/in-transit status (with bounded censoring policy) or explicitly divert to an external sink (then decrement in transit and increment `net_external_out`). Never create/destroy bikes to make an event succeed. An event at identical timestamp is sorted by deterministic tuple `(timestamp_utc, phase_priority, original_ride_id, stable_event_id)`: choose and record a return-before-departure or departure-before-return policy, then run a **sensitivity analysis** on the alternate tie rule. This policy cannot read future events to change earlier actions.
 
@@ -232,6 +447,7 @@ The public site uses **finite catalog indices** and immutable scenario packs, ea
 ```json
 {
   "schema_version": "bike-static-v1",
+  "target_definition_version": "KNOWN_ID_RECORDED_ENDPOINTS_V1",
   "mode": "RECORDED_RETROSPECTIVE_AND_SIMULATED",
   "catalog_id": "EXAMPLE_ONLY",
   "choices": {"origins_utc": ["2026-06-01T10:00:00Z"], "horizons": [1,6,12,24], "scenario_ids": ["seed7-stock50-B10"]},
@@ -241,6 +457,8 @@ The public site uses **finite catalog indices** and immutable scenario packs, ea
 ```
 
 **Illustrative only**; the date is an arbitrary UI example, not a verified successful origin. Actual export embeds exact `data_snapshot_hash`, `model_run`, `fold`, `scenario_seed`, `solver_status`, `source_terms`, `metric_n`, `eligibility_counts`, `limitations`, and a link to a human-readable methodology page. Every displayed chart/card must have a `manifest_hash` and proof path. UI always provides map/table alternate representation; unsupported catalog combinations are disabled with explanatory copy, not silently imputed.
+
+Public pack/model documentation and all forecast dashboard captions must say **recorded completed-trip activity with known station IDs**, not all trip demand. Include the target version, reviewed unassigned-endpoint counts/rates and limitations, source-completeness flags, and separate replay-population/exclusion summaries. Do not publish raw ledger rows or claim that low missingness proves small bias. These are Stage 7 documentation requirements, not changes to an existing dashboard or V1 README.
 
 ---
 
@@ -296,7 +514,7 @@ These are **proposed** exact target paths, amend only through a brief ADR after 
 
 # E. Stage 0 — prerequisite, authentic source and feasibility admission
 
-**Goal:** authorize *only* the feasible Phase 4 build scope, freeze source/time/station/capacity/hosting decisions and reproduce old baseline setup without destroying V1. **Do not backfill 24 months or modify architecture substantially until this gate passes.** Effort **Very High, 20–40 hours** across subphases; tools: coding agent (high reasoning for DST/data contracts), local Python/OS shell, GitHub; **no cloud/GPU/MCP requirement**.
+**Goal:** establish the feasible Phase 4 build scope, accepted source/time/target policies and bounded source/resource evidence without destroying V1. Positive complete-window real-source baseline proof remains required for full Stage 0 PASS. ADR-0008 permits only CONDITIONAL_PASS after a successful, separately labelled source-snapshot diagnostic and satisfaction of all other applicable requirements/owner decisions. Approval alone is not a passing diagnostic or execution permission. Exhaustive admitted-source integrity, full-history cohort/backfill adequacy, Linux execution and actual hosting/tile release checks retain their declared later gates. **Do not backfill 24 months or modify architecture substantially without separate owner authorization.** Effort **Very High, 20–40 hours** across subphases; tools: coding agent (high reasoning for DST/data contracts), local Python/OS shell, GitHub; **no cloud/GPU/MCP requirement**.
 
 ### 0A. Safety snapshot and machine preflight
 
@@ -321,22 +539,30 @@ python -m pip check
 
 **Approved two-gate correction:** Stage 0 enumerates all 24 candidate months and verifies representative complete archive/member bytes within the bounds below. Unexamined bytes remain `NOT_VERIFIED`; object listing or HTTP 200 proves availability only. Stage 0-to-1 admission requires a feasible approved verification policy, source access, rights for local analysis, representative schema evidence, resources, and truthful outstanding gates. Stage 1-to-modeling admission requires exhaustive integrity, schemas, row accounting and accepted time/quality policies for every admitted archive/member, followed by Stage 2/3 eligibility and leakage gates. This explicitly supersedes full-window hashes in the original Stage 0 PASS criterion (b), not the exhaustive downstream requirement. A 12-month fallback still needs owner approval.
 
+**Source-snapshot exception (ADR-0008):** `SOURCE_SNAPSHOT_COMPLETE` requires every expected member of a pinned archive examined to EOF, passed integrity checks and reconciled rows/duplicates/conflicts/rejects/endpoints. It does not imply `CALENDAR_WINDOW_COMPLETE` or historical station validity. The isolated diagnostic groups original nonempty source IDs under `SOURCE_SNAPSHOT_ONLY`, preserving unknown identity/service status and the quality ledger; it must never invent validity evidence or bypass the existing production-target guard. Snapshot zeros/labels are not production zeros/labels. Production counts remain NULL or ineligible where identity or contributing-source coverage is unverified. See `adr/0008-stage0-source-snapshot-admission.md` for the exact diagnostic, verdict, supersession and downstream restrictions. The original attempt and separately authorized final retry both stopped before all-member EOF. The retry verified one member before authoritative-budget replacement failed. Both attempts are closed; no further retry or general budget increase is granted.
+
 **Hard initial limits:** At most two complete monthly archives newly downloaded; cumulative source download <=2 GiB including failed/partial transfers; parsed trip rows <=500,000; cohort <=20 stations; spike time slice <=336 hours; acquisition/processing command deadline <=30 minutes. Use configurable lower limits and stop before each write if free disk would fall below a 10 GiB reserve; log disk separately. Metadata requests <=2 MiB each, socket timeout <=30 seconds, no unbounded retries. CRC/member hashing streams are integrity work, not parsed trip rows; record their bytes/runtime separately. Limits are safety ceilings, never proof of dataset adequacy.
 
 4. Read [official Citi Bike System Data](https://citibikenyc.com/system-data) and [Data Sharing Policy](https://citibikenyc.com/data-sharing-policy); record permissible access/analysis, source attribution, site/demo derived-data usage, redistribution prohibitions. Download **only a small authorized sample** of specified months spanning schema and DST transitions before mass backfill, through a compliant method. Check each candidate archive **object**, member list, headers, ZIP integrity and SHA-256; resolve naming exceptions/duplicate CSV fragments. The existing sample helper `verify_sources.py --modes local-citi` from source-verification package is optional aid, not substitute for full manifest/real DST tests.
 5. Enumerate all intended **24 months** and statuses. Build `month_inventory.csv` and `source_schema_matrix.csv` with `CONFIRMED_BYTES`, `ACCESS_DENIED`, `NOT_FOUND`, `NOT_DOWNLOADED`, or `SCHEMA_INCOMPATIBLE` — no guessed files. Verify zipped/unzipped bytes, row volumes, disk projections and legal access. If inadequate, propose exact **contiguous** 12-month fallback and owner approve. Keep raw bytes local; Git repo only includes small permitted fixtures.
 6. Inspect authentic Nov/Mar event timestamps around DST. For naive timestamps, establish timezone convention with source documentation and side-by-side samples; if ambiguous fall-hour records cannot be resolved, quarantine/count and evaluate coverage impact. Run **deterministic synthetic** 23h/25h timezone tests independently to distinguish logic correctness from raw-source semantics. Block full modeling until a documented conversion policy is accepted.
+
+**Owner-approved timestamp gate amendment (ADR-0006):** Stage 0 may accept either provider-verified semantics or an explicitly owner-approved, evidence-backed provisional timezone contract. Provider verification status must remain accurate. Before admission, the chosen policy must pass 23/25-hour UTC-grid, ambiguity-quarantine, missingness/eligibility and bounded real-source UTC data-path checks. Unresolved ambiguity is quarantined and its coverage impact reported; it is never silently resolved. Source integrity, forecasting leakage and later-stage requirements are unchanged. The approved basis is `OWNER_APPROVED_PROVISIONAL`, not `PROVIDER_VERIFIED`. The normal spring absence of local 02:00 is not missing source. Partial samples do not satisfy complete-source demand or positive eligible baseline requirements.
 7. Audit station IDs as **strings**, names/lat/lng changes, repeated IDs across relocation, new/retired stations, missing endpoints, start/end-side validity, and available independent station status evidence. Define training-only cohort threshold **from verified training months**, not an arbitrary forced 20. V1's 20 remain only as legacy comparison. Make closure inference conservative; distinguish unknown vs verified out-of-service.
 8. Audit whether **historical** dock/bike inventory with usable timestamps and redistribution rights exists. Current GBFS station status can only serve a **time-labelled proxy** for capacity/location at capture; it cannot establish 2024–2026 bike stock. Default `SIMULATED_INITIAL_STOCK`; if no trustworthy capacities, choose coherent **synthetic capacities** and audit ranges.
 9. Decide weather P0 **omit** unless source provides issued-at forecasts and rights; calendar/holidays known in advance are admissible. Do not let observed future temperature become a primary predictor.
 
 ### 0C. Tooling, profiling, security, cost and owner admission
 
+**Probe implementation is not production-data admission (ADR-0007–0009):** The completed memory-recovery source snapshot has all four pinned member EOF/hash/CRC checks, reconciled row/endpoint ledgers and seven eligible 48-cell UTC-week baselines. This proves the ADR-0008 source-snapshot conditional route, not historical identity/calendar coverage or production validity. All production counts remain NULL. Previous failed runs are preserved; 7,931,001 reservations remain charged under the 8,000,000 exception and the general 500,000 limit is unchanged. Current source evidence is `snapshot_memory_recovery_verification.json`; full-PASS conditions and later-stage gates are unchanged. No further source attempt or Stage 1 is authorized.
+
+**Owner-approved follow-up acceptance clarification (ADR-0005):** The bounded Stage 0 data-path spike uses quality-aware source-time conversion, station-hours and an origin-safe deterministic baseline without fitting models; a synthetic optimizer is deferred to its existing Stage 5/6 gates. Partial-source masks must survive and no complete zero may be manufactured. A fail-closed raw/columnar path is useful evidence but does not replace the required admitted-time UTC path. Sample cohort feasibility is distinct from full-history cohort freezing. Exhaustive integrity remains pre-modeling; account/tile access remains pre-release. Linux wheel resolution without execution remains NOT_VERIFIED, not a reason to invent Linux CI success. Follow-up changes stay uncommitted per the owner's latest instruction.
+
 10. Benchmark **one representative large CSV member** using chunked V1-style Pandas ingestion vs proposed Polars/DuckDB+Parquet streaming; capture wall-clock, peak RSS, bytes read/write, correctness reconciliation, retries, CPU/disk and memory OOM behavior on actual machine. Spark only via **new ADR** if local performance/resource evidence warrants its overhead. No GPU required. PostgreSQL remains available for V1 and optional derived serving, not automatically copied as the full 24m analytical store.
 11. Inspect source rate/robots/license/access policies; avoid destructive parallel downloads, cap ZIP member size/decompression ratio, content-addressed caching, bounded retries/backoff, timeout, checksum-on-read, atomic output, content normalization and quarantine. `.gitignore` explicitly denies `.env`, raw ZIP/CSV, Parquet, DB dumps and downloaded status feeds; example `.env.example` has only names, no real keys. No Citi Bike API key should be invented. Optional map providers may require token/attribution and **must not expose secret tokens** in browser (public map style tokens are a different type, budget-protect or omit). Never save credential-bearing URLs to artifacts.
 12. Audit current Cloudflare Pages/GitHub Pages/Netlify free plans with official source dates and quotas, accessibility/toolchain, permissible site usage, build limits, static file size, tile traffic and free attribution. Main candidate **Cloudflare Pages, static assets**; fallback **GitHub Pages** if needed. Confirm map tiles through allowable free OSM-compatible/self-hosted low-volume options **with proper tile service terms**; do not assume OpenStreetMap's community tile service can be used indefinitely for high-volume production. A map **without a paid/secret tile account** must have an accessible station table fallback.
 13. Explicitly classify tools: **Required** local Git/Python/test runner, columnar parser/Parquet, a forecasting baseline, integer optimizer library if admitted, Node/React/TS/Vite, GitHub CI; **Conditional** PostgreSQL serving, Docker for local DB, FastAPI, MapLibre basemap provider, optional weather; **Not needed** MCP installation, special coding-agent skills, paid cloud, Redis, Kafka/Spark/Airflow/Kubernetes, agent-runtime LLM. Verify any actually connected GitHub tools/permissions; don't require installing a redundant GitHub plugin.
-14. Produce a **tiny end-to-end spike plan** with one official accessible small CSV/member -> canonical timestamp -> station-hour -> origin feature -> baseline prediction -> synthetic feasible plan -> sanitized JSON sample. Phase 4 executes the spike only after data/time rights are understood. If rights or timezone fail, **stop**, do not create bogus passing mock data and call it a real-source gate.
+14. **Approved scope correction (ADR-0005 follow-up, conditional path amended by ADR-0008):** Full PASS requires authentic source-time conversion, quality-aware station-hours and a positive origin-safe deterministic seasonal baseline with both directions, all 24 leads and complete production labels. Only CONDITIONAL_PASS may instead use the separately labelled ADR-0008 positive snapshot diagnostic, retaining unresolved historical identity, archive partition semantics and production complete-window proof. Both paths require authentic source bytes, uncertainty propagation and reconciled coverage within their explicitly different populations; partial samples or synthetic success satisfy neither. The original synthetic transfer-plan/public-pack spike remains deferred to Stages 5–7. Further implementation/source processing needs separate authorization of the selected path, streaming/reconciliation and cumulative limits. Resolve production identity, contributing-source coverage and target eligibility before admitting affected Stage 3 forecasting/evaluation artifacts or Stage 4 modeling; Stage 1/2 retain integrity and identity responsibilities.
 
 **Stage 0 required artifacts:**
 
@@ -356,13 +582,83 @@ artifacts/v2/stage0/security_tool_inventory.md
 artifacts/v2/stage0/stage0_verdict.json
 ```
 
-**Hard PASS criteria**: (a) V1 base SHA recorded and legacy tests attempted with faithful results; (b) all candidate months enumerated, representative archive/member hashes verified within the approved limits, and exhaustive Stage 1 verification explicitly outstanding; (c) concrete timezone interpretation and tested DST policy or known unresolved records quarantined and coverage still acceptable; (d) all selected direction counts trace to schema/header evidence; (e) training-only cohort rules are feasible with enough hours; (f) simulated stock/capacity disclosure and rights approved; (g) disk/memory budget supports incremental backfill; (h) licence/hosting/tile cost plan accepted; (i) no actual access-policy violation. `stage0_verdict.json` records each item as `PASS`, `FAIL` or `BLOCKED` with artifact and reviewer. **Owner must approve ADR-0001..0004 or revisions** before declaring Stage 0 complete.
+**Hard PASS criteria**: (a) V1 base SHA recorded and legacy tests attempted with faithful results; (b) all candidate months enumerated, representative archive/member hashes verified within the approved limits, and exhaustive Stage 1 verification explicitly outstanding; (c) concrete timezone interpretation and tested DST policy or known unresolved records quarantined and coverage still acceptable; (d) all selected direction counts trace to schema/header evidence; (e) training-only cohort rules are feasible with enough hours; (f) simulated stock/capacity disclosure and rights approved; (g) disk/memory budget supports incremental backfill; (h) licence/hosting/tile cost plan accepted; (i) no actual access-policy violation. `stage0_verdict.json` records each item as `PASS`, `FAIL` or `BLOCKED` with artifact and reviewer. **Owner acceptance of the exact ADR-0001..0004 directions is recorded in ADR-0009.** This does not satisfy benchmark, data-eligibility, rights or release evidence gates.
+
+**Verdict clarification (ADR-0005/0006/0008):** Use `PASS`, `CONDITIONAL_PASS`, `BLOCKED` or `FAIL` in the verdict. CONDITIONAL_PASS is not full PASS: under ADR-0008 it requires a successful positive source-snapshot diagnostic and satisfaction of all other applicable Stage 0 requirements/owner decisions, with every unresolved production identity/partition/complete-window condition listed. Full PASS retains the original positive eligible production baseline requirement and all hard PASS criteria above. Failed integrity, unreconciled records, exhausted limits or no qualifying diagnostic origin means BLOCKED, not conditional success. Approval alone changes no verdict. The completed memory-recovery evidence now supports CONDITIONAL_PASS under this existing route; preserved historical verdicts remain BLOCKED. Stage 1 always requires separate owner authorization.
 
 **FAIL/rollback:** no V1 edits; do not silently pick a period with favorable scores; offer fallback for missing archives, quarantine DST ambiguity, simplify map to no remote basemap, use tiny cohort, omit weather; otherwise **STOP**. Commit only source-independent docs, small licensed fixture and audit tool on `stage/0-admission` after owner approves publication; never commit raw licensed archives. GitHub PR gate `stage0-verdict` and manual approval.
 
 ---
 
 # F. Stage 1 — immutable canonical ZIP-to-Parquet pipeline
+
+**Closure checkpoint (2026-10-28): PASS for canonical-source ingestion.** All 24
+source snapshots are accepted; see `artifacts/v2/ingest/stage1_closure_report.md`
+and `stage1_closure_validation.json`. Fresh focused CLI/archive/DST tests passed
+42 cases. The supported receipt-only `verify-ingest --manifest` path reuses
+authenticated byte/row proofs without scanning payloads or entering ingestion.
+Legacy source authorization is unchanged. Section G retains historical mapping
+and station-hour completeness responsibilities; E item 14 retains the production
+identity/coverage/target gates before affected Stage 3/4 admission. This closure
+does not upgrade Stage 0, certify calendar-window completeness or authorize
+Stage 2. The scientific gates and Stages 0–8 are unchanged.
+
+**Batch 3 owner grant (2026-10-26):** The owner lifted the execution hold after
+archival and approved the exact limits in `artifacts/v2/ingest/batch3_proposal.md`,
+recorded in `batch3_authorization_v1.json`. Admit only 2025-11/12, 2026-01/02/03
+and 2026-07/08/09, sequentially with no prefetch or parallel workers. Authenticate
+the 16-generation parent and inherit 74,004,000 reservations. Enforce/test the
+2,700-second minimum closeout reservation without borrowing protected final
+headroom. Skip connection-reuse optimization/benchmark; retain existing engines.
+ADR-0010 names the exact new cleanup boundaries. Preserve older artifacts,
+scientific gates and closed grants. Twenty-four source snapshots alone do not
+establish production calendar completeness or historical station validity.
+
+**Execution checkpoint (2026-10-28):** Batch 3 completed as
+`BATCH_3_PASS_SOURCE_SNAPSHOT_ONLY`; 24 unique source months are accepted and
+closed, with 92,085,994 occurrences and 100,743,000 cumulative reservations.
+Fresh final tests passed (336 V2, 113 V1); registered cleanup, cache and final
+authentication passed. See `artifacts/v2/ingest/batch3_validation.json` and the
+execution report. Remaining production identity/calendar gates and the Stage 2
+approval boundary are unchanged. The nine-stage architecture is unchanged.
+
+**Subsequent Batch 2 owner grant (2026-10-25):** The active implementation goal
+and `artifacts/v2/ingest/batch2_authorization_v1.json` authorize March–October
+2025 sequentially, with an internal June checkpoint and no prefetch. ADR-0010's
+Batch 2 addendum defines the exact new cleanup boundaries. Closed Batch 1 grants,
+old artifacts, scientific gates and Stages 0–8 remain unchanged. The final eight
+months require separate authority; the historical exception below is not reused.
+
+**Batch 1 owner exception (2026-10-25):** The separate bounded grant in
+`artifacts/v2/ingest/batch1_authorization_v1.json` activates only November 2024
+through February 2025, sequentially. ADR-0010's Batch 1 addendum extends exact-file
+post-acceptance cleanup only to its five explicitly named new batch/month
+workspaces and prospectively registered disposable files. All older artifacts,
+source archives, scientific gates and the nine-stage roadmap remain unchanged.
+The remaining sixteen months require later authority. This is an execution and
+retention exception, not a new source-completeness or production-label definition.
+
+**Approved implementation-only storage amendment (ADR-0010):** Reuse immutable
+monthly canonical objects through versioned logical collections and bounded,
+immutable per-generation SQLite identity deltas rather than rewriting historical
+wide rows. Raw directional quality is streamed from the preserved canonical
+fields. The unified reader authenticates explicit manifest/COMPLETE anchors and
+the pinned decision chain; legacy physical snapshots remain unchanged and readable.
+Pin output descriptors before typed verification; reserve worst-case output,
+journal, spill and buffer growth against existing caps. Prove exact bounded
+checks, recovery and cache behavior synthetically before an authorized real-data
+pilot. No acquisition, authentic migration, cleanup, June continuation or budget
+increase is authorized by implementation success. Full integrity and admission
+gates below are unchanged. The cleanup interface produces dry runs only.
+
+**October-only owner exception (2026-10-24):** The separate grant in
+`artifacts/v2/ingest/october_authorization_v1.json` authorizes one fresh October
+2024 source-once pilot. Its registered disposable scratch/test bulk files may be
+removed only under the exact new October workspace after acceptance and the
+checks in ADR-0010's dated addendum. This supersedes the dry-run-only statement
+solely for those files; no legacy preservation obligation, scientific contract,
+stage gate or later-month authority changes. Original ZIPs remain immutable in
+`data/raw/`, included in the pilot's all-path resource accounting.
 
 **Exhaustive integrity gate:** Before any modeling, verify every admitted archive/member hash, CRC, header and complete row accounting. Stage 0 sample success never closes this gate. Timezone, station identity, completeness propagation and model eligibility must independently pass. An admitted source window is provisional until this verification finishes.
 
@@ -379,9 +675,22 @@ artifacts/v2/stage0/stage0_verdict.json
 
 **Tests:** `tests/v2/test_archive.py` with synthetic ZIP containing multiple members, different headers, malformed durations, exact duplicate ID, conflicting duplicate ID, null end station; require all raw rows accounted for as `valid + quarantined/rejected + deduplicated` under explicitly mutually exclusive categories. `tests/v2/test_dst.py` 23/25h synthetic tests and real raw timestamps as fixture only with source rights/valid conversion proof. Re-run same hash -> **same logical canonical rows/no double counting**; changed byte -> new artifact/version. Deliberate ZIP `../escape.csv` -> quarantined; decompression size threshold -> fails.
 
+Include the Stage 1 parsed-cache invalidation cases from P2 in these existing tests; this is a future implementation gate, not an additional framework or a Stage 0 requirement.
+
 **Gate:** `python -m pytest tests/v2/test_archive.py tests/v2/test_dst.py -q` must PASS; `verify-ingest` verifies source->ZIP member->canonical counts and rejects with zero unclassified rows; artifact hash matches actual bytes. Month-by-month and directional report states actual exclusions, raw count and accepted events. `git diff` cannot show destructive changes to V1 `src/features.py`, `src/rebalancing.py` or historical README numbers. **FAIL:** save quarantine and checkpoint, do not impute times or consume a corrupt member. PR `stage/1-archive-canonical`, commit e.g. `feat(v2-data): immutable ZIP member ingestion and reason-coded trip audit`; attach manifest and test log (not raw files).
 
 # G. Stage 2 — station history, UTC station-hours, missing-vs-zero cohort
+
+**Active research gate, ADR-0011:** complete its five research deliverables for
+the full approved source scope and cohort before `PASS_RESEARCH_SCOPE`. Source-ID
+metadata observations replace unproven physical mapping intervals in that branch.
+The original historically verified gate and its work text below are preserved as
+history; provider identity/partition documents are not prerequisites for the
+narrowed research target. The single April/May pilot is research evidence only,
+not full Stage 2 completion or authority to expand. No original gate is reported
+as verified by this amendment.
+
+ADR-0007 qualifies all complete-source zeros as zero known-ID recorded endpoints. A missing-ID start enters the unassigned-departure ledger and does not alone make every station's known-ID count NULL; a missing end ID must not erase an independently valid departure. Conversely, a known-ID ambiguous timestamp still taints its candidate hours, and missing source coverage still yields NULL. Future implementation tests must prove these distinctions and ledger reconciliation; none is claimed executed by this document amendment.
 
 **Input:** canonical-trip stage PASS. **Effort:** Very High, 20–36h. **Objective:** produce a time-aware station-hour panel and a freezeable **training-only** cohort, without inventing operator service or demand.
 
@@ -391,7 +700,11 @@ artifacts/v2/stage0/stage0_verdict.json
 
 **Checks:** aggregation by direction/year-month reconciles to independently accepted canonical event counts after explicit out-of-cohort ledger. Separate counts for invalid start vs end IDs; binary proof that no station identity selected using future test months. `test_station_hour.py`, `test_cohort_temporal.py`, `test_dst.py` each PASS; station-hour row keys unique; 23/25-hour NYC local presentation verified; missing masks not coerced. **Fail:** stop and quarantine ambiguous IDs or shorten cohort with owner signoff, not inject full-history top 20. PR `stage/2-station-hour`, artifact `station_cohort_v1.json`, `station_mapping.csv`, `station_hour_reconciliation.json`, exact excluded-hour denominator.
 
+The station-hour tests also prove that changing the target definition or time-valid identity mapping invalidates affected station-hour artifacts and downstream feature caches, even when the raw archive bytes are unchanged; retain prior immutable artifacts for audit.
+
 # H. Stage 3 — leakage-proof origin panel and strong matched baselines
+
+For the active ADR-0011 research branch, labels, demand-derived features and baselines use `SOURCE_SNAPSHOT_RECORDED_IDS_V1`: read `snapshot_recorded_endpoint_count` only where `research_eligible` is true. Original unsupported counts remain NULL; diagnostic counts are not fallbacks. The Stage 0 seasonal spike requires the 24 prior-week buckets used by its 24 leads, not an unimplemented requirement for 168 consecutive feature values; future rolling features must validate every bucket they actually consume. Timestamp/source-incomplete required inputs and labels remain ineligible. Full 1..24-hour coverage, feature cutoff <= origin, label maturity, training-only station selection and future-mutation checks remain unchanged.
 
 **Input:** Stage 2 PASS; station cohort, quality mask and train/cal/test scope agreed. **Effort:** Very High, 22–40h. **Objective:** make the origin contract executable **before** a fitted ML model is admitted.
 
@@ -406,6 +719,7 @@ artifacts/v2/stage0/stage0_verdict.json
 3. For fit cutoff C=`2026-06-01T10Z`, a row from O=`2026-06-01T09Z`, h1 ends 10Z **eligible**, but h2 ends 11Z **ineligible** even though origin O precedes C. Mutation of ineligible future labels must not alter fitted preprocessing stats/models.
 4. Remove an eligible historical hour: rolling feature becomes null/quality-unavailable, not zero; completeness count and dropped-case reason change.
 5. Frozen fold boundaries: same origin never appears split across train/test by horizon; no label matured later than C enters training; station selection only earlier training data; final holdout origin list and hashes frozen before tuning.
+6. Cache regression: identical admitted inputs may reuse the feature cache; a changed station-hour manifest, cohort, feature contract, fold definition or availability policy cannot reuse incompatible features. Inherit target/timezone/identity changes through their input manifests rather than adding a second cache system; see P2.
 
 **Gate:** `pytest tests/v2/test_forecast_origin.py tests/v2/test_label_maturity.py tests/v2/test_folds.py tests/v2/test_baselines.py -q` PASS; persisted `fold_manifest.json` and `baseline_metrics.json` including eligible denominator by h/direction; baseline replay identical for same data hash. **FAIL:** no model admission; repair feature origin policy or data masks. PR `stage/3-origin-baselines`, commits `test(v2): prove future-mutation and label-maturity gates` plus implementation. Human reviews two sample origin rows manually.
 
@@ -423,6 +737,8 @@ predict_trajectory(model_artifact, origin_features(O), H)
 ```
 
 Start with validated seasonal naive and 1–2 count/ML candidates (e.g. Poisson / regularized count regression, Histogram Gradient Boosting or Random Forest if feasible). **Do not** install Darts+MLForecast+StatsForecast+PyTorch+LightGBM simultaneously. A Nixtla library is optional if it simplifies origin-safe horizon construction on actual data; fit/predict availability and fold contract must be verified at code level. Compare on **identical** validation origin/station/hour eligibility. Hyperparameters and candidate selection only on rolling validation, not the final holdout. Normalize target/demand scaling with training-only fit; station ID as categorical requires unseen-ID behavior. Weight high-activity vs low-activity groups explicitly and record effects on cohort coverage.
+
+An XGBoost **or** LightGBM benchmark is optional within this same 1–2 fitted-candidate budget, not an additional mandatory model or dependency. Admit at most one initially, only with compatible dependencies and a bounded validation/runtime budget; retain the existing scikit-learn path when sufficient.
 
 **4B — exact trajectory export.** `trajectory.py` verifies both departure+arrival for all h and cohort stations. Point predictions `max(0,p_raw)` with nonnegative policy documented. No arbitrary interpolation between h=1/6/12/24; horizons are individual outputs. `forecast_origin_utc`, target bounds, feature/max bucket end, fit cutoff and model/data hashes **must** travel with every row. Reject missing model output with `FORECAST_MODEL_INCOMPLETE`, solver refuses. Include one baseline model for every lead when possible; never claim V1's 1h rolling scores measure 24h skill.
 
@@ -446,7 +762,7 @@ Start with validated seasonal naive and 1–2 count/ML candidates (e.g. Poisson 
 
 **5A — scenario and event contract:** `src/v2/contracts/scenario.py` and `operations/events.py`. Scenario generator: explicit seed and starting fraction, integer capacity by station, `0<=I<=K`, event replay origin/time horizon, optional queue timeout. Prohibit scenario stock from observed GBFS unless genuinely historical source proved; otherwise `SYNTHETIC` or `CURRENT_GBFS_CAPACITY_PROXY` labels with snapshot time. Station location/distance heuristic may be approximate (haversine, not real road/truck duration); label `geodesic_proxy_km`. Scenario must never mutate the raw trip event ledger.
 
-**5B — exact event logic:** `operations/simulation.py` implements C8 state machine. Every observed completed trip becomes offered event with unambiguous direction/endpoint classifications. Trips internal->internal are coupled rental and conditional return; rejected rental **removes the dependent return** from service replay. Full-dock return: (i) queue with configurable timeout/censor and maintain bike in transit, or (ii) redirect to explicit outside ledger with cost/overflow label; do not double-count a return. At a tie, stable event ordering and policy version. Trips starting before O and finishing within horizon: **Stage 5 must choose handling**; recommended P0: initialize pending in-transit arrivals only if source/ownership assumptions are explicit and do not use future information as planning input. Simplest admissible fallback is to **exclude boundary-spanning rides from the replay case and report excluded numerator**, with stated simulation limitation and cohort balance effects; never silently include observed future returns as free bikes at O. Preserve all out-of-cohort flows separately.
+**5B — exact event logic:** `operations/simulation.py` implements C8 state machine. Only separately replay-eligible completed trips become offered events with unambiguous direction/endpoint classifications. Trips internal->internal are coupled rental and conditional return; rejected rental **removes the dependent return** from service replay. Full-dock return: (i) queue with configurable timeout/censor and maintain bike in transit, or (ii) redirect to explicit outside ledger with cost/overflow label; do not double-count a return. At a tie, stable event ordering and policy version. **ADR-0005/C8 already settles the MVP pre-origin rule:** exclude every linked ride with `started_at < O < ended_at`; do not initialize pending historical rides, insert their returns as free bikes, or relabel them as external inflows. After freezing each plan, report excluded within-horizon cohort arrivals over otherwise eligible within-horizon cohort arrivals before this exclusion, including valid external-to-cohort rides. A zero denominator is unavailable, not 0%; out-of-horizon arrivals do not enter that denominator. Apply the same filtering to every paired policy, disclose omitted ongoing arrivals, and retain the zero-initial-transit assumption. Starting exactly at O is not excluded by this predicate; returns exactly at O still need the explicit C8 event-boundary policy before Stage 5 implementation and are not silently admitted by this correction. Preserve genuinely valid out-of-cohort flows separately; unresolved IDs never become external flows.
 
 **5C — conservation and fairness:** after each event assert C8 conservation, stock <= capacity, no negatives, internal in-transit matching accepted internal trips. Replay no-move, known heuristic and later solver under identical offered-trip ledger, capacity/seed and O. Compare matched sample probes, but recognise that accepted vs rejected rental changes which return events exist across policies, a causal mechanism of the simulator rather than a data leak.
 
@@ -470,17 +786,22 @@ Start with validated seasonal naive and 1–2 count/ML candidates (e.g. Poisson 
 
 - **Simple feasible** A `I=5,K=8`, B `I=0,K=4`, B=3 bikes; x_AB=3 allowed gives A=2 B=3, sum 5, budget=3, all valid.
 - **No bikes:** A=0, B=0 cannot send any bikes, regardless of predicted demand; solver returns zero-move feasible or infeasible for a separately imposed forced-delivery condition; must never invent stock.
-- **Dock full:** B `K=2,I=2`, incoming x_AB>0 is forbidden absent a simultaneous B outgoing consistent with the declared one-shot pickup/drop-off timing; conservative version may forbid simultaneous swap arcs to prevent hidden order dependencies; document this explicit subpolicy.
+- **Dock full:** B `K=2,I=2`, incoming x_AB>0 fails the final-stock bound unless sufficient simultaneous B outgoing is allowed by initial stock, arcs and move budget. Verify the complete transfer vector under the instantaneous C7 abstraction; do not add unapproved truck/loading-order or no-cycle restrictions.
 - **Incomplete forecast:** only h=1,6,12,24 present for H=24 -> `TRAJECTORY_INCOMPLETE` before solve.
 - **Out-of-budget move:** proposed sum moves>B -> pure verifier fails even if solver returned a candidate.
 - **Future-leakage:** duplicate planning state; mutate a future trip at O+1h from 0 to 999 demand -> `plan_hash` and move quantities unchanged. Unit test must enforce no import/access of future events in `optimizer.py` path.
-- **Solver UNKNOWN/TIME_LIMIT:** cannot be relabeled OPTIMAL. If feasible incumbent exists, independently verify; publish as `FEASIBLE_TIME_LIMIT` with optimality not claimed.
+- **Native solver status and timeout:** test `OPTIMAL`, `FEASIBLE`, `INFEASIBLE`, `MODEL_INVALID` and `UNKNOWN`. Only `OPTIMAL`/`FEASIBLE` permit solution-value extraction, followed by independent hard-constraint verification. A verified `FEASIBLE` incumbent is not proven optimal; record a timeout only when supported by stopping evidence. `UNKNOWN`, `MODEL_INVALID` and `INFEASIBLE` expose no optimized plan; any no-move fallback is a separately verified, explicitly labelled policy. No native `TIME_LIMIT` status or invented incumbent is accepted.
 
-**Safety nuance for simultaneous swaps:** Base C7 flow constraints enforce final post-move capacity, but do not prescribe intra-move execution ordering. P0 needs a **feasible batch execution contract**. Prefer no pairwise opposite moves and no cycles (or a logged loading/unloading schedule that keeps stock/capacity feasible during moves). The Stage 6 verifier must simulate the chosen one-shot pickup/drop-off procedure, not merely check net inventory at end. If this restriction causes infeasibility, return no-move or a simpler feasible plan; do not claim an instantaneous closed swap is physically actionable without extra temporary truck capacity.
+**Approved feasibility scope (ADR-0005):** The independent Stage 6 verifier checks integer moves, initial-stock outgoing bounds, final dock capacity, allowed arcs, move budget and conservation under C7's instantaneous-transfer abstraction. No vehicle capacity, travel time, loading/unloading schedule, intermediate routing state, or blanket prohibition of opposite arcs/cycles is a P0 acceptance condition. This proves abstract prepositioning feasibility, not executable operator dispatch. Any physical routing/execution model requires separate owner approval and an ADR; replay conservation remains independently mandatory in Stage 5.
 
-**Gate:** `pytest tests/v2/test_solver.py tests/v2/test_future_firewall.py tests/v2/test_simulation.py -q` PASS; **all** published plans independently pass hard constraints and event-time conservation. At least one held-out multi-origin/seed paired comparison generated; no claim of optimized improvement without measured data. Save `optimizer_constraints_version.json`, `decision_manifest.json`, `plan_validation.json`, `paired_simulation_metrics.json`. Owner accepts proxy cost/weights and simulation policy prior to release. PR `stage/6-one-shot-optimizer`; fail closed to no-move demo if solver unsuitable, marked P0 optimization gate **BLOCKED** until repaired or approved scope change.
+**Gate:** `pytest tests/v2/test_optimizer.py tests/v2/test_policy_comparison.py tests/v2/test_simulation.py -q` PASS; **all** published plans independently pass hard constraints and event-time conservation. At least one held-out multi-origin/seed paired comparison generated; no claim of optimized improvement without measured data. Save `optimizer_constraints_version.json`, `decision_manifest.json`, `plan_validation.json`, `paired_simulation_metrics.json`. Owner accepts proxy cost/weights and simulation policy prior to release. PR `stage/6-one-shot-optimizer`; fail closed to no-move demo if solver unsuitable, marked P0 optimization gate **BLOCKED** until repaired or approved scope change.
 
 # L. Stage 7 — bounded interactive React/TypeScript/MapLibre website + deployment
+
+**Research branch, ADR-0011:** label source-reported IDs/positions and source
+snapshot/vintage dates. Do not imply verified historical physical identity,
+service, capacity, stockouts or actual dispatch. Forecast and scenario metrics
+share the explicit research target/scope. Stage 7 is not authorized by this pilot.
 
 **Input:** Stages 4 and 6 **passed** with real versioned packs; Stage 0 rights/hosting decisions approved. **Effort:** High, 25–43h. **Purpose:** a recruiter can understand actual observed source, retrospective forecasts, model comparisons, synthetic transfer policy and provenance in 60 seconds without pretending there is a live optimizer.
 
@@ -504,6 +825,58 @@ Recommend **one lightweight interaction pattern**: choose scenario -> read index
 **7D — deployment:** candidate **Cloudflare Pages static** via Git push/build with `web/` root, `npm ci`, `npm run build`, `dist` output; store public manifests under `web/public/packs/`. No Pages Functions or backend endpoints in mandatory path. Verify current free plan limits and usage after deployed; Cloudflare Pages docs checked Oct 18 2026 indicated **500 builds/month**, **20,000 files Free** and **25 MiB max asset**, but recheck before provisioning; separate map tiles have their own terms/billing risk. Fallback GitHub Pages static. Add static security headers `_headers` (where host supports) with CSP least privilege, no sensitive origin, `referrer-policy`, basic cache versioning, HTTPS, link rel safety. Hash-versioned assets permit long caching; catalog manifest refreshed per release. Optional local FastAPI P1 only with explicit owner admission, no public always-on dependency.
 
 **Gate:** `cd web && npm ci && npm run typecheck && npm test && npm run build` (scripts created in Stage 7); E2E + accessibility + public URL manual smoke; archive/licensing scan, sanitized pack verifier, attribution, mobile/perf budget and ₹0 required recurring operations signed off. `BIKE-T27` must PASS for supported and unsupported choices; public page displays no false “live” computation. PR `stage/7-public-explorer`; attach deployed URL and exact build run, but **do not claim deployed** until an actual live HTTP smoke passes.
+
+## L1. Frontend design-reference register and review notes
+
+**Recorded:** 2026-10-20. The owner requested that the frontend reference list and review findings be retained in this canonical plan. This records design guidance, not approval to install libraries, adopt third-party assets, implement Stage 7, or change architecture or acceptance gates. Existing Stage 7 requirements remain authoritative; additional design/navigation/interaction refinements below are proposals for owner review. Stages 0–8 remain unchanged, and none of these references is a Stage 0 PASS condition.
+
+**Inspection boundary:** Available public website text, official documentation and repository source/license information were reviewed. No interactive visual browser review, component installation, Vite build, accessibility audit, performance benchmark or deployment was performed. Website accessibility below means readable source availability, not WCAG conformance. This is the owner's explicit 16-site list plus UrbanPulse. The subsequent targeted document extraction cross-checked Phase 1 shared design references (pages 9/42 and Bike composition page 20), Phase 2 Bike UX (pages 66–67) and the implementation PDF (pages 19–20/29), without claiming identical reference lists. Exact document versions, URL variants, inspection limits and superseded requirements are recorded in `../artifacts/v2/stage0/revision_review.md`; previous website inspections were reused, not rerun.
+
+| Reference and exact URL | Useful pattern | Decision for V2 | Inspection and adoption caveat |
+|---|---|---|---|
+| [MapLibre](https://maplibre.org/) | Interactive station layers, pan/zoom and simulated transfer arcs | KEEP existing Stage 7 map direction | Public site and GL JS license reviewed. Rendering library rights do not grant tile/data rights or establish provider cost or reliability. |
+| [Apache ECharts](https://echarts.apache.org/) | Forecast timelines, prediction intervals and baseline/performance comparisons | KEEP existing chart direction | Public site, accessibility documentation and license reviewed. Preserve accessible numerical/text alternatives; chart rendering alone does not prove accessibility. |
+| [shadcn/ui](https://ui.shadcn.com/) | Selectors, tabs, dialogs, cards and table presentation | ADAPT selected patterns; optional component adoption | Official Vite setup, chart docs and core license reviewed. Vite integration is documented, not tested in this project. Standard setup uses Tailwind; chart examples use Recharts rather than ECharts. |
+| [Radix Primitives](https://www.radix-ui.com/primitives) | Keyboard operation, focus management and dialog/control semantics | ADAPT behaviour; optional primitive selection | Official accessibility docs and core license reviewed. If choosing Radix-backed shadcn components, do not build a duplicate control system. Application labels and integration still require testing. |
+| [Realtime Colors](https://www.realtimecolors.com/) | Palette, typography previews and semantic design tokens | ADAPT design-time guidance; no runtime dependency | Public FAQ distinguishes generated colors from restricted website code/materials. Font rights and actual composed UI contrast require separate checks. |
+| [TanStack Table](https://tanstack.com/table/latest) | Sorting, filtering, pagination and station-table state | OPTIONAL if table complexity warrants it | Public documentation and core license reviewed. Headless logic supplies neither finished markup nor automatic application accessibility; a small semantic table may be sufficient. |
+| [Tremor](https://tremor.so/) | Analytical hierarchy, KPI cards and filter layouts | ADAPT presentation only by default | Public examples inspected; illustrated charts use Recharts. Do not introduce a second chart engine or assume all templates share one license. |
+| [21st.dev](https://21st.dev/) | Component, layout and filter inspiration | ADAPT selectively | Public catalog text inspected, not every community component. Individual authors, licenses, paid templates and transitive dependencies need item-level review before reuse. |
+| [React Bits](https://reactbits.dev/) | Optional restrained interaction inspiration | DEFER effects; no animated operational backgrounds | Public site and linked official repository/license reviewed. The project specifies MIT plus Commons Clause, not plain MIT; selected code and third-party notices require review before public redistribution. |
+| [Motion Primitives](https://motion-primitives.com/) | Optional panel/selection transitions | DEFER; prefer existing CSS where adequate | Website and docs retrieval failed in this review. The linked project repository and MIT license were accessible; rendered website experience remains NOT_VERIFIED. |
+| [Aceternity UI](https://ui.aceternity.com/) | Selective layout and interaction inspiration | ADAPT ideas only; skip paid templates by default | Public catalog, pricing and licensing pages inspected. Free/paid items and third-party content require their applicable terms; source redistribution permission must not be assumed. |
+| [Magic UI](https://magicui.design/) | Optional micro-interaction polish | DEFER until functional interface is complete | Public site and official repository inspected. Core repository identifies MIT; paid templates and individual assets require separate review. No animation dependency is required. |
+| [Haikei](https://haikei.app/) | Optional static presentation SVG | DEFER; not a chart or map background | Public description and service terms inspected. Specific generated-asset reuse permission was not established; do not infer it from free access or SVG export. |
+| [Animos](https://animos.app/) | Optional presentation/showcase video | SKIP for application runtime | Direct page yielded no readable content; official-domain search content describes video export. Editor, export licensing and rendered experience remain NOT_VERIFIED. |
+| [Manus](https://manus.im/) | Optional external prototyping service | SKIP from required workflow and production dependencies | Public product page inspected only. No account, prompt submission, prototype generation, pricing approval or generated-code rights review was performed. |
+| [Tailwind CSS](https://tailwindcss.com/) | Optional responsive styling and token implementation | OPTIONAL; choose one coherent styling approach | Public site and core MIT license reviewed. Standard shadcn/Vite adoption brings Tailwind requirements; do not describe these choices as independent or install Tailwind solely for a trivial style. |
+| [UrbanPulse](https://github.com/Surabhi3011/urbanpulse) | Same-data React/TypeScript dashboard, MapLibre/ECharts, precomputed loading and static delivery | KEEP as architectural inspiration | Public README and targeted loader/aggregation source inspected across the reference reviews. No reusable code license was identified in the inspected material; no code copied or performance reproduced. |
+
+### Existing coverage and narrowly proposed refinements
+
+Stage 7A–D already covers immutable validated packs, recorded-case controls, map/table parity, both forecast directions and all 24 hourly leads, 80% intervals, synthetic scenario transfers, comparable evaluation, responsive/keyboard access, failure states, provenance, rights and static hosting. Do not turn the reference inventory into duplicate requirements, new stages or a package checklist.
+
+The following items should be resolved within existing 7B/7C batches before Stage 7 implementation; they are design proposals, not implemented or newly passing gates:
+
+- **7B — shared selection and scope:** Synchronize the selected station, origin, lead, direction and recorded scenario across applicable map/table/chart/detail views. Declare whether each metric describes a station, cohort or whole scenario. If a control does not apply to a visual, indicate that explicitly rather than implying recalculation. Optional current GBFS observations have their own time and scope.
+- **7B — restrained tokens and hierarchy:** Use one semantic palette, spacing/type scale and consistent control/focus states across the map legend, cards and ECharts. Keep data labels legible and state meaning independent of color. Prefer existing CSS/platform functionality; no new theme, animation or component framework is mandated. Final colors and layouts require visual review rather than adopting a reference website's branding.
+- **7B — navigation proposal:** Organize existing areas as Explore, Scenarios, Evaluation and Methodology, with a compact project overview. Explore can combine the station map/table and forecast detail timeline. This groups existing content, not four new features; final navigation and any station-search/detail additions require design approval.
+- **7C — selection and stale-response regression:** Extend existing pack-switch tests to change cases rapidly, deliver an older response late and assert that the current map, numerical charts, cards and transfer layer still belong to the selected pack/version. Merge this with existing stale-pack and Stage 8 release checks rather than creating another test system.
+- **7C — scoped interaction and accessibility checks:** Assert station-versus-cohort applicability, map/table/chart synchronization, keyboard station selection, visible focus and focus return from a detail/dialog, readable interval bounds and missing-interval states. Verify numerical/text alternatives remain usable when WebGL or the basemap fails. These are future tests, not results of this reference review.
+
+### Data labels, dependency choices and release safeguards
+
+Historical completed trips establish recorded activity, not historical bike/dock availability. Keep **Historical recorded activity**, **Retrospective forecasts**, **Synthetic inventory and transfers**, and, only if separately approved, **Current GBFS availability** distinct. Do not relabel recorded activity as observed historical inventory, real stockouts or actual operator dispatch. Use **80% prediction intervals**, not confidence bands; unavailable intervals stay unavailable.
+
+Keep ECharts as the planned chart system. shadcn/Tremor presentation ideas are not a reason to add Recharts. Select a single coherent control/styling approach during Stage 7; standard shadcn Vite setup uses Tailwind and offers primitive choices, so shadcn, Radix and Tailwind are not three mandatory independent libraries. No RSC/Next.js-only example, SSR service, account-based generator or animation system should become necessary for the Vite static build. Actual pinned-version compatibility and bundle/runtime performance remain NOT_VERIFIED until Stage 7 tests.
+
+Optional present-time GBFS remains a separate P1 proposal requiring owner approval of identity, rights, freshness and failure semantics. It must not alter historical packs, model evidence, synthetic inventory or optimizer inputs. No FR-025 or ADR-0008 is accepted or created by this register; check identifier availability before any future proposal. Live optimization stays deferred. No additional GBFS requests were made for this design-reference review.
+
+Preserve the ₹0 mandatory recurring hosting requirement. OpenFreeMap remains a candidate, not a locked dependency; verify current provider terms, attribution, usage limits and availability before release, with accessible table/schematic fallback. A free rendering library or template does not establish free tiles, licensed fonts/assets, service guarantees or a zero-cost backend. No paid template, account, service or deployment is authorized here.
+
+**Source pointers for future adoption checks:** [shadcn Vite setup](https://ui.shadcn.com/docs/installation/vite), [shadcn chart dependencies](https://ui.shadcn.com/docs/components/base/chart), [Radix accessibility](https://www.radix-ui.com/primitives/docs/overview/accessibility), [ECharts accessibility](https://echarts.apache.org/handbook/en/best-practices/aria/), [React Bits license](https://github.com/DavidHDev/react-bits/blob/main/LICENSE.md), [Motion Primitives repository/license](https://github.com/ibelick/motion-primitives), [Aceternity licence](https://ui.aceternity.com/licence), [Haikei terms](https://haikei.app/terms/), [MapLibre GL JS license](https://github.com/maplibre/maplibre-gl-js/blob/main/LICENSE.txt), and [OpenFreeMap quick start](https://openfreemap.org/quick_start/). Retain notices for the exact adopted versions and audit selected assets/components separately. Reference inspection is not blanket rights clearance.
+
+**Handoff:** The UI/UX review emphasized scope labels, accessible alternatives and stale-response consistency rather than decorative dependencies. This register is documentation only; no frontend implementation, source-data processing, dependency change, new accepted ADR, release claim or Stage 0 verdict change follows from it.
 
 # M. Stage 8 — security, reproducibility, audit and release
 
@@ -616,6 +989,46 @@ All rows below are **synthetic test specifications**, NOT results of executed te
 
 ## P2. Cache/storage/downloading
 
+**ADR-0011 research lineage:** pin source membership and label correction vintage
+separately from training-only cohort scope/vintage. Changed target/scope/quality
+or relevant vintage invalidates affected derived artifacts; unchanged parsed
+objects remain reusable. Never attach a future evaluation vintage to cohort
+selection or let it silently change a frozen cohort. Preserve all old artifacts.
+
+**Storage ownership clarification (2026-10-28; existing Phase 2/ADR-0009/0010):**
+Raw ZIPs remain immutable local inputs. Canonical occurrences are stored once in
+monthly Parquet; immutable SQLite identity deltas and JSON manifests pin logical
+collections. Future station history/hours, quality masks, features and prediction
+datasets remain versioned local analytical artifacts. PostgreSQL is preserved
+for V1 and optional local derived serving, not a V2 Stage 1 requirement. All
+canonical-trip consumers use the manifest-bound logical reader, not a blind
+Parquet glob that bypasses duplicate/conflict decisions. A
+selected station-hour or small result mirror may be proposed only if useful;
+no full canonical-trip copy is required. The public static frontend loads
+bounded, versioned, rights-cleared exports, not a database or private analytical
+store. No continuously running DB/API is necessary. Export rights/size, host
+and tile constraints remain Stage 7/8 gates; no deployment approval is implied.
+
+The separate Batch 3 grant and ADR-0010 addendum authorize only its named final
+eight months and prospectively registered owned scratch. Every resource ceiling
+is aggregate where declared, never a per-worker allowance. Keep original ZIPs in
+`data/raw/`, reuse valid caches, preserve source-once objects and pinned identity
+generations, and apply existing exact-file cleanup safety without refunds.
+No old artifacts, whole-history copies, prefetch, benchmark detour or Stage 2
+work are included; prior dated scope restrictions remain historical grants.
+
+The subsequent Batch 2 grant and ADR-0010 addendum extend the same bounded
+source-once and registered exact-file scratch rules to March–October 2025 only.
+Every per-month and aggregate disk/runtime/row cap applies independently; older
+data and failed accounting remain protected. No prefetch, whole-history copying,
+cache-policy weakening or final-eight-month authority is implied.
+
+The bounded Batch 1 exception recorded in F and ADR-0010 permits registered
+post-acceptance exact-file scratch cleanup only inside its named new workspaces.
+Its new per-month and aggregate limits preserve closed accounting, original raw
+ZIPs and dependency-specific caches. It does not activate the full remaining-20
+proposal, relax verification, or release any legacy artifact.
+
 - **Raw immutable** archive key = SHA-256 bytes, no TTL invalidation of evidentiary copy without a rights/storage decision; don't check in source ZIP.
 - **Parsed cache** key = `(raw_zip_hash, member_hash, schema_version, timezone_policy_version, parser_version, quality_policy_version)`; changing policy creates new version, not silently reuses earlier Parquet.
 - **Feature cache** key = `(station_hour_manifest_hash, cohort_hash, feature_contract_version, origin_range, fold_definition, availability_policy)`.
@@ -623,7 +1036,26 @@ All rows below are **synthetic test specifications**, NOT results of executed te
 - **Policy/decision cache** key = `(forecast_trajectory_hash, scenario_hash, capacity_version, graph_hash, solver_config, objective_version, rounding_version)`; **future event hash must not enter decision cache**.
 - **Simulation result key** = `(frozen_plan_hash, future_event_manifest_hash, simulation_policy_version, scenario_seed, tie_rule)`.
 - **Public pack** key = `(metrics_hash, sim_result_hash, frontend_pack_schema)` and explicit hashed filename; immutable versions with short catalog caching.
+- **Stages 1–3 invalidation regression:** unchanged inputs produce a valid cache hit; changing timezone/parser/schema/quality policy invalidates affected parsed artifacts (Stage 1). Target-dependent caches include `target_definition_version`; station-hour manifests include that target, quality policy and the time-valid station-mapping hash (Stage 2). Feature caches inherit these changes via `station_hour_manifest_hash`, plus their existing cohort/feature/fold/availability keys (Stage 3). Tests must show that old strict-target counts or identity/time interpretations cannot satisfy a new contract. Unaffected raw and target-independent canonical caches may remain valid; do not force unnecessary archive rereads or overwrite prior versions. Add cases to existing stage tests, not a new cache service or workflow.
 - Content hash records authenticated source bytes; manifest replays use same bytes, not a new remote fetch unless owner-approved. Exponential backoff only for retryable source errors; no runaway retries or unlimited queue. ZIP stream traversal and safe decomp limits mandatory. Per-month checkpoints enable resume without row duplication.
+
+**ADR-0010 cache and retention refinement:** New parsed-object keys include source
+bytes, transformation and schema/parser/timezone/quality versions, not verifier-only
+changes, collection identity decisions or downstream target/mapping versions.
+Logical collections pin their membership and decision generation; dependent caches
+inherit that collection identity. Legacy identities remain frozen. Keep required
+source/quality/provenance objects, private recovery dependencies, frozen code and
+all failure/resource accounting. Exact-file cleanup requires a separate dependency,
+reader/writer, reparse-point and boundary audit plus owner approval; superseded
+does not mean disposable. Cleanup never refunds charged rows, bytes or time.
+
+The dated October-only ADR-0010 addendum permits post-acceptance cleanup only for
+newly registered disposable scratch/test files inside its exact pilot boundary,
+with closed writers, authenticated dependencies, exact-file safety checks and
+durable intent/outcome receipts. It releases no raw archive, accepted artifact,
+required checkpoint, frozen code, accounting or legacy file. All-path disk
+accounting includes the October ZIP/partial in `data/raw/`; disk ownership does
+not itself confer deletion rights.
 
 ## P3. Security and privacy failure cases
 
@@ -688,7 +1120,7 @@ NEXT_AGENT_READ: <AGENTS, this one stage, relevant contracts, HANDOFF>
 
 ## R1. Skeptical review of this revised plan
 
-**What this document repairs:** (1) correctly defines New York DST 23h/25h with exact fixture instants, (2) ties origin and training-label eligibility to different explicit cutoff tests, (3) insists on 24 single-hour predictions for solver input, (4) makes source missingness separate from completed-ride zero and station status, (5) defines trip cancellation/arrival queues/external ledger with conservation proof, (6) specifies integer one-shot solver with practical execution feasibility and surrogate-vs-replay metrics, (7) keeps future events out of the decision hash, (8) provides all 24 BIKE-FR crosswalks, commands, synthetic expected outcomes, stage boundaries and realistic effort bands, (9) ensures static website is honestly interactive and license/cost reviewed.
+**What this document repairs:** (1) correctly defines New York DST 23h/25h with exact fixture instants, (2) ties origin and training-label eligibility to different explicit cutoff tests, (3) insists on 24 single-hour predictions for solver input, (4) makes source missingness separate from completed-ride zero and station status, (5) defines trip cancellation/arrival queues/external ledger with conservation proof, (6) specifies integer one-shot feasibility under the approved instantaneous-transfer abstraction and separates surrogate from replay metrics, (7) keeps future events out of the decision hash, (8) provides all 24 BIKE-FR crosswalks, commands, synthetic expected outcomes, stage boundaries and realistic effort bands, (9) ensures static website is honestly interactive and license/cost reviewed.
 
 **Remaining genuine blockers are intentional, not drafting errors:**
 
@@ -697,7 +1129,7 @@ NEXT_AGENT_READ: <AGENTS, this one stage, relevant contracts, HANDOFF>
 - Real use of current GBFS capacity for historic dates, station operating status and missing-ride potential cannot be asserted; scenario stock remains synthetic.
 - Fit-date policy, exactly which stations/periods, and interval pooled groups depend on authentic source/coverage. Must be owner approved in Stage 0 with an ADR; cannot be precision-invented now.
 - Forecast model choice, 80% coverage, simulator benefit, runtime, license-acceptable public pack and available hosting/tile account are empirical outcomes not determined by prose.
-- Concurrent transfer execution constraints require the conservative Stage 6 batch pickup/drop-off verifier, especially opposite-arc swaps. Do **not** treat final net-stock bounds alone as full operational feasibility.
+- Stage 6 must independently verify every C7 stock/capacity/integer/arc/budget/conservation constraint. Its result is instantaneous-transfer feasibility only, never a vehicle schedule or proof of real operational execution; truck/loading-order requirements are outside P0 under ADR-0005.
 - Source trips are completed journeys, not latent attempted demand. Consequently, simulated failure rates are **probes under replay assumptions**; changing behavior under rejection is only modelled through dependent trip cancellation/queue rule, never treated as an empirical counterfactual ground truth.
 - Public accessibility and publishing depend on actual end-to-end browser and free-tier tests; no online URL/release claimed now.
 
@@ -707,13 +1139,13 @@ NEXT_AGENT_READ: <AGENTS, this one stage, relevant contracts, HANDOFF>
 
 | Decision | Default proposed | Approval timing | If not approved |
 |---|---|---|---|
-| ADR-0001 full trajectory 1..24/h1 h6 h12 h24 headline | Accept Phase 2.2 | Stage 0 | Cannot start origin models |
-| ADR-0002 synthetic inventory and no real ROI claim | Accept Phase 2.2 | Stage 0 | Cannot build scenario simulator |
-| ADR-0003 local Parquet/DuckDB/Polars first | Accept conditional to benchmark | Stage 0 | New architecture ADR with actual numbers |
-| ADR-0004 finite recorded interactive site | Accept ₹0 static | Stage 0/7 | Replace with owner-approved funding/hosting mode |
+| ADR-0001 full trajectory 1..24/h1 h6 h12 h24 headline | Accepted direction, ADR-0009 | Stage 0 acceptance recorded; implementation later | Cannot start origin models without their data gates |
+| ADR-0002 synthetic inventory and no real ROI claim | Accepted direction, ADR-0009 | Stage 0 acceptance recorded; simulator later | No observed-stock or real-ROI claim |
+| ADR-0003 local Parquet/DuckDB/Polars first | Accepted conditional direction, ADR-0009 | Benchmark/resource gates remain | New architecture ADR if evidence rejects local strategy |
+| ADR-0004 finite recorded interactive site | Accepted ₹0 static direction, ADR-0009 | Stage 7 rights, account and cold-build gates remain | Approved fallback or no release |
 | Exact 24m archive or contiguous 12m fallback | choose after real month/schema audit | End Stage 0 | Stop expensive build |
 | Source timestamp timezone / DST ambiguity rule | evidence-based UTC conversion and quarantine | End Stage 0 | No trustworthy timestamp aggregation |
-| Frozen training-only station universe | evidence-backed threshold and history versions | End Stage 0 | No cross-period evaluation |
+| Frozen training-only station universe | evidence-backed threshold and history versions | Stage 0 candidate feasibility; Stage 1/2 freeze under ADR-0005/0008 | No cross-period evaluation before full-history identity/coverage and cohort freeze |
 | Forecast/calendar/interval protocol and test blocks | fixed before model tuning | Stage 3/4 | No final holdout |
 | Capacity source, seed families, event tie/queue policy | synthetic and source-labeled | Stage 0/5 | No simulator service comparisons |
 | Move budget/arc graph/solver objective weights | integer, cost proxies, instant one-shot | Stage 6 | Solver marked BLOCKED |
@@ -754,8 +1186,8 @@ Permitted post-evidence résumé formulation (replace placeholders only from rea
 1. **Owner approves the decision register and selected source-of-truth Phase 2.2 documents.** Place this Markdown plan in the existing repository (after review) as `docs/BIKE_V2_MASTER_IMPLEMENTATION_PLAN.md`, add a short `AGENTS.md` and start a single `stage/0-admission` branch. Do **not** rename repo.
 2. Agent reads **only** `AGENTS.md`, Stage 0 and Section C contracts, Phase 2 Bike data contracts/quality gates/ADRs, the existing V1 files/tests. It records actual main SHA and machine/software inventory; tests V1 non-destructively.
 3. Agent performs small authorized official source probes and month/ZIP/member/schema/license manifest, raw timestamp/DST sample, station IDs, storage benchmark, capacity/GBFS caveat, free hosting/tile review, any required tool installation/version compatibility. **Use actual results; record every error/unknown.**
-4. Agent creates all named `artifacts/v2/stage0/` outputs; **does not** train models, run entire backfill, create solver website or claim improvements. If 24m fails, prepare a comparable contiguous 12m alternative with owner approval; if timezone cannot be established, stop and ask rather than guessing.
+4. Agent creates all named `artifacts/v2/stage0/` outputs; **does not** train models, run entire backfill, create solver website or claim improvements. If 24m fails, prepare a comparable contiguous 12m alternative with owner approval; source-time conversion follows the accepted ADR-0006 provisional policy with truthful verification labels, never an undocumented guess.
 5. Run real fixture checks and source evidence reconciliation; publish `stage0_verdict.json` with individual `PASS/FAIL/BLOCKED` reasons; update `PROJECT_STATUS.md`, `HANDOFF.md`, `VERIFICATION_LOG.md`, appropriate ADR; make safe code/docs commit and present a PR/commit hash **after actual action**.
-6. **Stop at Stage 0 gate.** Only after human confirmation and Stage 0 PASS may the next coding agent implement Stage 1. Nothing in this Phase 3 report claims Stage 0 is already finished.
+6. **Stop at Stage 0 gate.** Stage 1 requires separate human authorization after Stage 0 PASS or an explicitly scoped CONDITIONAL_PASS under ADR-0005/0008; neither verdict automatically starts work. A snapshot-only conditional verdict does not admit affected production data to Stage 3 forecasting/evaluation or Stage 4 modeling. Nothing in this report claims Stage 0 is already finished.
 
 **Final decision:** **APPROVE FOR PHASE 4 STAGE 0 PLANNING/EXECUTION**; **BLOCK AUTOMATIC STAGES 1–8 UNTIL THEIR EVIDENCE PREREQUISITES PASS.** This is intentional execution discipline, not a claim that all real-source questions are resolved.

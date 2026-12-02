@@ -1,0 +1,270 @@
+{
+  "date": "2026-10-23",
+  "status": "JUNE_INITIAL_BATCH_PASS_SOURCE_SNAPSHOT_ONLY",
+  "stage0": "CONDITIONAL_PASS",
+  "stage1": "IN_PROGRESS",
+  "full_stage1_pass": false,
+  "stage2_started": false,
+  "june": "ACCEPTED_SOURCE_SNAPSHOT_ONLY",
+  "session": 20917,
+  "reported_exit_code": 0,
+  "workers": [],
+  "accepted_workspace": "data/v2/stage1/june_admission_2",
+  "accepted_manifest_sha256": "d5d42f24c5e3a3c349f09bd6316bed8f327952b168fb4d8bad323216e3e21dde",
+  "output_root": "C:\\Users\\BIT\\Documents\\Repo\\bike-share-project\\bike-share-demand-forecasting\\data\\v2\\stage1\\june_finalize_1\\accepted",
+  "prior_june_seconds": 8400.318240199937,
+  "preflight_reserved_seconds": 10,
+  "worker_runtime_seconds": 2975.673752599978,
+  "additional_charged_seconds": 2985.67375419999,
+  "june_cumulative_seconds": 11385.991994399927,
+  "stage1_cumulative_charged_seconds": 22173.271680399776,
+  "june_time_ceiling": 13800.318240199937,
+  "stage1_time_ceiling": 24587.597926199785,
+  "unused_june_extension_seconds": 2414.32624580001,
+  "unused_time_scope": "Unused June-only time is not authority for another month, source-once pilot, cleanup or Stage 2.",
+  "june_reserved_rows": 5390000,
+  "cumulative_reserved_rows": 22516000,
+  "additional_csv_rows": 0,
+  "additional_row_reservations": 0,
+  "downloads": 0,
+  "old_stdout_prefix_reused": false,
+  "full_comparison_restarted": true,
+  "durable_ranges": 140,
+  "range_population": 13939717,
+  "parsed_occurrences": 13939717,
+  "canonical_rows": 13939176,
+  "row_outcomes": {
+    "CANONICAL": 13939176,
+    "CONFLICTING_RIDE_ID": 58,
+    "EXACT_DUPLICATE": 483
+  },
+  "conflicting_ride_ids": 29,
+  "quality_rows": 27879434,
+  "logical_content_sha256": "bcc0651c04a17fb8299a82b711c74bbcd1e8686327dea27f12181d888fdf95f3",
+  "endpoint_summary": [
+    {
+      "denominator": 13939717,
+      "direction": "arrivals",
+      "endpoints": 13903459,
+      "identity_status": "HISTORICAL_VALIDITY_UNVERIFIED",
+      "rate": 0.9973989428910214
+    },
+    {
+      "denominator": 13939717,
+      "direction": "arrivals",
+      "endpoints": 36258,
+      "identity_status": "MISSING_STATION_ID",
+      "rate": 0.0026010571089786112
+    },
+    {
+      "denominator": 13939717,
+      "direction": "departures",
+      "endpoints": 13932182,
+      "identity_status": "HISTORICAL_VALIDITY_UNVERIFIED",
+      "rate": 0.9994594581798182
+    },
+    {
+      "denominator": 13939717,
+      "direction": "departures",
+      "endpoints": 7535,
+      "identity_status": "MISSING_STATION_ID",
+      "rate": 0.0005405418201818588
+    }
+  ],
+  "timestamp_summary": [
+    {
+      "direction": "arrivals",
+      "endpoints": 13939717,
+      "time_status": "UNAMBIGUOUS"
+    },
+    {
+      "direction": "departures",
+      "endpoints": 13939717,
+      "time_status": "UNAMBIGUOUS"
+    }
+  ],
+  "endpoint_by_row_outcome": [
+    {
+      "direction": "arrivals",
+      "endpoints": 13939176,
+      "raw_candidates": 13902949,
+      "row_outcome": "CANONICAL"
+    },
+    {
+      "direction": "arrivals",
+      "endpoints": 58,
+      "raw_candidates": 58,
+      "row_outcome": "CONFLICTING_RIDE_ID"
+    },
+    {
+      "direction": "arrivals",
+      "endpoints": 483,
+      "raw_candidates": 452,
+      "row_outcome": "EXACT_DUPLICATE"
+    },
+    {
+      "direction": "departures",
+      "endpoints": 13939176,
+      "raw_candidates": 13931641,
+      "row_outcome": "CANONICAL"
+    },
+    {
+      "direction": "departures",
+      "endpoints": 58,
+      "raw_candidates": 58,
+      "row_outcome": "CONFLICTING_RIDE_ID"
+    },
+    {
+      "direction": "departures",
+      "endpoints": 483,
+      "raw_candidates": 483,
+      "row_outcome": "EXACT_DUPLICATE"
+    }
+  ],
+  "verification": {
+    "arrow_canonical_rows": 13939176,
+    "canonical_rows": 13939176,
+    "files_verified": 6,
+    "independent_timestamp_samples": 15,
+    "parsed_rows": 13939717,
+    "quality_rows": 27879434,
+    "quarantine_rows": 58,
+    "source_rows_parsed_this_operation": 0,
+    "status": "PASS"
+  },
+  "cache_reuse": {
+    "arrow_canonical_rows": 13939176,
+    "cache_hit": true,
+    "cache_scope": "VERIFIED_UNPUBLISHED_SNAPSHOT",
+    "canonical_rows": 13939176,
+    "files_verified": 6,
+    "independent_timestamp_samples": 15,
+    "parsed_rows": 13939717,
+    "quality_rows": 27879434,
+    "quarantine_rows": 58,
+    "source_rows_parsed_this_operation": 0,
+    "status": "PASS"
+  },
+  "phase_timings": {
+    "operations": [
+      {
+        "operation": "execution_lineage_authentication",
+        "seconds": 0.021346199908293784,
+        "started_monotonic": 744171.3128124,
+        "status": "PASS"
+      },
+      {
+        "operation": "authenticate_retained_proofs_and_original_recipe",
+        "seconds": 25.50380619999487,
+        "started_monotonic": 744171.3595735,
+        "status": "PASS"
+      },
+      {
+        "operation": "durable_retained_output_descriptor",
+        "seconds": 10.826764900004491,
+        "started_monotonic": 744196.8749098,
+        "status": "PASS"
+      },
+      {
+        "operation": "reuse_independent_identity_proof",
+        "seconds": 0.573862100020051,
+        "started_monotonic": 744207.7121992,
+        "status": "PASS"
+      },
+      {
+        "operation": "independent_all_output_value_correspondence",
+        "seconds": 2386.424834699952,
+        "started_monotonic": 744208.2977916,
+        "status": "PASS"
+      },
+      {
+        "operation": "typed_manifest_verification",
+        "seconds": 254.72840939997695,
+        "started_monotonic": 746594.7345438,
+        "status": "PASS"
+      },
+      {
+        "operation": "preservation_and_lineage_post_authentication",
+        "seconds": 67.58018799999263,
+        "started_monotonic": 746849.4751173,
+        "status": "PASS"
+      },
+      {
+        "operation": "zero_source_reparse_cache_verification",
+        "seconds": 227.6014251000015,
+        "started_monotonic": 746917.0803054,
+        "status": "PASS"
+      },
+      {
+        "operation": "atomic_manifest_publication",
+        "seconds": 0.12416040000971407,
+        "started_monotonic": 747144.6926041,
+        "status": "PASS"
+      }
+    ]
+  },
+  "resources": {
+    "minimum_available_ram_bytes": 4845838336,
+    "minimum_free_disk_bytes": 129381097472,
+    "peak_additional_disk_bytes": 8825353119,
+    "peak_rss_bytes": 1692553216,
+    "peak_total_retained_stage1_disk_bytes": 16228128550,
+    "rss_includes_processing_children": true,
+    "runtime_seconds": 2975.670257300022
+  },
+  "physical_limits": {
+    "total_retained_bytes": 19327352832,
+    "june_total_bytes": 10737418240,
+    "min_free_bytes": 10737418240,
+    "combined_additional_bytes": 15032385536,
+    "max_aggregate_rss_bytes": 2147483648
+  },
+  "retained_stage1_bytes_after_completion": 16228129038,
+  "new_workspace_bytes": 2750456,
+  "new_workspace_files": 152,
+  "preservation": {
+    "old_small_receipts_and_backup_pins_checked": 71,
+    "current_code_pins_checked": 22,
+    "original_executed_code_versions_checked": 17,
+    "pin_mismatches": [],
+    "old_resource_stop_preserved": true,
+    "current_resource_stop": false,
+    "old_overshoots_and_failed_debt_preserved": true,
+    "exact_old_numeric_mtime_ticks": "NOT_VERIFIED_SERIALIZATION_PRECISION_LOSS_IN_OLD_GRANT",
+    "large_file_authentication": "PASS_TYPED_CACHE_AND_PRESERVATION_PHASES_UNDER_SAME_CLOCK",
+    "preexisting_private_file_sizes_checked": 239,
+    "preexisting_private_file_size_mismatches": []
+  },
+  "remaining_conditions": [
+    "21 full target archives still required; not downloaded or processed in this task",
+    "Authentic source-once legacy-proof/budget bridge and separately authorized pilot",
+    "Historical station identity/time-valid mapping",
+    "Contributing-archive calendar-window completeness",
+    "Positive production-target baseline before affected downstream admission",
+    "Provider checksum/remote byte identity/independent member-list evidence NOT_VERIFIED"
+  ],
+  "receipt_hashes": {
+    "C:\\Users\\BIT\\Documents\\Repo\\bike-share-project\\bike-share-demand-forecasting\\data\\v2\\stage1\\june_admission_2\\accounting.json": "14654f116ae58b2f0b70988088d5d9ad12ab5bffd3642dbd8525b1d36e383130",
+    "C:\\Users\\BIT\\Documents\\Repo\\bike-share-project\\bike-share-demand-forecasting\\data\\v2\\stage1\\june_admission_2\\attempt-001-closure.json": "05604ebe2d51650d3e7dc85e54b3db53656f644442cd302c8dfaad45fd72a333",
+    "C:\\Users\\BIT\\Documents\\Repo\\bike-share-project\\bike-share-demand-forecasting\\data\\v2\\stage1\\june_admission_2\\cache_verification.json": "28093f28b3bf22a83dd7a183aac7a583e3d0ba41d667b581ca3e74f7647fbd83",
+    "C:\\Users\\BIT\\Documents\\Repo\\bike-share-project\\bike-share-demand-forecasting\\data\\v2\\stage1\\june_admission_2\\candidate_manifest.json": "d5d42f24c5e3a3c349f09bd6316bed8f327952b168fb4d8bad323216e3e21dde",
+    "C:\\Users\\BIT\\Documents\\Repo\\bike-share-project\\bike-share-demand-forecasting\\data\\v2\\stage1\\june_admission_2\\comparison_progress-140.json": "f0cc33647ed497561e9ae16c079d6191726703f86d571704684f9383eb8b365f",
+    "C:\\Users\\BIT\\Documents\\Repo\\bike-share-project\\bike-share-demand-forecasting\\data\\v2\\stage1\\june_admission_2\\correspondence.json": "a9a6d10df4ee866b1cd467e82e9d41558cb4d306709491226e312e8a69eb07d6",
+    "C:\\Users\\BIT\\Documents\\Repo\\bike-share-project\\bike-share-demand-forecasting\\data\\v2\\stage1\\june_admission_2\\identity_reference.json": "a329d2f6712567ba0a04185c155b47d0d52f5c6f2d49ea4ee529884f23297cb8",
+    "C:\\Users\\BIT\\Documents\\Repo\\bike-share-project\\bike-share-demand-forecasting\\data\\v2\\stage1\\june_admission_2\\launch-001.json": "2185d03d81b5a8f6149c3bb2f2e683eeb7f26a8f5a4c7a5aaeb9e5f49dec3f69",
+    "C:\\Users\\BIT\\Documents\\Repo\\bike-share-project\\bike-share-demand-forecasting\\data\\v2\\stage1\\june_admission_2\\operation_timings.json": "2775b91715097ed8cbc67404e71df3e93fe065d4f09d46db4c7516f2540dc738",
+    "C:\\Users\\BIT\\Documents\\Repo\\bike-share-project\\bike-share-demand-forecasting\\data\\v2\\stage1\\june_admission_2\\output_descriptor.json": "0fd3009f194524c89f9ffb9281c7a2c71107843e567f284ae1ef68a94cf648ec",
+    "C:\\Users\\BIT\\Documents\\Repo\\bike-share-project\\bike-share-demand-forecasting\\data\\v2\\stage1\\june_admission_2\\typed_verification.json": "5efcaf9c734a938568044032f9bbe7aac8c22c92cf4d1edbebd86d1deeac16f4",
+    "C:\\Users\\BIT\\Documents\\Repo\\bike-share-project\\bike-share-demand-forecasting\\data\\v2\\stage1\\june_admission_2\\writer-001.json": "d2e93dcda03adea795a39e0c485f52b3f840a8d48880a56815103d3de97b8b69",
+    "C:\\Users\\BIT\\Documents\\Repo\\bike-share-project\\bike-share-demand-forecasting\\data\\v2\\stage1\\june_admission_2\\accepted\\manifest.json": "d5d42f24c5e3a3c349f09bd6316bed8f327952b168fb4d8bad323216e3e21dde"
+  },
+  "git": {
+    "branch": "stage/0-admission",
+    "head": "f8b86c7141642e7b3f51451bd76b1e5b291ab07b",
+    "index_empty": true,
+    "staged": false,
+    "committed": false,
+    "pushed": false
+  },
+  "next_scope": "Prepare separately authorized zero-CSV source-once pilot, then calibrate remaining21 budgets. No execution of those scopes."
+}

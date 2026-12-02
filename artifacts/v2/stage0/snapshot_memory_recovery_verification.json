@@ -1,0 +1,145 @@
+{
+  "accounting_basis": "Raw rows reconcile to unique + exact duplicates + conflicting duplicates + missing ride IDs + malformed rows; endpoint categories use unique rows",
+  "calendar_window_complete": "NOT_VERIFIED",
+  "check_specific_row_ceiling": 8000000,
+  "compressed_bytes_hashed": 164592563,
+  "conflicting_duplicates": 0,
+  "cumulative_reserved_rows": 7931001,
+  "database_writes": "PRIVATE_SQLITE_SCRATCH_ONLY_NO_POSTGRESQL",
+  "diagnostic_details_sha256": "d2ee8fa3d2756794ae1031a6a8d93ab2446d2d3d07e64610ae9304d39f6e16b9",
+  "diagnostic_status": "PASS_SOURCE_SNAPSHOT_ONLY",
+  "eligible_origins": 7,
+  "endpoint_categories": {
+    "arrivals": {
+      "other_raw_id": 3841899,
+      "quarantined": 0,
+      "selected_raw_id": 7974,
+      "source_endpoints": 3860371,
+      "unassigned": 10498
+    },
+    "departures": {
+      "other_raw_id": 3850504,
+      "quarantined": 0,
+      "selected_raw_id": 7928,
+      "source_endpoints": 3860371,
+      "unassigned": 1939
+    }
+  },
+  "error": null,
+  "exact_duplicates": 0,
+  "future_label_mutation_invariant": true,
+  "future_label_mutation_status": "PASS_POSITIVE_SNAPSHOT_ORIGINS",
+  "general_row_limit_unchanged": 500000,
+  "historical_identity_validity": "NOT_VERIFIED",
+  "malformed_rows": 0,
+  "members": [
+    {
+      "bytes": 188712300,
+      "crc_status": "PASS",
+      "eof": true,
+      "member": "202604-citibike-tripdata-part1.csv",
+      "parsed_rows": 965093,
+      "sha256": "4708425c8614ffc956e18e99fe888f4408ef00fe1431c133f0b6f96eceda83d6"
+    },
+    {
+      "bytes": 188279572,
+      "crc_status": "PASS",
+      "eof": true,
+      "member": "202604-citibike-tripdata-part2.csv",
+      "parsed_rows": 965093,
+      "sha256": "28850681a43eabf1ab54c3c81c2c9c920217d98f82e946cefaf9de601c4559c1"
+    },
+    {
+      "bytes": 187986980,
+      "crc_status": "PASS",
+      "eof": true,
+      "member": "202604-citibike-tripdata-part3.csv",
+      "parsed_rows": 965093,
+      "sha256": "b9c4f16179497ae3a998b22c0e2d8bbfd997bdba02831bcd429ffc3e2b8a0024"
+    },
+    {
+      "bytes": 188564748,
+      "crc_status": "PASS",
+      "eof": true,
+      "member": "202604-citibike-tripdata-part4.csv",
+      "parsed_rows": 965092,
+      "sha256": "50aeff55d9d690f467831956c6b55fa203149e5b7b98fceba6a80a09fa357879"
+    }
+  ],
+  "missing_ride_ids": 0,
+  "models_trained": 0,
+  "origins": [
+    {
+      "eligible": true,
+      "origin_utc": "2026-04-15T04:00:00+00:00",
+      "rejections": [],
+      "scope": "SOURCE_SNAPSHOT_ONLY"
+    },
+    {
+      "eligible": true,
+      "origin_utc": "2026-04-16T04:00:00+00:00",
+      "rejections": [],
+      "scope": "SOURCE_SNAPSHOT_ONLY"
+    },
+    {
+      "eligible": true,
+      "origin_utc": "2026-04-17T04:00:00+00:00",
+      "rejections": [],
+      "scope": "SOURCE_SNAPSHOT_ONLY"
+    },
+    {
+      "eligible": true,
+      "origin_utc": "2026-04-18T04:00:00+00:00",
+      "rejections": [],
+      "scope": "SOURCE_SNAPSHOT_ONLY"
+    },
+    {
+      "eligible": true,
+      "origin_utc": "2026-04-19T04:00:00+00:00",
+      "rejections": [],
+      "scope": "SOURCE_SNAPSHOT_ONLY"
+    },
+    {
+      "eligible": true,
+      "origin_utc": "2026-04-20T04:00:00+00:00",
+      "rejections": [],
+      "scope": "SOURCE_SNAPSHOT_ONLY"
+    },
+    {
+      "eligible": true,
+      "origin_utc": "2026-04-21T04:00:00+00:00",
+      "rejections": [],
+      "scope": "SOURCE_SNAPSHOT_ONLY"
+    }
+  ],
+  "parsed_rows": 3860371,
+  "policy_basis": "OWNER_APPROVED_PROVISIONAL",
+  "prior_reserved_rows": 4067001,
+  "private_evidence": "data\\v2\\stage0\\snapshot_memory_recovery-20261020T203348",
+  "production_complete_window_proof": "NOT_VERIFIED",
+  "provider_timezone_verified": false,
+  "replay_eligibility": "NOT_EVALUATED_NO_EXTERNAL_FLOW_INFERENCE",
+  "reservation_note": "Unused portions of pre-reserved batches remain charged; no refunds",
+  "resources": {
+    "cumulative_peak_additional_disk_bound_bytes": 875727190,
+    "cumulative_processing_ceiling_seconds": 3600,
+    "experiment_total_runtime_seconds": 2352.0145677999826,
+    "minimum_available_ram_bytes": 14158327808,
+    "minimum_free_disk_bytes": 139342815232,
+    "peak_additional_disk_bytes": 442833299,
+    "peak_rss_bytes": 75059200,
+    "retained_previous_disk_charge_bytes": 432893891,
+    "rss_includes_processing_children": true,
+    "runtime_seconds": 959.4773533999687
+  },
+  "run_id": "snapshot_memory_recovery-20261020T203348",
+  "runner_code_sha256": "6be5b2adf0e8a1aa363952d488407b1667ab7b0c444a6ebeb539884b2c469130",
+  "scope": "SOURCE_SNAPSHOT_ONLY",
+  "source_download_bytes": 0,
+  "source_snapshot_complete": true,
+  "source_time_policy_version": "NY_WALL_PROVISIONAL_V1",
+  "station_service_state": "NOT_VERIFIED",
+  "timestamp_helper_sha256": "95f99a8d124fcc26fbd215e735c6a8384726495e531d89581eaab1063acc651b",
+  "unique_rows": 3860371,
+  "zip_sha256": "fefc1fca369818baeb9206792e02a098b71b59f263064b6627b42317965e2ffb"
+}

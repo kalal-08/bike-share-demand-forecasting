@@ -1,0 +1,13 @@
+{
+  "status": "OWNER_ACCEPTED_BOTH_TRACES",
+  "recorded_at_utc": "2026-11-06T08:14:42.788312+00:00",
+  "owner_response": "Accept both traces",
+  "scope": [
+    "ghost-return suppression",
+    "diversion and external-flow accounting",
+    "displayed final inventories"
+  ],
+  "reviewed_document_sha256": "8bc7c194ab69cf8b9e0ad6c02fced9271a524155462021aeb638fe837869d476",
+  "batch2_authorized": false,
+  "full_stage5_pass": false
+}

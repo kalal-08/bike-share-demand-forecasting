@@ -1,0 +1,417 @@
+{
+  "bundle": {
+    "bytes": 75668,
+    "path": "C:\\Users\\BIT\\Documents\\Repo\\bike-share-project\\bike-share-demand-forecasting\\data\\v2\\stage4\\recovery_20261104_v1\\accepted_research_v1\\manifest.json",
+    "sha256": "53b8bd47f54a11a064066d3d14887950ea797247da217b2e48ac5126c6efdbd2"
+  },
+  "bundle_members": [
+    "test_20260715T04.parquet"
+  ],
+  "cohort_sha256": "b690012a60efc552cc8bb94e8de6d72da9689a1faec73899d951a1eb41146c6d",
+  "collection_sha256": "44f2733bb7c788813631eebe5b4834bc1ac0c5c5a3151f0a2fdc2bac1bd054dc",
+  "forecast": {
+    "bytes": 2288248,
+    "path": "C:\\Users\\BIT\\Documents\\Repo\\bike-share-project\\bike-share-demand-forecasting\\data\\v2\\stage4\\recovery_20261104_v1\\test_exports\\20260715T04.parquet",
+    "sha256": "2ee328fd7db758d7589f9531ca4133e3d579188ca75d719e1a9b569945ad8884"
+  },
+  "forecast_payload_hash_verified": false,
+  "forecast_payload_reads": 0,
+  "forecast_rows": 115200,
+  "geometry": "RETROSPECTIVE_MONTHLY_POINTS_NOT_APPROVED_FOR_SOLVING",
+  "graph": {
+    "components": [
+      [
+        "5294.04",
+        "5303.06",
+        "5303.08",
+        "5343.11",
+        "5374.01",
+        "5382.06",
+        "5382.07",
+        "5414.06",
+        "5445.02",
+        "5492.05",
+        "5515.02",
+        "5561.04",
+        "5593.01",
+        "5626.07",
+        "5626.15",
+        "5636.11",
+        "5679.08",
+        "5712.03",
+        "5763.03",
+        "5779.11",
+        "5788.15",
+        "5805.07",
+        "5820.08",
+        "5854.09",
+        "5863.07",
+        "5880.02",
+        "5905.12",
+        "5905.14",
+        "5980.10",
+        "5980.11",
+        "5989.02",
+        "6039.06",
+        "6064.08",
+        "6072.06",
+        "6098.10"
+      ]
+    ],
+    "directed_candidate_arcs": 408,
+    "isolated_ids": []
+  },
+  "graph_sha256": "4271c8cd123c0f238453683fd54fc4b5d318fcfb11c6bc7e204e62fde5da7f3c",
+  "identity_generations": [
+    {
+      "bytes": 563757056,
+      "path": "C:\\Users\\BIT\\Documents\\Repo\\bike-share-project\\bike-share-demand-forecasting\\data\\v2\\stage1\\batch3_202609_recovery1\\identity.sqlite",
+      "sha256": "547436ae403c91675078f8e9fdf3f9cc60c1d507c3572a225b11abcb9139c482"
+    },
+    {
+      "bytes": 593342464,
+      "path": "C:\\Users\\BIT\\Documents\\Repo\\bike-share-project\\bike-share-demand-forecasting\\data\\v2\\stage1\\batch3_202608\\identity.sqlite",
+      "sha256": "2ed3841a476f38a100e68d5042d104e825def31a405d0c232fe3802deb19d917"
+    },
+    {
+      "bytes": 565813248,
+      "path": "C:\\Users\\BIT\\Documents\\Repo\\bike-share-project\\bike-share-demand-forecasting\\data\\v2\\stage1\\batch3_202607_recovery1\\identity.sqlite",
+      "sha256": "cd17ce19bcc11bc0b87e4b1fe590b662d94e3461e4ecfed06011db9a6258e059"
+    },
+    {
+      "bytes": 333008896,
+      "path": "C:\\Users\\BIT\\Documents\\Repo\\bike-share-project\\bike-share-demand-forecasting\\data\\v2\\stage1\\batch3_202603\\identity.sqlite",
+      "sha256": "c8dbe78ab7d02a51533cbb30003eb8919fc2406fc0563b6e8976a5ede5f6ae44"
+    },
+    {
+      "bytes": 138309632,
+      "path": "C:\\Users\\BIT\\Documents\\Repo\\bike-share-project\\bike-share-demand-forecasting\\data\\v2\\stage1\\batch3_202602\\identity.sqlite",
+      "sha256": "c47374fe600610cca7d3015088d1f6a1649367e2d999ed7665d9b0975a541448"
+    },
+    {
+      "bytes": 205012992,
+      "path": "C:\\Users\\BIT\\Documents\\Repo\\bike-share-project\\bike-share-demand-forecasting\\data\\v2\\stage1\\batch3_202601\\identity.sqlite",
+      "sha256": "42d0b038557a16b5d8b1b23d60e80680951858b11613884fc53aa9e2f7baa0ae"
+    },
+    {
+      "bytes": 236691456,
+      "path": "C:\\Users\\BIT\\Documents\\Repo\\bike-share-project\\bike-share-demand-forecasting\\data\\v2\\stage1\\batch3_202512\\identity.sqlite",
+      "sha256": "47ade6f164f1ad712b8212c8395ac6d4f30e46ba6a21f6c7d2aab9202f20687b"
+    },
+    {
+      "bytes": 385986560,
+      "path": "C:\\Users\\BIT\\Documents\\Repo\\bike-share-project\\bike-share-demand-forecasting\\data\\v2\\stage1\\batch3_202511\\identity.sqlite",
+      "sha256": "38cc0f200d3e45dc4364a7713320df526ff9246e6ff4d381fee4dc00d142fd1b"
+    },
+    {
+      "bytes": 535023616,
+      "path": "C:\\Users\\BIT\\Documents\\Repo\\bike-share-project\\bike-share-demand-forecasting\\data\\v2\\stage1\\batch2_202510\\identity.sqlite",
+      "sha256": "f0ce2f3fd6b6c3b0f9a838b20c40ccc657a625f7ac485b2b7deb57bdfbc9538c"
+    },
+    {
+      "bytes": 597942272,
+      "path": "C:\\Users\\BIT\\Documents\\Repo\\bike-share-project\\bike-share-demand-forecasting\\data\\v2\\stage1\\batch2_202509\\identity.sqlite",
+      "sha256": "ca4f8c947bfe09d104ad22b3eaa21cdb9ea13258b4974cb8e1ff32bb403e4eda"
+    },
+    {
+      "bytes": 578617344,
+      "path": "C:\\Users\\BIT\\Documents\\Repo\\bike-share-project\\bike-share-demand-forecasting\\data\\v2\\stage1\\batch2_202508_recovery1\\identity.sqlite",
+      "sha256": "59be27a5ffca3061c0021dc50199fa07f23f9fa205cd39d94fd3d731e4b84c27"
+    },
+    {
+      "bytes": 563499008,
+      "path": "C:\\Users\\BIT\\Documents\\Repo\\bike-share-project\\bike-share-demand-forecasting\\data\\v2\\stage1\\batch2_202507\\identity.sqlite",
+      "sha256": "e7ab1f429a28bfe209a1b61762600ceadb6926785ced65acd296eb19e62d0fc5"
+    },
+    {
+      "bytes": 539111424,
+      "path": "C:\\Users\\BIT\\Documents\\Repo\\bike-share-project\\bike-share-demand-forecasting\\data\\v2\\stage1\\batch2_202506\\identity.sqlite",
+      "sha256": "7a0423e15d54f6fc91aa4e2c8124e0d71a4895f818333b7dc8a6696866732a74"
+    },
+    {
+      "bytes": 489177088,
+      "path": "C:\\Users\\BIT\\Documents\\Repo\\bike-share-project\\bike-share-demand-forecasting\\data\\v2\\stage1\\batch2_202505\\identity.sqlite",
+      "sha256": "6f9d4c47c8e01a49ca7b6fa123dc96481b9b5dff7581a8af3ce08c7298e49495"
+    },
+    {
+      "bytes": 421597184,
+      "path": "C:\\Users\\BIT\\Documents\\Repo\\bike-share-project\\bike-share-demand-forecasting\\data\\v2\\stage1\\batch2_202504\\identity.sqlite",
+      "sha256": "f12d28d30c07dc95b87c78da99dec759792ca7d0c623c94f786493d79bd69c40"
+    },
+    {
+      "bytes": 359002112,
+      "path": "C:\\Users\\BIT\\Documents\\Repo\\bike-share-project\\bike-share-demand-forecasting\\data\\v2\\stage1\\batch2_202503\\identity.sqlite",
+      "sha256": "e0adced694633717640925d8159740972e4d8af6a9808dfb748462375490d55d"
+    },
+    {
+      "bytes": 229318656,
+      "path": "C:\\Users\\BIT\\Documents\\Repo\\bike-share-project\\bike-share-demand-forecasting\\data\\v2\\stage1\\batch1_202502\\identity.sqlite",
+      "sha256": "b5b97febe8b3f67355a6ecf87b490cf01b828567b2dc853a2e9367700d09d8a5"
+    },
+    {
+      "bytes": 240525312,
+      "path": "C:\\Users\\BIT\\Documents\\Repo\\bike-share-project\\bike-share-demand-forecasting\\data\\v2\\stage1\\batch1_202501\\identity.sqlite",
+      "sha256": "54b53fa6f91979613e0a687c9d70b9dd300c23b82f2a3b347d6db1757f4abb12"
+    },
+    {
+      "bytes": 261713920,
+      "path": "C:\\Users\\BIT\\Documents\\Repo\\bike-share-project\\bike-share-demand-forecasting\\data\\v2\\stage1\\batch1_202412\\identity.sqlite",
+      "sha256": "d8d408992b181575cdb9f395c3e31652d90bdca3767860045bdeb447a188b4f9"
+    },
+    {
+      "bytes": 419827712,
+      "path": "C:\\Users\\BIT\\Documents\\Repo\\bike-share-project\\bike-share-demand-forecasting\\data\\v2\\stage1\\batch1_202411\\identity.sqlite",
+      "sha256": "e7e0031563049e75b21af6c41cc207e95c7509105a4301a156936f4eaf3e3849"
+    },
+    {
+      "bytes": 581279744,
+      "path": "C:\\Users\\BIT\\Documents\\Repo\\bike-share-project\\bike-share-demand-forecasting\\data\\v2\\stage1\\october_202410_1\\identity.sqlite",
+      "sha256": "9f2941cf9f927774570030689d4892b60d99a6e0065199ba4a6ccb445b032159"
+    },
+    {
+      "bytes": 608362496,
+      "path": "C:\\Users\\BIT\\Documents\\Repo\\bike-share-project\\bike-share-demand-forecasting\\data\\v2\\stage1\\source_once_june_v2\\identity.sqlite",
+      "sha256": "1eccb2f5d37a1cf1b2fa0000a2d665dd5d8785f325d54b035ce10970eea4fe9e"
+    },
+    {
+      "bytes": 525844480,
+      "path": "C:\\Users\\BIT\\Documents\\Repo\\bike-share-project\\bike-share-demand-forecasting\\data\\v2\\stage1\\source_once_may_1\\identity.sqlite",
+      "sha256": "0fce65626cb6e3051c9cb9ae010cc55d7af6b7385686ad399460fa5d30d8b9d4"
+    },
+    {
+      "bytes": 448479232,
+      "path": "C:\\Users\\BIT\\Documents\\Repo\\bike-share-project\\bike-share-demand-forecasting\\data\\v2\\stage1\\source_once_april_pilot_2\\identity.sqlite",
+      "sha256": "a5cc338f06c5d2af6b6378e3327404f96c96d8483356deebf5b92a6394793981"
+    }
+  ],
+  "identity_use": "INHERITED_PINS_ONLY_ZERO_EXAMINATIONS_OR_QUERIES",
+  "input_root": "C:\\Users\\BIT\\Documents\\Repo\\bike-share-project\\bike-share-demand-forecasting\\data\\v2\\stage4\\recovery_20261104_v1",
+  "max_seconds": 1800,
+  "metadata_bytes": 1582299,
+  "metadata_inputs": [
+    {
+      "bytes": 33951,
+      "path": "artifacts\\v2\\stage7\\zone_readiness_v1.json",
+      "sha256": "d9333d83e987056373e6bc5cdb374ea593f0feae276866466ce79dee63f6e557"
+    },
+    {
+      "bytes": 148015,
+      "path": "data\\v2\\stage7\\preview\\explore-candidate.html",
+      "sha256": "dad59c57a2c27dce26f1c468edb39e5b511c73047004c35cf07631193d9fe2d7"
+    },
+    {
+      "bytes": 68311,
+      "path": "data\\v2\\stage7\\preview\\nyc-borough-outline.json",
+      "sha256": "dc1e4a5bb3ca09bee709d535e075c99fd71acc429533c99cbb2eefe14643e086"
+    },
+    {
+      "bytes": 575857,
+      "path": "data\\v2\\stage7\\coordinate_expansion_v1\\web\\2026-07.json",
+      "sha256": "11e521f54848804543b13c13945bd64c2676c09e23fc5e84ee1bcaa614cf9485"
+    },
+    {
+      "bytes": 575857,
+      "path": "data\\v2\\stage7\\coordinate_expansion_v1\\web\\2026-07.json",
+      "sha256": "11e521f54848804543b13c13945bd64c2676c09e23fc5e84ee1bcaa614cf9485"
+    },
+    {
+      "bytes": 2461,
+      "path": "data\\v2\\stage1\\batch3_202609_recovery1\\accepted\\manifest.json",
+      "sha256": "44f2733bb7c788813631eebe5b4834bc1ac0c5c5a3151f0a2fdc2bac1bd054dc"
+    },
+    {
+      "bytes": 2441,
+      "path": "data\\v2\\stage1\\batch3_202608\\accepted\\manifest.json",
+      "sha256": "d6c17b4698653df41102ef190a8f9260f83d1548001279f036118193daea22a5"
+    },
+    {
+      "bytes": 2461,
+      "path": "data\\v2\\stage1\\batch3_202607_recovery1\\accepted\\manifest.json",
+      "sha256": "d8d7c9b431597a9b9d4697011794acfd2fe60607b53d78c16d75e64bdcdbcbba"
+    },
+    {
+      "bytes": 2431,
+      "path": "data\\v2\\stage1\\batch3_202603\\accepted\\manifest.json",
+      "sha256": "64ea87ba7a85285b8546caf77d7360cd98e58b1c44c8c61754b9cf2fff70ffc2"
+    },
+    {
+      "bytes": 2431,
+      "path": "data\\v2\\stage1\\batch3_202602\\accepted\\manifest.json",
+      "sha256": "d13a3eb9b995a605b857502ec018758fce3cdbdff9a7474b1a1a4a1aa326b9f8"
+    },
+    {
+      "bytes": 2431,
+      "path": "data\\v2\\stage1\\batch3_202601\\accepted\\manifest.json",
+      "sha256": "1006a8e829c23e0ddccd2a9ea4cace025422bc40b35e10664c4b28ce207e89f6"
+    },
+    {
+      "bytes": 2431,
+      "path": "data\\v2\\stage1\\batch3_202512\\accepted\\manifest.json",
+      "sha256": "bf8bbd17d8124174d0150a532289a4c72ccc927e4700fcdf23c9088fbb883d7a"
+    },
+    {
+      "bytes": 2412,
+      "path": "data\\v2\\stage1\\batch3_202511\\accepted\\manifest.json",
+      "sha256": "407adc5973fcb2b05eb2e15d2e9265961bc9f809d2edcacedd4c2eff3f99e46f"
+    },
+    {
+      "bytes": 2431,
+      "path": "data\\v2\\stage1\\batch2_202510\\accepted\\manifest.json",
+      "sha256": "e26936ef32936f9d53233a8485ea3b359714269e8209c1d69a78e70f8487a259"
+    },
+    {
+      "bytes": 2441,
+      "path": "data\\v2\\stage1\\batch2_202509\\accepted\\manifest.json",
+      "sha256": "e315243001c1e17d36a281f43439371c9196d0466375fd5fe02049dcf788b584"
+    },
+    {
+      "bytes": 2461,
+      "path": "data\\v2\\stage1\\batch2_202508_recovery1\\accepted\\manifest.json",
+      "sha256": "02d0ac93e3518b024f095b2fdbd8850d3a83bcb2f76265e85a64ebbc6462e6ba"
+    },
+    {
+      "bytes": 2431,
+      "path": "data\\v2\\stage1\\batch2_202507\\accepted\\manifest.json",
+      "sha256": "844f1bf6893e50ee3d03d026d816390849ea582f136d62346f9c21d83c1cbef6"
+    },
+    {
+      "bytes": 2431,
+      "path": "data\\v2\\stage1\\batch2_202506\\accepted\\manifest.json",
+      "sha256": "0d1bc8d39d94f2a7de38e2a4d36d1dfc79f707b2e5aa10155842150b63666d6e"
+    },
+    {
+      "bytes": 2431,
+      "path": "data\\v2\\stage1\\batch2_202505\\accepted\\manifest.json",
+      "sha256": "4e2cdb00add7bc4ce7cba2c85a6a8ec39455f419c4905340ab8481bb29ec88b5"
+    },
+    {
+      "bytes": 2431,
+      "path": "data\\v2\\stage1\\batch2_202504\\accepted\\manifest.json",
+      "sha256": "8ec7b2a71135105ea5fb90f04dda9826c796e7d10410a2fd4b3bf256c684c3fb"
+    },
+    {
+      "bytes": 2412,
+      "path": "data\\v2\\stage1\\batch2_202503\\accepted\\manifest.json",
+      "sha256": "e6065c72f55e16921ac75f9caf020b9ec0bf9b583af72cc04a82d9b45f6fb764"
+    },
+    {
+      "bytes": 2431,
+      "path": "data\\v2\\stage1\\batch1_202502\\accepted\\manifest.json",
+      "sha256": "284a8ab3ece9df0912d35c4c6a263e151cd6228d27367c0ab6b0fc28af22040f"
+    },
+    {
+      "bytes": 2431,
+      "path": "data\\v2\\stage1\\batch1_202501\\accepted\\manifest.json",
+      "sha256": "ca48bef2d00854223e45e8613603b54d2b4814eeaa427b7b964f076ec9f713f3"
+    },
+    {
+      "bytes": 2431,
+      "path": "data\\v2\\stage1\\batch1_202412\\accepted\\manifest.json",
+      "sha256": "232703ba1794939811e1287fcf1ab54c6582baf88d10170889b2a25bfb5664d3"
+    },
+    {
+      "bytes": 2415,
+      "path": "data\\v2\\stage1\\batch1_202411\\accepted\\manifest.json",
+      "sha256": "07aa7c2f1e74bc05c4e78aab653fc8f5a6c787f387ce1e042a78f59d22f429f4"
+    },
+    {
+      "bytes": 2433,
+      "path": "data\\v2\\stage1\\october_202410_1\\accepted\\manifest.json",
+      "sha256": "2361ff2dd7d1d83a8ffcbab8a6c55afc0c21ab167e833acee768569ed811457d"
+    },
+    {
+      "bytes": 2475,
+      "path": "data\\v2\\stage1\\source_once_june_v2\\accepted\\manifest.json",
+      "sha256": "a577d839a48ba53f0cf3055942f94e4050eef179ee419587d285bbe280db0dc4"
+    },
+    {
+      "bytes": 2914,
+      "path": "data\\v2\\stage1\\source_once_may_v2\\accepted\\manifest.json",
+      "sha256": "eb59fd468b669b09d96a67f0946f319c43f39d694268fb96f9c98b6c70598502"
+    },
+    {
+      "bytes": 2263,
+      "path": "data\\v2\\stage1\\source_once_april_pilot_2\\accepted\\manifest.json",
+      "sha256": "1822faed5065670829026e6ee1aa99dcc92eb626bb486544778611982c1c4e06"
+    },
+    {
+      "bytes": 9452,
+      "path": "artifacts\\v2\\stage4\\stage4_verdict.json",
+      "sha256": "0f1ea3f3d42688df2413d98ea5468a476df4e611f4cd57c5a3f58cbc5549c37b"
+    },
+    {
+      "bytes": 75668,
+      "path": "data\\v2\\stage4\\recovery_20261104_v1\\accepted_research_v1\\manifest.json",
+      "sha256": "53b8bd47f54a11a064066d3d14887950ea797247da217b2e48ac5126c6efdbd2"
+    },
+    {
+      "bytes": 34347,
+      "path": "data\\v2\\stage2\\full_stage_20261101_v3\\accepted\\manifest.json",
+      "sha256": "f0e5a684e4276b64ad705f5eaaa78fd584a95356273ac03e2747e82d01553648"
+    },
+    {
+      "bytes": 2080,
+      "path": "data\\v2\\stage2\\full_stage_20261101_v3\\authorization.json",
+      "sha256": "1e89dd696a15051d991df8234372aa9906836bfe8c8cd860647435423c5890bd"
+    }
+  ],
+  "nodes": [
+    "5294.04",
+    "5303.06",
+    "5303.08",
+    "5343.11",
+    "5374.01",
+    "5382.06",
+    "5382.07",
+    "5414.06",
+    "5445.02",
+    "5492.05",
+    "5515.02",
+    "5561.04",
+    "5593.01",
+    "5626.07",
+    "5626.15",
+    "5636.11",
+    "5679.08",
+    "5712.03",
+    "5763.03",
+    "5779.11",
+    "5788.15",
+    "5805.07",
+    "5820.08",
+    "5854.09",
+    "5863.07",
+    "5880.02",
+    "5905.12",
+    "5905.14",
+    "5980.10",
+    "5980.11",
+    "5989.02",
+    "6039.06",
+    "6064.08",
+    "6072.06",
+    "6098.10"
+  ],
+  "observed_available_ram": 10133639168,
+  "observed_free_disk": 66736050176,
+  "origin": "2026-07-15T04:00:00+00:00",
+  "proposed_limits": {
+    "authentication_bytes": 4294967296,
+    "derived_rows": 50000000,
+    "endpoint_checks": 10200000,
+    "extraction_attempts": 1,
+    "forecast_bytes": 8388608,
+    "forecast_rows": 115200,
+    "source_bytes": 2147483648,
+    "source_rows": 5100000
+  },
+  "source": {
+    "bytes": 871865372,
+    "path": "C:\\Users\\BIT\\Documents\\Repo\\bike-share-project\\bike-share-demand-forecasting\\data\\v2\\stage1\\batch3_202607\\source.parquet",
+    "sha256": "0d461f7dea73be4292e625f1d5a385d8b2fd4b7121a977d36b77b4563397b28b"
+  },
+  "source_payload_hash_verified": false,
+  "source_payload_reads": 0,
+  "source_rows": 4993137,
+  "status": "PREFLIGHT_ONLY_AWAITING_NUMERIC_GRANT"
+}

@@ -1,0 +1,17 @@
+{
+  "status": "PROPOSAL_READY_OWNER_APPROVAL_REQUIRED",
+  "stage0_status": "BLOCKED",
+  "head": "f8b86c7",
+  "acceptance_criteria_changed": false,
+  "stage1_started": false,
+  "focused_test_exit_code": 0,
+  "focused_test_result": ".....                                                                    [100%]\n5 passed, 5 deselected in 0.07s",
+  "source_timezone_provider_verified": false,
+  "recommended_assumption": "NY_WALL_PROVISIONAL_V1",
+  "source_downloads_this_verification": 0,
+  "sample_records_parsed_this_verification": 15000,
+  "new_york_support": "Two negative naive fall-back durations plus spring pattern; provisional only",
+  "utc_remaining_alternative": "Aligned source errors and sample gaps remain possible",
+  "quarantine_preview": "proposed_quarantine_preview.json",
+  "approval_required": "Approve proposed provisional timestamp contract and Stage 0 gate replacement before applying either."
+}

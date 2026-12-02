@@ -1,0 +1,248 @@
+{
+  "status": "PASS_BENCHMARK_ONLY",
+  "full_stage2_pass": false,
+  "real_cohort_frozen": false,
+  "private_receipt": "data/v2/stage2/native_benchmark_20261029_v1/result.json",
+  "original_result_sha256": "d6bef8e37a73fe9fa3d2e95ee86b2dd95a8918e36da43ecf637a28f5a9dca48c",
+  "accounting_correction": {
+    "bytes": 1449,
+    "path": "C:\\Users\\BIT\\Documents\\Repo\\bike-share-project\\bike-share-demand-forecasting\\data\\v2\\stage2\\native_benchmark_20261029_v1\\accounting_correction.json",
+    "sha256": "bc83fa9aa8d1bd7c079a4d9f46fcb6b380435564b72cef60229dc14b17e0d27c"
+  },
+  "accounting": {
+    "accounting_correction": {
+      "bytes": 1449,
+      "path": "C:\\Users\\BIT\\Documents\\Repo\\bike-share-project\\bike-share-demand-forecasting\\data\\v2\\stage2\\native_benchmark_20261029_v1\\accounting_correction.json",
+      "sha256": "bc83fa9aa8d1bd7c079a4d9f46fcb6b380435564b72cef60229dc14b17e0d27c"
+    },
+    "authorization_sha256": "4cb8c7fa71e8d1d510ac8ad20657a8af4ee9881a9731d534875a75488919c391",
+    "elapsed_seconds": 921.2947912216187,
+    "failures": [
+      {
+        "exit_code": 2,
+        "phase": "synthetic_red"
+      },
+      {
+        "exit_code": 2,
+        "phase": "synthetic2"
+      },
+      {
+        "exit_code": 1,
+        "phase": "synthetic3"
+      },
+      {
+        "exit_code": 1,
+        "phase": "synthetic4"
+      },
+      {
+        "exit_code": 1,
+        "phase": "synthetic5"
+      },
+      {
+        "exit_code": 1,
+        "phase": "query_counter_red"
+      }
+    ],
+    "hash_bytes": 17371752,
+    "identity_keys": 2000,
+    "identity_probes": 36045,
+    "identity_scan_rows": 500000,
+    "identity_selects": 78,
+    "phase": "authentication_cache_publication",
+    "result": {
+      "bytes": 4265,
+      "path": "C:\\Users\\BIT\\Documents\\Repo\\bike-share-project\\bike-share-demand-forecasting\\data\\v2\\stage2\\native_benchmark_20261029_v1\\result.json",
+      "sha256": "d6bef8e37a73fe9fa3d2e95ee86b2dd95a8918e36da43ecf637a28f5a9dca48c"
+    },
+    "source_reads": 1867909,
+    "status": "PASS_BENCHMARK_ONLY",
+    "synthetic_seconds": 20.456564599939156,
+    "unique_source_rows": 743916
+  },
+  "measurements": {
+    "minimum_available_ram_bytes": 5131878400,
+    "minimum_free_disk_bytes": 72558964736,
+    "peak_additional_disk_bytes": 368907086,
+    "peak_rss_bytes": 928968704,
+    "rss_includes_processing_children": true,
+    "runtime_seconds": 72.62211570004001
+  },
+  "timings": {
+    "A_final_aggregate": {
+      "cpu_seconds": 8.625,
+      "process_read_bytes": 28737536,
+      "seconds": 7.219755200028885
+    },
+    "A_full_source": {
+      "cpu_seconds": 15.671875,
+      "process_read_bytes": 71517235,
+      "seconds": 13.37394050002331
+    },
+    "A_training_reduce": {
+      "cpu_seconds": 4.421875,
+      "process_read_bytes": 188547072,
+      "seconds": 3.6597971000010148
+    },
+    "A_training_source": {
+      "cpu_seconds": 2.890625,
+      "process_read_bytes": 22575612,
+      "seconds": 2.357036200002767
+    },
+    "B_final_aggregate": {
+      "cpu_seconds": 15.75,
+      "process_read_bytes": 386255627,
+      "seconds": 12.119914899987634
+    },
+    "B_source_projection_write": {
+      "cpu_seconds": 18.328125,
+      "process_read_bytes": 71517235,
+      "seconds": 14.221134799998254
+    },
+    "B_training_reduce": {
+      "cpu_seconds": 6.59375,
+      "process_read_bytes": 233571554,
+      "seconds": 6.092432199977338
+    },
+    "authentication_cache_publication": {
+      "cpu_seconds": 1.765625,
+      "process_read_bytes": 17118132,
+      "seconds": 1.509156099986285
+    },
+    "bounded_identity_sequential": {
+      "cpu_seconds": 1.078125,
+      "process_read_bytes": 34021840,
+      "seconds": 1.6223828999791294
+    },
+    "exact_reconciliation": {
+      "cpu_seconds": 4.71875,
+      "process_read_bytes": 16977227,
+      "seconds": 3.7631594999693334
+    },
+    "pinned_identity_lookup": {
+      "cpu_seconds": 1.078125,
+      "process_read_bytes": 17370624,
+      "seconds": 1.5849449000088498
+    },
+    "reuse_authentication": {
+      "cpu_seconds": 1.21875,
+      "process_read_bytes": 641048,
+      "seconds": 1.2058554000104778
+    }
+  },
+  "exact_checks": [
+    {
+      "exact_equal": true,
+      "kind": "train",
+      "part": "counts",
+      "rows": 457989
+    },
+    {
+      "exact_equal": true,
+      "kind": "train",
+      "part": "quality",
+      "rows": 8
+    },
+    {
+      "exact_equal": true,
+      "kind": "train",
+      "part": "masks",
+      "rows": 0
+    },
+    {
+      "exact_equal": true,
+      "kind": "final",
+      "part": "counts",
+      "rows": 3984
+    },
+    {
+      "exact_equal": true,
+      "kind": "final",
+      "part": "quality",
+      "rows": 24
+    },
+    {
+      "exact_equal": true,
+      "kind": "final",
+      "part": "masks",
+      "rows": 952897
+    }
+  ],
+  "sample": [
+    {
+      "month": "2024-10",
+      "rows": 185702,
+      "groups": 12
+    },
+    {
+      "month": "2026-01",
+      "rows": 194375,
+      "groups": 12
+    },
+    {
+      "month": "2026-04",
+      "rows": 164371,
+      "groups": 3
+    },
+    {
+      "month": "2026-06",
+      "rows": 199468,
+      "groups": 200
+    }
+  ],
+  "A_core_seconds": 26.610529000055976,
+  "B_core_seconds": 32.433481899963226,
+  "compact_bytes": 39668286,
+  "training_sample_rows": 380077,
+  "linear_core_full_seconds": 3479.3861361851104,
+  "linear_extrapolation_validated": false,
+  "guard_wall_seconds_summed": 43.76743620081106,
+  "guard_calls": 1028,
+  "guard_overlap_warning": "Sum includes concurrent watchdog checks and waiting; not exclusive CPU or critical-path attribution",
+  "profiles": {
+    "A_training_profile.json": {
+      "cumulative_rows_scanned": 1520264,
+      "cpu_time": 2.4104551000000005,
+      "latency": 2.4651776,
+      "system_peak_buffer_memory": 1023922176,
+      "system_peak_temp_dir_size": 305659904
+    },
+    "B_training_profile.json": {
+      "cumulative_rows_scanned": 1520264,
+      "cpu_time": 2.3146579000000007,
+      "latency": 2.3579221,
+      "system_peak_buffer_memory": 1023922176,
+      "system_peak_temp_dir_size": 305659904
+    }
+  },
+  "final_identity_scope": "2000 sampled keys resolved against all pinned generations; every other key explicitly IDENTITY_NOT_BENCHMARKED",
+  "correctness_scope": "Bidirectional EXCEPT ALL across six outputs; synthetic reference cases including independent endpoints, duplicates/conflicts, missing IDs, DST masks, future-source exclusion and native spill",
+  "focused_tests": "13 passed initial combined gate; 5 affected native tests passed after accounting fix; 14 distinct cases resolved",
+  "original_review": {
+    "important_found": 1,
+    "important_fixed": 1,
+    "recheck": "Independent recheck unavailable due reviewer usage limit; regression passed locally"
+  },
+  "cache_warning": "A runs first; B may benefit from OS cache. No speedup claim independent of cache/layout.",
+  "hash_reuse": "Prior authentic byte proof plus fresh small anchors and input continuity; no new blanket source hash",
+  "recommended_path": "Two source passes: one training reconciliation and one full-scope aggregation; avoid shared whole-trip staging",
+  "full_stage_proposal": {
+    "status": "PROPOSED_NOT_ACTIVE",
+    "runtime_seconds": 28800,
+    "max_rss_bytes": 2147483648,
+    "max_disk_bytes": 17179869184,
+    "source_reservations": 165000000,
+    "endpoint_projections": 330000000,
+    "derived_relation_reads": 500000000,
+    "hash_reservations": 17179869184,
+    "expected_authentic_hours": [
+      2,
+      4
+    ],
+    "expected_authentic_hours_validated": false
+  },
+  "no_full_history_execution": true,
+  "no_downloads": true,
+  "no_cleanup": true,
+  "no_dependencies_changed": true,
+  "no_git_mutations": true
+}

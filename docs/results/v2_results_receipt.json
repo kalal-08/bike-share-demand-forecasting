@@ -1,0 +1,56 @@
+{
+  "schema": "PUBLIC_AGGREGATE_RESULTS_V1",
+  "reviewed_on": "2026-12-02",
+  "scope": "SOURCE_SNAPSHOT_RECORDED_IDS_V1",
+  "deployment_claim": false,
+  "data": {
+    "source_months": 24,
+    "first_source_month": "2024-10",
+    "last_source_month": "2026-09",
+    "physical_source_occurrences": 92085994,
+    "historical_recorded_ids": 2674,
+    "forecast_cohort_ids": 100,
+    "station_hour_direction_rows": 3504000
+  },
+  "forecasting": {
+    "horizon_hours": 24,
+    "test_dates": 92,
+    "eligible_test_cells": 10543200,
+    "matched_cells_per_direction": 5271600,
+    "departures": {
+      "mae": 5.2027,
+      "weekly_baseline_mae": 5.7437,
+      "relative_mae_reduction_percent_rounded": 9.4,
+      "empirical_interval_coverage_percent": 79.892
+    },
+    "arrivals": {
+      "mae": 5.2274,
+      "weekly_baseline_mae": 5.6198,
+      "relative_mae_reduction_percent_rounded": 7.0,
+      "empirical_interval_coverage_percent": 79.807
+    }
+  },
+  "rebalancing": {
+    "evaluation_scope": "JULY_DEVELOPMENT_ONLY",
+    "nodes": 35,
+    "ordered_v2_cases": 3,
+    "cases_with_demonstrated_service_improvement": 0,
+    "selected_transfers": 0,
+    "operational_benefit_claim": false
+  },
+  "retained_local_evidence": {
+    "stage2_v3_closure_sha256": "ad0770e3063e75f58082f082efaa1a47e9064bfc7a6f46dc15c2f2c5dbd5ed8b",
+    "stage2_accepted_manifest_sha256": "f0e5a684e4276b64ad705f5eaaa78fd584a95356273ac03e2747e82d01553648",
+    "stage4_completion_report_sha256": "4b263619a95928245ba37c9d5c3671af479111b40d3acb83a109e3d2b5c9fc61",
+    "stage4_accepted_manifest_sha256": "53b8bd47f54a11a064066d3d14887950ea797247da217b2e48ac5126c6efdbd2",
+    "explore_local_closeout_sha256": "0412e6a863736c78848a6b28521e56b847c564b3ea953b93e07e145971507e7d",
+    "d3_accepted_evaluation_sha256": "dcfbe9b05848b627217abe6248d399930460055d5a05effe75e324459024bc3a"
+  },
+  "limitations": [
+    "Recorded IDs and completed-trip endpoints are not verified physical-station validity or observed attempted demand.",
+    "Timestamp semantics remain owner-approved provisional.",
+    "Unavailable hours are not silently replaced by zero.",
+    "V1 validation WAPE and V2 held-out MAE measure separate experiments.",
+    "This compact receipt is not a substitute for excluded source data, full manifests or independent reproduction."
+  ]
+}

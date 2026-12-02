@@ -1,0 +1,217 @@
+{
+  "status": "PROPOSED_NOT_AUTHORIZED",
+  "contract_hash": "872ebd86a4fd9021e423e9f8212c47bae4e66bb0f9b628ca1f41e7735eec03f3",
+  "contract": {
+    "scope": "AUTHENTIC_STAGE3",
+    "target": "SOURCE_SNAPSHOT_RECORDED_IDS_V1",
+    "timestamp_policy": "NY_WALL_PROVISIONAL_V1",
+    "timezone_basis": "OWNER_APPROVED_PROVISIONAL",
+    "availability": "RETROSPECTIVE_HISTORICAL_OBSERVATIONS",
+    "source": {
+      "manifest": {
+        "path": "C:\\Users\\BIT\\Documents\\Repo\\bike-share-project\\bike-share-demand-forecasting\\data\\v2\\stage2\\full_stage_20261101_v3\\accepted\\manifest.json",
+        "bytes": 34347,
+        "sha256": "f0e5a684e4276b64ad705f5eaaa78fd584a95356273ac03e2747e82d01553648"
+      },
+      "cohort_hash": "b690012a60efc552cc8bb94e8de6d72da9689a1faec73899d951a1eb41146c6d",
+      "cohort_file_hash": "d0b213c4cd53f8e89da2e1bb727a147aa05af35b08340d0859fa2caf5513acfb",
+      "collection_hash": "44f2733bb7c788813631eebe5b4834bc1ac0c5c5a3151f0a2fdc2bac1bd054dc",
+      "quality_ledger": {
+        "bytes": 33042,
+        "path": "C:\\Users\\BIT\\Documents\\Repo\\bike-share-project\\bike-share-demand-forecasting\\data\\v2\\stage2\\full_stage_20261101_v3\\quality_ledger.json",
+        "sha256": "e3e18c2dbc2440970bfbdfe4916165ff6fcdc8e3a893615f10801066962e234f"
+      },
+      "label_scope_hash": "64ca13165155fda7ea538fe16c7a4f4f2b8bbd67ce70351deb922d2800e590c1",
+      "training_scope_hash": "60a8af3e2cf5abc15d42c2fa36b159f9e7b461ad6bb7b0856aef662fc1014c4b",
+      "closure": {
+        "path": "C:\\Users\\BIT\\Documents\\Repo\\bike-share-project\\bike-share-demand-forecasting\\data\\v2\\stage2\\full_stage_20261101_v3\\final_grant_closure.json",
+        "bytes": 1240,
+        "sha256": "753d343f63fc6480da7ad6e9618ba16c7dabf009e7c74d2e66a3c8cfe8cc53b3"
+      }
+    },
+    "stations": [
+      "4395.07",
+      "5184.08",
+      "5204.05",
+      "5276.04",
+      "5294.04",
+      "5297.02",
+      "5303.06",
+      "5303.08",
+      "5308.04",
+      "5329.03",
+      "5340.01",
+      "5343.11",
+      "5374.01",
+      "5382.06",
+      "5382.07",
+      "5414.06",
+      "5445.02",
+      "5492.05",
+      "5515.02",
+      "5561.04",
+      "5561.06",
+      "5593.01",
+      "5626.07",
+      "5626.15",
+      "5636.11",
+      "5679.08",
+      "5712.03",
+      "5763.03",
+      "5779.11",
+      "5788.13",
+      "5788.15",
+      "5805.07",
+      "5820.08",
+      "5847.01",
+      "5854.09",
+      "5863.07",
+      "5880.02",
+      "5905.12",
+      "5905.14",
+      "5980.10",
+      "5980.11",
+      "5989.02",
+      "6039.06",
+      "6064.08",
+      "6072.06",
+      "6072.11",
+      "6098.10",
+      "6122.09",
+      "6140.05",
+      "6157.04",
+      "6173.08",
+      "6182.02",
+      "6197.08",
+      "6215.07",
+      "6230.02",
+      "6233.04",
+      "6239.08",
+      "6248.08",
+      "6257.03",
+      "6257.06",
+      "6280.12",
+      "6289.06",
+      "6306.06",
+      "6331.01",
+      "6364.07",
+      "6389.09",
+      "6425.04",
+      "6432.09",
+      "6450.05",
+      "6459.04",
+      "6459.07",
+      "6474.11",
+      "6492.08",
+      "6526.05",
+      "6535.04",
+      "6551.11",
+      "6602.03",
+      "6611.02",
+      "6676.02",
+      "6708.04",
+      "6717.06",
+      "6726.01",
+      "6747.07",
+      "6756.01",
+      "6765.01",
+      "6822.09",
+      "6839.15",
+      "6876.04",
+      "6889.12",
+      "6912.01",
+      "6925.09",
+      "6948.10",
+      "6955.05",
+      "7020.02",
+      "7059.08",
+      "7100.07",
+      "7116.04",
+      "7175.05",
+      "7207.08",
+      "7260.09"
+    ],
+    "station_selection": "entire immutable frozen cohort; no reselection",
+    "schedule": {
+      "start": "2024-10-01T04:00:00+00:00",
+      "end": "2026-05-01T04:00:00+00:00",
+      "step_hours": 1
+    },
+    "features": {
+      "lags": [
+        1,
+        24,
+        168
+      ],
+      "windows": [
+        24,
+        168
+      ],
+      "recent_window": 24
+    },
+    "evaluation": {
+      "blocks": [
+        {
+          "role": "train",
+          "start": "2024-10-01T04:00:00+00:00",
+          "end": "2026-02-01T05:00:00+00:00"
+        },
+        {
+          "role": "validation",
+          "start": "2026-02-01T05:00:00+00:00",
+          "end": "2026-05-01T04:00:00+00:00"
+        },
+        {
+          "role": "calibration",
+          "start": "2026-05-01T04:00:00+00:00",
+          "end": "2026-07-01T04:00:00+00:00"
+        },
+        {
+          "role": "test",
+          "start": "2026-07-01T04:00:00+00:00",
+          "end": "2026-10-01T04:00:00+00:00"
+        }
+      ],
+      "folds": [
+        {
+          "name": "validation_february",
+          "fit_cutoff": "2026-02-01T05:00:00+00:00",
+          "start": "2026-02-01T05:00:00+00:00",
+          "end": "2026-03-01T05:00:00+00:00"
+        },
+        {
+          "name": "validation_march",
+          "fit_cutoff": "2026-03-01T05:00:00+00:00",
+          "start": "2026-03-01T05:00:00+00:00",
+          "end": "2026-04-01T04:00:00+00:00"
+        },
+        {
+          "name": "validation_april",
+          "fit_cutoff": "2026-04-01T04:00:00+00:00",
+          "start": "2026-04-01T04:00:00+00:00",
+          "end": "2026-05-01T04:00:00+00:00"
+        }
+      ],
+      "cohort_cutoff": "2026-02-01T05:00:00+00:00"
+    },
+    "evaluation_roles": [
+      "validation"
+    ],
+    "baseline_variants": [
+      "persistence",
+      "utc_day",
+      "utc_week",
+      "recent_average"
+    ],
+    "manual_review_origins": [
+      "2026-02-15T05:00:00+00:00",
+      "2026-02-16T05:00:00+00:00"
+    ],
+    "partition": {
+      "hours": 24,
+      "count": 577,
+      "sequential": true
+    },
+    "scientific_acceptance": "Full Section H gate plus owner two-origin review; partition acceptance is insufficient"
+  }
+}

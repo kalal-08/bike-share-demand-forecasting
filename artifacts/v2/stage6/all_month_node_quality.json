@@ -1,0 +1,122 @@
+{
+  "2026-07": {
+    "admission": {
+      "calendar_total_coverage": "NOT_VERIFIED",
+      "considered_trips": 2378,
+      "eligible_trips": 2372,
+      "excluded_directional_endpoints": {
+        "arrivals": 2,
+        "departures": 4
+      },
+      "exclusions": {
+        "ELIGIBLE_INFLOW": 1170,
+        "ELIGIBLE_INTERNAL": 28,
+        "ELIGIBLE_OUTFLOW": 1174,
+        "PRE_ORIGIN_UNDERWAY": 2,
+        "UNRESOLVED_ENDPOINT": 4
+      },
+      "ongoing_arrival_exclusion_rate": 0.0016666666666666668,
+      "ongoing_excluded_arrivals": 2,
+      "otherwise_eligible_arrivals": 1200,
+      "physical_identity": "NOT_VERIFIED",
+      "unresolved_time_records": 0
+    },
+    "node_support": {
+      "5788.13": {
+        "geographic_position_available": false,
+        "offered_events": 0,
+        "zero_offered_events": true
+      },
+      "6140.05": {
+        "geographic_position_available": true,
+        "offered_events": 1185,
+        "zero_offered_events": false
+      },
+      "6233.04": {
+        "geographic_position_available": true,
+        "offered_events": 1215,
+        "zero_offered_events": false
+      }
+    }
+  },
+  "2026-08": {
+    "admission": {
+      "calendar_total_coverage": "NOT_VERIFIED",
+      "considered_trips": 2477,
+      "eligible_trips": 2472,
+      "excluded_directional_endpoints": {
+        "arrivals": 3,
+        "departures": 2
+      },
+      "exclusions": {
+        "ELIGIBLE_INFLOW": 1215,
+        "ELIGIBLE_INTERNAL": 45,
+        "ELIGIBLE_OUTFLOW": 1212,
+        "PRE_ORIGIN_UNDERWAY": 1,
+        "UNRESOLVED_ENDPOINT": 4
+      },
+      "ongoing_arrival_exclusion_rate": 0.0007930214115781126,
+      "ongoing_excluded_arrivals": 1,
+      "otherwise_eligible_arrivals": 1261,
+      "physical_identity": "NOT_VERIFIED",
+      "unresolved_time_records": 0
+    },
+    "node_support": {
+      "5788.13": {
+        "geographic_position_available": false,
+        "offered_events": 0,
+        "zero_offered_events": true
+      },
+      "6140.05": {
+        "geographic_position_available": true,
+        "offered_events": 1127,
+        "zero_offered_events": false
+      },
+      "6233.04": {
+        "geographic_position_available": true,
+        "offered_events": 1390,
+        "zero_offered_events": false
+      }
+    }
+  },
+  "2026-09": {
+    "admission": {
+      "calendar_total_coverage": "NOT_VERIFIED",
+      "considered_trips": 2869,
+      "eligible_trips": 2863,
+      "excluded_directional_endpoints": {
+        "arrivals": 4,
+        "departures": 2
+      },
+      "exclusions": {
+        "ELIGIBLE_INFLOW": 1409,
+        "ELIGIBLE_INTERNAL": 29,
+        "ELIGIBLE_OUTFLOW": 1425,
+        "PRE_ORIGIN_UNDERWAY": 2,
+        "UNRESOLVED_ENDPOINT": 4
+      },
+      "ongoing_arrival_exclusion_rate": 0.001388888888888889,
+      "ongoing_excluded_arrivals": 2,
+      "otherwise_eligible_arrivals": 1440,
+      "physical_identity": "NOT_VERIFIED",
+      "unresolved_time_records": 0
+    },
+    "node_support": {
+      "5788.13": {
+        "geographic_position_available": false,
+        "offered_events": 0,
+        "zero_offered_events": true
+      },
+      "6140.05": {
+        "geographic_position_available": true,
+        "offered_events": 1529,
+        "zero_offered_events": false
+      },
+      "6233.04": {
+        "geographic_position_available": true,
+        "offered_events": 1363,
+        "zero_offered_events": false
+      }
+    }
+  }
+}

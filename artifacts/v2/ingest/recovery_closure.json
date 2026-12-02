@@ -1,0 +1,63 @@
+{
+  "date": "2026-10-21",
+  "verdict": "BLOCKED",
+  "scope": "One approved April verification-only recovery; terminal, no retry",
+  "session": {
+    "session_id": 92349,
+    "exit_code": 1,
+    "stopped_by_controller": true,
+    "last_progress_rows": 3800000,
+    "accepted_manifest_exists": false,
+    "reason": "Independent static review found unanchored acceptance-time reference-ledger provenance and COMPLETE-before-cache abrupt-termination hazard. Owner required fail-closed behavior; stopped without retry."
+  },
+  "owner_instruction": "Fail closed if integrity or provenance cannot be demonstrated; do not rebuild or assume success.",
+  "interrupted_receipt_preserved": {
+    "path": "data/v2/stage1/april_recovery_1/accounting.json",
+    "sha256": "5bb8f86b3ff1f96cff3639da74a69c5f6c00bd6dc669f044d5a59d754ec7ac45",
+    "status_in_file": "ACTIVE_VERIFICATION_NO_RETRY",
+    "liveness": "NOT_LIVE_SESSION_EXIT1_AND_PROCESS_MISSING",
+    "note": "Ctrl-C terminated the worker without a Python closure. Preserve the interrupted receipt rather than rewrite it as a successful or freshly reset run. This closure is its terminal accounting addendum."
+  },
+  "original_failed_receipt": {
+    "sha256": "2856448c1893e41cb4406a664c2e66150a1eec4bd556fd463929e2de0865b431",
+    "unchanged": true,
+    "status": "FAILED_NO_RETRY"
+  },
+  "clock": {
+    "initial_failed_seconds": 1320.6988183999201,
+    "prior_cache_audit_reserved_seconds": 60,
+    "recovery_runtime_conservative_upper_charge_seconds": 633,
+    "cumulative_charged_or_reserved_seconds": 2013.6988183999201,
+    "ceiling_seconds": 3600,
+    "recovery_charge_basis": "Ceiling of wall time from grant-file creation 2026-10-21T10:20:01.7439359Z through confirmed-terminal observation 2026-10-21T10:30:32.5296069Z, plus two seconds. Includes prelaunch/post-stop headroom; not an exact measured runtime. Worker namespace was created at 10:20:38.4858369Z.",
+    "remaining_is_authorization": false
+  },
+  "rows": {
+    "reserved": 3864000,
+    "ceiling": 5000000,
+    "additional_source_csv_rows_parsed": 0,
+    "last_printed_retained_transform_checkpoint": 3800000,
+    "total_retained_rows_verified": "NOT_DURABLY_RECORDED_AT_TERMINATION"
+  },
+  "admission": {
+    "accepted_manifest_exists": false,
+    "canonical_copies_published": false,
+    "authenticated_cache_reuse": "NOT_REACHED",
+    "source_provenance": "NOT_DEMONSTRATED_NO_ACCEPTANCE_TIME_FULL_REFERENCE_LEDGER_PIN"
+  },
+  "attempts_used": 1,
+  "attempts_remaining": 0,
+  "automatic_retry": false,
+  "downloads": 0,
+  "additional_months": 0,
+  "stage2_started": false,
+  "git_mutations": 0,
+  "retained_evidence": [
+    "original april_initial namespace",
+    "interrupted april_recovery_1/accounting.json",
+    "april_recovery_1/reference.parquet (unaccepted)",
+    "checkpoint-20261021-recovery-executed source backup",
+    "recovery_authorization.json (executed version pins, preserved)"
+  ],
+  "next_step": "STOP. A historical pin for the accepted full-reference ledger could permit a separately authorized verification-only attempt. Otherwise fresh bounded raw-source proof needs explicit CSV-row and resource authorization; it cannot fit a full reparse within the remaining initial row allowance. No such action is authorized here."
+}

@@ -1,0 +1,100 @@
+{
+  "schemaVersion": 1,
+  "items": [
+    {
+      "id": "timestamp-hypotheses",
+      "title": "What supports a provisional New York wall-time interpretation?",
+      "queries": [
+        {
+          "id": "existing-dst-samples",
+          "source": {
+            "label": "Existing authentic DST samples",
+            "files": [
+              {
+                "label": "timestamp_comparison_evidence.json"
+              },
+              {
+                "label": "dst_range_probe.json"
+              }
+            ],
+            "metricDefinitions": [
+              {
+                "label": "DST sample evidence",
+                "definition": "Each early-member sample contains 5,000 trips from November 2025 or March 2026."
+              }
+            ],
+            "caveats": [
+              "The samples are biased partial ZIP-member slices, not complete days or archives.",
+              "New York wall time is a proposed analysis assumption, not provider-confirmed semantics.",
+              "No offsets were assigned to ambiguous real timestamps."
+            ],
+            "evidenceFlow": [
+              {
+                "kind": "validation",
+                "title": "Observed source pattern",
+                "detail": "Two negative naive trip durations occur within November 2 01:xx. March 8 has sampled 01:xx and 03:xx values but no sampled 02:xx. Sampling gaps and source errors remain alternative explanations."
+              }
+            ]
+          },
+          "reportingPeriod": "November 2025 and March 2026 source samples",
+          "columns": [
+            "sample",
+            "trips",
+            "negative_naive_durations",
+            "ambiguous_fields_if_new_york"
+          ],
+          "rows": [
+            {
+              "sample": "November 2025",
+              "trips": 5000,
+              "negative_naive_durations": 2,
+              "ambiguous_fields_if_new_york": 24
+            },
+            {
+              "sample": "March 2026",
+              "trips": 5000,
+              "negative_naive_durations": 0,
+              "ambiguous_fields_if_new_york": 0
+            }
+          ],
+          "preview": {
+            "kind": "aggregate",
+            "note": "Counts describe only the two inspected 5,000-trip slices."
+          }
+        }
+      ]
+    },
+    {
+      "id": "timestamp-authority",
+      "title": "What do external sources establish?",
+      "queries": [
+        {
+          "id": "documentation-and-historical-study",
+          "source": {
+            "label": "Provider documentation and independent analyses",
+            "links": [
+              {
+                "label": "Official Citi Bike field list",
+                "url": "https://citibikenyc.com/system-data"
+              },
+              {
+                "label": "Historical DATA698 analysis",
+                "url": "https://rstudio-pubs-static.s3.amazonaws.com/616391_8986df01612049b4b7e669bf3c9e5d95.html"
+              },
+              {
+                "label": "Independent 2024-data project",
+                "url": "https://chenchen-7.github.io/p8105_final_project/Data_webpage.html"
+              }
+            ],
+            "caveats": [
+              "The provider field list reviewed does not resolve timezone or fall-back fold semantics.",
+              "Historical third-party ambiguity reports support the hypothesis but do not authenticate modern archive conventions.",
+              "Another independent project assumes UTC; third-party processing choices are not provider proof."
+            ]
+          },
+          "summary": "External documentation leaves modern timestamp semantics unconfirmed."
+        }
+      ]
+    }
+  ]
+}

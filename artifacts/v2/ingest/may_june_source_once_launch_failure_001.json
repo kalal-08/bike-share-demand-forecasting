@@ -1,0 +1,9 @@
+{
+  "status": "FAILED_BEFORE_PREFLIGHT_IMPORT",
+  "error": "ModuleNotFoundError: No module named 'scripts'",
+  "charged_to_month": "2026-05",
+  "reserved_seconds_without_refund": 2,
+  "source_rows": 0,
+  "identity_builds": 0,
+  "correction": "Invoke the private script through runpy from the repository root; no source retry or identity rebuild."
+}

@@ -1,0 +1,83 @@
+{
+  "date": "2026-10-23",
+  "status": "PASS_JUNE_SOURCE_SNAPSHOT_ONLY",
+  "tests": [
+    {
+      "command": ".venv-v2/Scripts/python.exe -B -m pytest tests/v2/test_source_verification.py -k range_checkpoints -q -p no:cacheprovider --tb=short",
+      "result": "RED missing checkpoint interface; GREEN 1 passed, 10 deselected in 2.75 seconds"
+    },
+    {
+      "command": ".venv-v2/Scripts/python.exe -B -m pytest tests/v2/test_june_admission.py tests/v2/test_source_verification.py tests/v2/test_cached_batches.py -q -p no:cacheprovider --tb=short",
+      "result": "30 passed in 35.84 seconds"
+    },
+    {
+      "command": ".venv-v2/Scripts/python.exe -B -X faulthandler -m pytest tests/v2 -q -p no:cacheprovider --tb=short",
+      "result": "138 passed in 110.66 seconds"
+    },
+    {
+      "command": ".venv-v2/Scripts/python.exe -B -m pytest tests/v2/test_june_admission.py tests/v2/test_source_verification.py -q -p no:cacheprovider --tb=short",
+      "result": "19 passed in 29.10 seconds"
+    },
+    {
+      "command": ".venv/Scripts/python.exe -B -m pytest tests --ignore=tests/v2 -q -p no:cacheprovider --tb=short",
+      "result": "113 passed in 19.25 seconds; original and Stage 0 tests, not 113 V1-only tests"
+    },
+    {
+      "command": ".venv-v2/Scripts/python.exe -B -X faulthandler -m src.v2.data.june_admit --execute-approved-june-admission --extension-90-minutes",
+      "result": "Session 20917 exit 0; COMPLETE accounting and authenticated accepted manifest"
+    }
+  ],
+  "checks": {
+    "accepted_manifest_accounting_sha256_match": true,
+    "all_four_phase_checkpoint_references_authenticate": true,
+    "latest_range_totals_reconcile_exactly": true,
+    "durable_ranges": 140,
+    "old_stdout_prefix_reused": false,
+    "zero_csv_reparse": true,
+    "zero_new_reservations": true,
+    "zero_downloads": true,
+    "identity_export_rebuilt": false,
+    "source_integrity_evidence": "Original authenticated complete-source proofs reused; provider checksum/remote-byte identity/independent member-list remain NOT_VERIFIED.",
+    "large_file_authentication": "Fresh worker typed/cache/preservation passes; not redundantly rerun after completion.",
+    "physical_resource_stop": false,
+    "old_receipt_and_backup_pins_checked": 71,
+    "current_code_pins_checked": 22,
+    "original_executed_code_versions_checked": 17,
+    "pin_mismatches": [],
+    "preexisting_private_file_sizes_checked": 239,
+    "size_mismatches": [],
+    "all_old_stop_receipts_preserved": true,
+    "workers": [],
+    "original_v1_tracked_diff": [],
+    "index_empty": true,
+    "branch": "stage/0-admission",
+    "head": "f8b86c7141642e7b3f51451bd76b1e5b291ab07b",
+    "git_mutations": false,
+    "dependency_changes": false,
+    "manual_cleanup": false,
+    "stage2_started": false
+  },
+  "documentation": {
+    "current_verdict": "June accepted SOURCE_SNAPSHOT_ONLY; Stage 1 IN_PROGRESS; Stage 0 CONDITIONAL_PASS",
+    "target_inventory_unique": 24,
+    "cached_full_archives": 3,
+    "required_full_archives": 21,
+    "remaining21_execution_authorized": false,
+    "scientific_contracts_changed": false,
+    "stage_count_changed": false,
+    "canonical_plan_change": "Execution note only",
+    "old_verdict_inventory_backups": "data/v2/implementation/june-extension-20261023/"
+  },
+  "diff_check": "PASS; preexisting Stage 0 CRLF conversion warnings only",
+  "remaining_risks": [
+    "21 full target archives still required; not downloaded or processed in this task",
+    "Authentic source-once legacy-proof/budget bridge and separately authorized pilot",
+    "Historical station identity/time-valid mapping",
+    "Contributing-archive calendar-window completeness",
+    "Positive production-target baseline before affected downstream admission",
+    "Provider checksum/remote byte identity/independent member-list evidence NOT_VERIFIED"
+  ],
+  "unrelated_changes": "None introduced; all preexisting dirty/untracked work preserved.",
+  "closure": "june_verification_extension_closure.json",
+  "accepted_manifest_sha256": "d5d42f24c5e3a3c349f09bd6316bed8f327952b168fb4d8bad323216e3e21dde"
+}

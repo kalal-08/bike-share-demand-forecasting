@@ -1,0 +1,32 @@
+{
+  "status": "CLEANUP_COMPLETE",
+  "exact_private_allowlist": "data/v2/stage2/full_stage_20261101_v3/cleanup_plan.json",
+  "allowlist_sha256": "2d7b6a82163ae99a882d086e2f71377c9e0d0598b3f41a1fe900f340a32dc3c2",
+  "private_results": "data/v2/stage2/full_stage_20261101_v3/cleanup_deletion_result.json",
+  "private_per_item_journal": "data/v2/stage2/full_stage_20261101_v3/cleanup_events.jsonl",
+  "deleted_files": 5296,
+  "deleted_bytes": 3743002208,
+  "classes": {
+    "RETIRE_OBSOLETE_BULK": 474480269,
+    "DISPOSABLE_SCRATCH": 3268521939
+  },
+  "retired_roots": [
+    "data/v2/stage2/full_stage_20261031_v1/",
+    "data/v2/stage2/full_stage_20261101_v2/",
+    "data/v2/stage2/full_stage_20261101_v3/training/",
+    "data/v2/stage2/full_stage_20261101_v3/failed_source_202410_attempt2/",
+    "data/v2/stage2/full_stage_20261101_v3/failed_labels_202606_attempt4/"
+  ],
+  "kept": [
+    "V1, raw archives and accepted Stage 1 objects/generations/manifests",
+    "Accepted V3 panel, counts, masks, metadata, provenance and directional ledgers",
+    "Historical grants, counters, receipts, hashes, code snapshots and valid proof anchors",
+    "All active/test/recovery code, including imported legacy helpers"
+  ],
+  "deleted_code_files": 0,
+  "protected_pins_unchanged": 107,
+  "historical_bulk_reproduction_available": false,
+  "normal_accepted_reader_verified": true,
+  "stage2_retained_work_bytes_at_postcheck": 4977174698,
+  "empty_directories": "Harmless empty directories and compact phase receipts retained; no recursive directory cleanup performed"
+}

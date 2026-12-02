@@ -1,0 +1,45 @@
+{
+  "authorization": {
+    "bytes": 1402,
+    "path": "C:\\Users\\BIT\\Documents\\Repo\\bike-share-project\\bike-share-demand-forecasting\\artifacts\\v2\\ingest\\may_june_source_once_authorization.json",
+    "sha256": "eb96cc97d1c7821a1516951c1a557d48d240ccab5d25de7f9030f5915b726791"
+  },
+  "downloads": 0,
+  "identity_builds": 0,
+  "new_csv_rows": 0,
+  "new_row_reservations": 0,
+  "results": {
+    "2026-05": {
+      "inspection": {
+        "full_value_verification": "NOT_YET_PERFORMED",
+        "row_groups": 4695,
+        "rows": 4694878,
+        "sample_first_record_index": 3860372,
+        "sample_member_hash_final": true,
+        "schema_matches": true
+      },
+      "proof": {
+        "bytes": 5452,
+        "path": "C:\\Users\\BIT\\Documents\\Repo\\bike-share-project\\bike-share-demand-forecasting\\data\\v2\\stage1\\source_once_may_1\\legacy_source_proof.json",
+        "sha256": "24c7ee48e0cf0a8011c56a8f41509fe6037110564c6f8e7e4121b9ddd7d4a1ce"
+      },
+      "status": "PREFLIGHT_PASS_NOT_FULL_VALUE_VERIFICATION"
+    },
+    "2026-06": {
+      "inspection": {
+        "full_value_verification": "NOT_YET_PERFORMED",
+        "row_groups": 5385,
+        "rows": 5384468,
+        "sample_first_record_index": 8555250,
+        "sample_member_hash_final": true,
+        "schema_matches": true
+      },
+      "proof": {
+        "bytes": 5813,
+        "path": "C:\\Users\\BIT\\Documents\\Repo\\bike-share-project\\bike-share-demand-forecasting\\data\\v2\\stage1\\source_once_june_1\\legacy_source_proof.json",
+        "sha256": "58d67602364645f8fa46591427131510480ca7d73ab414261312dabec7f94c20"
+      },
+      "status": "PREFLIGHT_PASS_NOT_FULL_VALUE_VERIFICATION"
+    }
+  }
+}

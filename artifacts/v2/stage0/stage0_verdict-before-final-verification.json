@@ -1,0 +1,67 @@
+{
+  "stage": 0,
+  "date": "2026-10-20",
+  "decision": "BLOCKED",
+  "stage1_can_begin": false,
+  "modeling_can_begin": false,
+  "branch": "stage/0-admission",
+  "starting_followup_commit": "f8b86c7",
+  "historical_verdict": "stage0_verdict-before-snapshot.json",
+  "target_definition_version": "KNOWN_ID_RECORDED_ENDPOINTS_V1",
+  "diagnostic_scope": "SOURCE_SNAPSHOT_ONLY",
+  "source_time_policy_version": "NY_WALL_PROVISIONAL_V1",
+  "policy_basis": "OWNER_APPROVED_PROVISIONAL",
+  "provider_timezone_verified": false,
+  "approval": "Owner submitted the generated ADR-0008 implementation and single cached-April execution prompt, including a check-specific 5000000 cumulative-row ceiling. No automatic retry, downloads, training, PostgreSQL writes, Git mutations or Stage 1.",
+  "gates": {
+    "previous_stage0_source_environment_rights_evidence": {
+      "status": "RETAINED_WITH_ORIGINAL_SCOPE",
+      "evidence": "stage0_verdict-before-snapshot.json; earlier accepted evidence retained, not refetched or silently upgraded"
+    },
+    "regression_and_snapshot_fixtures": {
+      "status": "PASS",
+      "evidence": "snapshot_validation.json; 77 focused tests and 90 full-suite tests"
+    },
+    "production_validity_guards": {
+      "status": "PASS_SYNTHETIC_ONLY",
+      "evidence": "Existing stage0_followup.py unchanged; focused fail-closed regression tests passed"
+    },
+    "cached_april_snapshot": {
+      "status": "BLOCKED",
+      "evidence": "snapshot_verification.json; 237000 parsed, zero member EOF passes; WinError 5 during receipt replacement"
+    },
+    "positive_snapshot_baseline": {
+      "status": "BLOCKED",
+      "evidence": "All seven fixed origins have 48 incomplete history and 48 incomplete label cells; no real prediction issued"
+    },
+    "historical_station_validity": {
+      "status": "NOT_VERIFIED",
+      "required_for": "Full Stage 0 PASS and affected production admission before Stage 3/4"
+    },
+    "calendar_partition_coverage": {
+      "status": "NOT_VERIFIED",
+      "required_for": "Full Stage 0 PASS and affected production admission before Stage 3/4"
+    },
+    "remaining_owner_decisions": {
+      "status": "NOT_VERIFIED",
+      "evidence": "PHASE2_CONTRACT_AMENDMENTS.md and master R2 retain unresolved ADR-0001..0004 entries; no acceptance inferred"
+    },
+    "exhaustive_history_cohort_linux_and_release": {
+      "status": "NOT_VERIFIED_LATER_STAGE_GATES",
+      "evidence": "Existing source-integrity, full-history cohort, actual Linux execution and deployment/rights gates retained"
+    }
+  },
+  "parsed_rows_reserved": 678001,
+  "general_parse_limit": 500000,
+  "check_specific_ceiling": 5000000,
+  "check_specific_exception_status": "CLOSED_NO_RETRY",
+  "source_budget_unchanged": true,
+  "remaining_stage0_blockers": [
+    "The sole authorized real-source attempt stopped on Windows receipt-file replacement before a complete member or positive diagnostic.",
+    "A corrected-code real-source retry requires separate approval; synthetic correction success is not complete-source proof.",
+    "Historical identity, calendar coverage and production baseline remain unverified for full PASS; other applicable owner decisions remain explicit."
+  ],
+  "next_single_action": "Authorize one separately identified cached-April retry after the tested Windows receipt fix, using new receipt/report names, preserving the failed run and 678001 cumulative reservations, under the same total 5000000 ceiling and all original resource/no-download/no-Stage-1 restrictions.",
+  "latest_evidence": "snapshot_validation.json; snapshot_verification.json; snapshot_parse_exception.json",
+  "stage1_authorization": "NOT_GRANTED"
+}

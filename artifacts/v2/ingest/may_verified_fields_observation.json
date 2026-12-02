@@ -1,0 +1,24 @@
+{
+  "date": "2026-10-22",
+  "status": "OBSERVED_FIELD_COMPARISON_COMPLETE_NOT_ADMISSION",
+  "session": 53797,
+  "source_proof_sha256": "a32b0b484ed6fcd65a8bb45aead9e89e9a09d1faf72a20835487585698e4715e",
+  "executed_authorization": "may_comparison_correction-001.json",
+  "protected_file_pin_basis": "Original comparison preflight.json; checkpoint authentication passed before output comparison.",
+  "observed_stdout": "Fresh output values reconciled=8,555,249",
+  "collection_occurrences_checked": 8555249,
+  "checks_completed_before_this_message": [
+    "Independent source-derived duplicate classification by bounded identity lookup",
+    "All retained canonical/quarantine source fields and duplicate/outcome values",
+    "All occurrence provenance/content/outcome values",
+    "Both directional endpoint ledger values against authenticated source fields"
+  ],
+  "new_source_csv_rows_after_original_fresh_comparison": 0,
+  "pending_admission_checks": [
+    "Final logical digest and complete manifest verification",
+    "Post-verification preserved-file authentication",
+    "Private authenticated zero-source-reparse cache check",
+    "Atomic accepted manifest and COMPLETE accounting"
+  ],
+  "evidence_limit": "This is a contemporaneous controller observation tied to frozen code and protected-file pins, not a process-issued source/output checkpoint or an accepted manifest. It cannot independently admit May or replace pending checks."
+}

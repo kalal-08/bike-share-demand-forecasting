@@ -1,0 +1,41 @@
+{
+  "status": "BLOCKED",
+  "real_source_rows": 5000,
+  "models_trained": 0,
+  "input_sha256": "b3eadddbc7712fd3ebd8b57b0e3df5f70716258cd3aa136691c25f3eafcf8b62",
+  "source_complete": false,
+  "source_timezone": "NOT_VERIFIED",
+  "cohort_feasibility": {
+    "scope": "November 2025 training-period sample only",
+    "provisional_activity_threshold": 10,
+    "candidate_stations_max": 20,
+    "candidate_stations_found": 20,
+    "raw_distinct_station_ids": 1404,
+    "missing_endpoints": {
+      "end": 1
+    },
+    "full_training_coverage": "NOT_VERIFIED",
+    "frozen_cohort": false
+  },
+  "time_slice_hours_admitted": 0,
+  "utc_guard": {
+    "status": "PASS_FAIL_CLOSED",
+    "reason": "verified source timezone is required"
+  },
+  "resource_probe": {
+    "scope": "5000-row real source raw-to-Parquet-to-DuckDB slice",
+    "rows_reconciled": 5000,
+    "columnar_seconds": 0.036839200009126216,
+    "output_bytes": 216876,
+    "rss_bytes": 83189760,
+    "free_disk_bytes": 137857945600,
+    "full_member_throughput": "NOT_VERIFIED"
+  },
+  "total_seconds": 0.07043889997294173,
+  "not_run": [
+    "UTC station-hour aggregation",
+    "origin features",
+    "seasonal baseline prediction",
+    "replay"
+  ]
+}

@@ -1,0 +1,181 @@
+{
+  "accepted_unique_months": 24,
+  "calendar_window_complete": "NOT_VERIFIED",
+  "closure_accounting": {
+    "authentic_identity_builds": 0,
+    "cleanup": false,
+    "closed_batch_grants_reopened": false,
+    "dependency_changes": false,
+    "downloads": 0,
+    "git_mutations": false,
+    "limits": "Receipt JSON <=8 MiB/file, <=32 MiB total; 30-second operation checks. No authentic processing budget consumed.",
+    "postgres_writes": 0,
+    "real_identity_rows_scanned": 0,
+    "real_parquet_rows_scanned": 0,
+    "source_csv_rows_parsed": 0,
+    "synthetic_fixture_logical_bytes": 168605
+  },
+  "closure_source_code": {
+    "src/v2/cli.py": {
+      "bytes": 8029,
+      "path": "C:\\Users\\BIT\\Documents\\Repo\\bike-share-project\\bike-share-demand-forecasting\\src\\v2\\cli.py",
+      "sha256": "2e10f3f2fa62b3fcd034b4cbeaf59988835a2a0c81160b0c421a8b44f242dbd6"
+    },
+    "src/v2/data/admission.py": {
+      "bytes": 6862,
+      "path": "C:\\Users\\BIT\\Documents\\Repo\\bike-share-project\\bike-share-demand-forecasting\\src\\v2\\data\\admission.py",
+      "sha256": "89198b6e856be6050d54885f729ca936c25a8d3b84cd986c68e98fd2cb695a2e"
+    },
+    "tests/v2/test_cli.py": {
+      "bytes": 9267,
+      "path": "C:\\Users\\BIT\\Documents\\Repo\\bike-share-project\\bike-share-demand-forecasting\\tests\\v2\\test_cli.py",
+      "sha256": "a53480cb3dff158a14d2226db89eed78afa41a6a7e753245ccc969eec9708a9e"
+    }
+  },
+  "cumulative_row_reservations": 100743000,
+  "current_collection_check": {
+    "accepted_unique_months": 24,
+    "command": "python -B -m src.v2.cli verify-ingest --manifest PINNED_MANIFEST --manifest-sha256 PIN --evidence PINNED_BATCH3_VALIDATION --evidence-sha256 PIN",
+    "command_reference": "docs/STAGE1_INGESTION.md",
+    "observed_command_exit_code": 0,
+    "payload_bytes_rehashed": 0,
+    "payload_descriptors_checked": 48,
+    "scope": "Previously observed successful real-collection CLI command; JSON proofs and payload metadata only, not a new payload integrity scan",
+    "source_csv_rows_parsed": 0,
+    "status": "PASS_REUSED_COLLECTION_RECEIPTS"
+  },
+  "data_scope": "SOURCE_SNAPSHOT_ONLY",
+  "final_manifest": {
+    "bytes": 2461,
+    "path": "C:\\Users\\BIT\\Documents\\Repo\\bike-share-project\\bike-share-demand-forecasting\\data\\v2\\stage1\\batch3_202609_recovery1\\accepted\\manifest.json",
+    "sha256": "44f2733bb7c788813631eebe5b4834bc1ac0c5c5a3151f0a2fdc2bac1bd054dc"
+  },
+  "fresh_tests": {
+    "command": ".venv-v2/Scripts/python.exe -B -m pytest tests/v2/test_cli.py tests/v2/test_archive.py tests/v2/test_dst.py -q -p no:cacheprovider --tb=short --basetemp=data/v2/stage1/closure_20261028/t3",
+    "failed": 0,
+    "passed": 42,
+    "seconds": 1.96
+  },
+  "historical_station_validity": "NOT_VERIFIED",
+  "intermediate_tests": [
+    {
+      "passed": 1,
+      "reason": "Absent temporary-parent directory; fixture setup only",
+      "setup_errors": 16
+    },
+    {
+      "failed": 0,
+      "passed": 17,
+      "seconds": 1.33
+    }
+  ],
+  "observed_epoch": 1793192601.8468335,
+  "outcomes": {
+    "CANONICAL": 92076567,
+    "CONFLICTING_RIDE_ID": 58,
+    "EXACT_DUPLICATE": 483,
+    "QUARANTINED": 8886
+  },
+  "production_eligible_counts": "NULL",
+  "provider_timezone_verified": false,
+  "report": {
+    "bytes": 9605,
+    "path": "C:\\Users\\BIT\\Documents\\Repo\\bike-share-project\\bike-share-demand-forecasting\\artifacts\\v2\\ingest\\stage1_closure_report.md",
+    "sha256": "d498769f353423ada270eb2f9307f9cc8a2a769510c5fa0dd85e2b30e8e34333"
+  },
+  "reused_batch_validation": {
+    "bytes": 63787,
+    "path": "C:\\Users\\BIT\\Documents\\Repo\\bike-share-project\\bike-share-demand-forecasting\\artifacts\\v2\\ingest\\batch3_validation.json",
+    "sha256": "b9bcba2359c7e5df5eb090f24dbc2a9d163e5513d5ce2b8d6569f3dfa0974182"
+  },
+  "reused_post_test_authentication": {
+    "authenticated_generations": 24,
+    "proof": {
+      "bytes": 2113,
+      "path": "C:\\Users\\BIT\\Documents\\Repo\\bike-share-project\\bike-share-demand-forecasting\\data\\v2\\stage1\\batch3_202511_202609\\final_authentication_v2.json",
+      "sha256": "f9c40f157966b702fef233854537743cd9ab4df02e1f1ecc4a43330258f75b1a"
+    },
+    "scope": "Fresh hash authentication of every accepted generation, identity and canonical object; retained exact reconciliation proofs are not rerun; genuine parsed-cache hit refuses row reservations",
+    "source_csv_rows_parsed": 0
+  },
+  "reused_regressions": {
+    "evidence": [
+      {
+        "command": [
+          ".venv-v2/Scripts/python.exe",
+          "-B",
+          "-m",
+          "pytest",
+          "tests/v2",
+          "data/v2/stage1/batch3_202511_202609/test_september_recovery.py",
+          "-q",
+          "-p",
+          "no:cacheprovider",
+          "--tb=short",
+          "--basetemp=data/v2/stage1/batch3_202511_202609/tests/f4"
+        ],
+        "passed": 336,
+        "resources": {
+          "charged_batch_elapsed_seconds": 155145.58894872665,
+          "minimum_available_ram_bytes": 7109029888,
+          "minimum_free_disk_bytes": 76382949376,
+          "peak_rss_bytes": 563060736,
+          "rss_includes_processing_children": true,
+          "runtime_seconds": 305.0633900000248,
+          "sampled_peak_batch_owned_bytes_all_locations": 14274520714,
+          "sampled_peak_external_raw_bytes": 0,
+          "sampled_peak_monthly_owned_bytes_all_locations": 868780929,
+          "sampled_peak_owned_bytes": 9062112011,
+          "sampled_peak_temporary_bytes": 554,
+          "sampled_peak_total_stage1_bytes": 46373759376
+        },
+        "returncode": 0,
+        "seconds": 297.9619655609131,
+        "stdout": "........................................................................ [ 21%]\n........................................................................ [ 42%]\n........................................................................ [ 64%]\n........................................................................ [ 85%]\n................................................                         [100%]\n336 passed in 297.00s (0:04:57)\n"
+      },
+      {
+        "command": [
+          ".venv/Scripts/python.exe",
+          "-B",
+          "-m",
+          "pytest",
+          "tests",
+          "--ignore=tests/v2",
+          "-q",
+          "-p",
+          "no:cacheprovider",
+          "--tb=short",
+          "--basetemp=data/v2/stage1/batch3_202511_202609/tests/fv1"
+        ],
+        "passed": 113,
+        "resources": {
+          "charged_batch_elapsed_seconds": 155248.50462293625,
+          "minimum_available_ram_bytes": 7294619648,
+          "minimum_free_disk_bytes": 76385202176,
+          "peak_rss_bytes": 241184768,
+          "rss_includes_processing_children": true,
+          "runtime_seconds": 34.093408400018234,
+          "sampled_peak_batch_owned_bytes_all_locations": 14275346341,
+          "sampled_peak_external_raw_bytes": 0,
+          "sampled_peak_monthly_owned_bytes_all_locations": 869606556,
+          "sampled_peak_owned_bytes": 9062937638,
+          "sampled_peak_temporary_bytes": 554,
+          "sampled_peak_total_stage1_bytes": 46374585003
+        },
+        "returncode": 0,
+        "seconds": 25.985999584197998,
+        "stdout": "........................................................................ [ 63%]\n.........................................                                [100%]\n113 passed in 23.00s\n"
+      }
+    ],
+    "reason": "Unchanged ingest/time/reader producer files; changed interface covered by focused tests",
+    "v1_passed": 113,
+    "v2_passed": 336
+  },
+  "source_occurrences": 92085994,
+  "stage0": "CONDITIONAL_PASS",
+  "stage1_scope": "CANONICAL_SOURCE_INGESTION",
+  "stage2_execution_authorized": false,
+  "stage2_started": false,
+  "status": "PASS",
+  "unchanged_frozen_producer_files": 42
+}

@@ -1,0 +1,438 @@
+{
+  "status": "PASS_RESEARCH_PILOT_ONLY",
+  "full_stage2_pass": false,
+  "stage2_status": "IN_PROGRESS",
+  "target": "SOURCE_SNAPSHOT_RECORDED_IDS_V1",
+  "source_scope": {
+    "correction_vintage_hash": "44f2733bb7c788813631eebe5b4834bc1ac0c5c5a3151f0a2fdc2bac1bd054dc",
+    "quality_version": "RESEARCH_ENDPOINT_QUALITY_V1",
+    "selected_sources": [
+      {
+        "objects": [
+          {
+            "bytes": 574769577,
+            "sha256": "303fd4b246120c94103b86348978ca4332937f758cb1869e45d1da3a9e1fa7d3"
+          }
+        ],
+        "source_month": "2026-04"
+      },
+      {
+        "objects": [
+          {
+            "bytes": 865859090,
+            "sha256": "12b8dada0ce208956a3c52b580b7b58674c7f6caf70ec902df1ab29f7c0ebd61"
+          }
+        ],
+        "source_month": "2026-05"
+      }
+    ],
+    "source_availability_basis": "RETROSPECTIVE_HISTORICAL_OBSERVATIONS",
+    "source_scope_hash": "6014a1b323a8308bff32e79f43ec13d119f6b8e4ed29b0a7c4bf4de25cce3788",
+    "target_definition_version": "SOURCE_SNAPSHOT_RECORDED_IDS_V1",
+    "windows": [
+      [
+        "2026-04-15T04:00:00+00:00",
+        "2026-04-15T06:00:00+00:00"
+      ],
+      [
+        "2026-05-01T03:00:00+00:00",
+        "2026-05-01T05:00:00+00:00"
+      ]
+    ]
+  },
+  "source_rows_decoded": 8555249,
+  "source_row_reservations": 8555249,
+  "scoped_occurrences": 98,
+  "endpoint_visits": 196,
+  "identity_probes": 2332,
+  "identity_selects": 47,
+  "identity_rows_returned": 98,
+  "rows": [
+    {
+      "bucket_end_utc": "2026-04-15T05:00:00+00:00",
+      "bucket_start_utc": "2026-04-15T04:00:00+00:00",
+      "calendar_window_complete": "NOT_VERIFIED",
+      "completed_trip_count": null,
+      "correction_vintage_hash": "44f2733bb7c788813631eebe5b4834bc1ac0c5c5a3151f0a2fdc2bac1bd054dc",
+      "diagnostic_known_count": 4,
+      "direction": "arrivals",
+      "historical_station_validity": "NOT_VERIFIED",
+      "provider_timezone_verified": false,
+      "quality_reasons": [],
+      "research_eligible": true,
+      "snapshot_recorded_endpoint_count": 4,
+      "source_completeness": "SOURCE_SNAPSHOT_COMPLETE",
+      "source_scope_hash": "6014a1b323a8308bff32e79f43ec13d119f6b8e4ed29b0a7c4bf4de25cce3788",
+      "source_station_id": "5276.04",
+      "station_service_state": "STATION_SERVICE_UNKNOWN",
+      "target_definition_version": "SOURCE_SNAPSHOT_RECORDED_IDS_V1"
+    },
+    {
+      "bucket_end_utc": "2026-04-15T06:00:00+00:00",
+      "bucket_start_utc": "2026-04-15T05:00:00+00:00",
+      "calendar_window_complete": "NOT_VERIFIED",
+      "completed_trip_count": null,
+      "correction_vintage_hash": "44f2733bb7c788813631eebe5b4834bc1ac0c5c5a3151f0a2fdc2bac1bd054dc",
+      "diagnostic_known_count": 0,
+      "direction": "arrivals",
+      "historical_station_validity": "NOT_VERIFIED",
+      "provider_timezone_verified": false,
+      "quality_reasons": [],
+      "research_eligible": true,
+      "snapshot_recorded_endpoint_count": 0,
+      "source_completeness": "SOURCE_SNAPSHOT_COMPLETE",
+      "source_scope_hash": "6014a1b323a8308bff32e79f43ec13d119f6b8e4ed29b0a7c4bf4de25cce3788",
+      "source_station_id": "5276.04",
+      "station_service_state": "STATION_SERVICE_UNKNOWN",
+      "target_definition_version": "SOURCE_SNAPSHOT_RECORDED_IDS_V1"
+    },
+    {
+      "bucket_end_utc": "2026-05-01T04:00:00+00:00",
+      "bucket_start_utc": "2026-05-01T03:00:00+00:00",
+      "calendar_window_complete": "NOT_VERIFIED",
+      "completed_trip_count": null,
+      "correction_vintage_hash": "44f2733bb7c788813631eebe5b4834bc1ac0c5c5a3151f0a2fdc2bac1bd054dc",
+      "diagnostic_known_count": 3,
+      "direction": "arrivals",
+      "historical_station_validity": "NOT_VERIFIED",
+      "provider_timezone_verified": false,
+      "quality_reasons": [],
+      "research_eligible": true,
+      "snapshot_recorded_endpoint_count": 3,
+      "source_completeness": "SOURCE_SNAPSHOT_COMPLETE",
+      "source_scope_hash": "6014a1b323a8308bff32e79f43ec13d119f6b8e4ed29b0a7c4bf4de25cce3788",
+      "source_station_id": "5276.04",
+      "station_service_state": "STATION_SERVICE_UNKNOWN",
+      "target_definition_version": "SOURCE_SNAPSHOT_RECORDED_IDS_V1"
+    },
+    {
+      "bucket_end_utc": "2026-05-01T05:00:00+00:00",
+      "bucket_start_utc": "2026-05-01T04:00:00+00:00",
+      "calendar_window_complete": "NOT_VERIFIED",
+      "completed_trip_count": null,
+      "correction_vintage_hash": "44f2733bb7c788813631eebe5b4834bc1ac0c5c5a3151f0a2fdc2bac1bd054dc",
+      "diagnostic_known_count": 1,
+      "direction": "arrivals",
+      "historical_station_validity": "NOT_VERIFIED",
+      "provider_timezone_verified": false,
+      "quality_reasons": [],
+      "research_eligible": true,
+      "snapshot_recorded_endpoint_count": 1,
+      "source_completeness": "SOURCE_SNAPSHOT_COMPLETE",
+      "source_scope_hash": "6014a1b323a8308bff32e79f43ec13d119f6b8e4ed29b0a7c4bf4de25cce3788",
+      "source_station_id": "5276.04",
+      "station_service_state": "STATION_SERVICE_UNKNOWN",
+      "target_definition_version": "SOURCE_SNAPSHOT_RECORDED_IDS_V1"
+    },
+    {
+      "bucket_end_utc": "2026-04-15T05:00:00+00:00",
+      "bucket_start_utc": "2026-04-15T04:00:00+00:00",
+      "calendar_window_complete": "NOT_VERIFIED",
+      "completed_trip_count": null,
+      "correction_vintage_hash": "44f2733bb7c788813631eebe5b4834bc1ac0c5c5a3151f0a2fdc2bac1bd054dc",
+      "diagnostic_known_count": 4,
+      "direction": "departures",
+      "historical_station_validity": "NOT_VERIFIED",
+      "provider_timezone_verified": false,
+      "quality_reasons": [],
+      "research_eligible": true,
+      "snapshot_recorded_endpoint_count": 4,
+      "source_completeness": "SOURCE_SNAPSHOT_COMPLETE",
+      "source_scope_hash": "6014a1b323a8308bff32e79f43ec13d119f6b8e4ed29b0a7c4bf4de25cce3788",
+      "source_station_id": "5276.04",
+      "station_service_state": "STATION_SERVICE_UNKNOWN",
+      "target_definition_version": "SOURCE_SNAPSHOT_RECORDED_IDS_V1"
+    },
+    {
+      "bucket_end_utc": "2026-04-15T06:00:00+00:00",
+      "bucket_start_utc": "2026-04-15T05:00:00+00:00",
+      "calendar_window_complete": "NOT_VERIFIED",
+      "completed_trip_count": null,
+      "correction_vintage_hash": "44f2733bb7c788813631eebe5b4834bc1ac0c5c5a3151f0a2fdc2bac1bd054dc",
+      "diagnostic_known_count": 0,
+      "direction": "departures",
+      "historical_station_validity": "NOT_VERIFIED",
+      "provider_timezone_verified": false,
+      "quality_reasons": [],
+      "research_eligible": true,
+      "snapshot_recorded_endpoint_count": 0,
+      "source_completeness": "SOURCE_SNAPSHOT_COMPLETE",
+      "source_scope_hash": "6014a1b323a8308bff32e79f43ec13d119f6b8e4ed29b0a7c4bf4de25cce3788",
+      "source_station_id": "5276.04",
+      "station_service_state": "STATION_SERVICE_UNKNOWN",
+      "target_definition_version": "SOURCE_SNAPSHOT_RECORDED_IDS_V1"
+    },
+    {
+      "bucket_end_utc": "2026-05-01T04:00:00+00:00",
+      "bucket_start_utc": "2026-05-01T03:00:00+00:00",
+      "calendar_window_complete": "NOT_VERIFIED",
+      "completed_trip_count": null,
+      "correction_vintage_hash": "44f2733bb7c788813631eebe5b4834bc1ac0c5c5a3151f0a2fdc2bac1bd054dc",
+      "diagnostic_known_count": 3,
+      "direction": "departures",
+      "historical_station_validity": "NOT_VERIFIED",
+      "provider_timezone_verified": false,
+      "quality_reasons": [],
+      "research_eligible": true,
+      "snapshot_recorded_endpoint_count": 3,
+      "source_completeness": "SOURCE_SNAPSHOT_COMPLETE",
+      "source_scope_hash": "6014a1b323a8308bff32e79f43ec13d119f6b8e4ed29b0a7c4bf4de25cce3788",
+      "source_station_id": "5276.04",
+      "station_service_state": "STATION_SERVICE_UNKNOWN",
+      "target_definition_version": "SOURCE_SNAPSHOT_RECORDED_IDS_V1"
+    },
+    {
+      "bucket_end_utc": "2026-05-01T05:00:00+00:00",
+      "bucket_start_utc": "2026-05-01T04:00:00+00:00",
+      "calendar_window_complete": "NOT_VERIFIED",
+      "completed_trip_count": null,
+      "correction_vintage_hash": "44f2733bb7c788813631eebe5b4834bc1ac0c5c5a3151f0a2fdc2bac1bd054dc",
+      "diagnostic_known_count": 1,
+      "direction": "departures",
+      "historical_station_validity": "NOT_VERIFIED",
+      "provider_timezone_verified": false,
+      "quality_reasons": [],
+      "research_eligible": true,
+      "snapshot_recorded_endpoint_count": 1,
+      "source_completeness": "SOURCE_SNAPSHOT_COMPLETE",
+      "source_scope_hash": "6014a1b323a8308bff32e79f43ec13d119f6b8e4ed29b0a7c4bf4de25cce3788",
+      "source_station_id": "5276.04",
+      "station_service_state": "STATION_SERVICE_UNKNOWN",
+      "target_definition_version": "SOURCE_SNAPSHOT_RECORDED_IDS_V1"
+    }
+  ],
+  "quality_counts": [
+    {
+      "count": 8,
+      "direction": "arrivals",
+      "outcome": "COUNTED"
+    },
+    {
+      "count": 8,
+      "direction": "arrivals",
+      "outcome": "EXACT_DUPLICATE"
+    },
+    {
+      "count": 66,
+      "direction": "arrivals",
+      "outcome": "MISSING_STATION_ID"
+    },
+    {
+      "count": 16,
+      "direction": "arrivals",
+      "outcome": "OUTSIDE_PILOT_TARGET"
+    },
+    {
+      "count": 8,
+      "direction": "departures",
+      "outcome": "COUNTED"
+    },
+    {
+      "count": 8,
+      "direction": "departures",
+      "outcome": "EXACT_DUPLICATE"
+    },
+    {
+      "count": 9,
+      "direction": "departures",
+      "outcome": "MISSING_STATION_ID"
+    },
+    {
+      "count": 73,
+      "direction": "departures",
+      "outcome": "OUTSIDE_PILOT_TARGET"
+    }
+  ],
+  "quality_denominator_note": "98 conservatively scoped physical occurrences per direction; not full-month missingness rates",
+  "manifest_sha256": "3a5735848e0e2a4554a31e59862129db807383f70fc010eca31874b2b64b19db",
+  "verification_receipt_sha256": "667127e65c108a2640d055d099b16b48e4ae22eabf0858862452f3d2f4360ccd",
+  "complete_scan_descriptor_sha256": "bf9e228fa23b429ae16b6126c24e55de2178f849031ad2b123b0b522239b8d70",
+  "measurements": {
+    "grant_elapsed_seconds": 6362.462333679199,
+    "io_limitations": "OS process read-transfer counters, not device traffic or SQLite page-cache misses; worker launches no children",
+    "minimum_available_ram_bytes": 5010509824,
+    "minimum_free_disk_bytes": 74909544448,
+    "peak_additional_disk_bytes": 1353174,
+    "peak_rss_bytes": 478908416,
+    "phase_seconds": {
+      "cache_verification": 1.301815600018017,
+      "input_authentication": 2320.912636400026,
+      "preconditions_passed": 1.3513647000072524,
+      "preflight": 1.0906956999679096,
+      "publication": 1.9115383999887854,
+      "scoped_reconciliation": 1.150078000035137,
+      "selected_source_scan": 1558.1241790999775
+    },
+    "process_read_calls": 37393,
+    "process_read_transfer_bytes": 28221881574,
+    "rss_includes_processing_children": true,
+    "runtime_seconds": 3885.845228399965
+  },
+  "final_accounting": {
+    "grant_elapsed_seconds": 6748.235961198807,
+    "hash_reserved_bytes": 27822399055,
+    "hash_completed_bytes": 26748657231,
+    "synthetic_seconds": 89,
+    "failures": [],
+    "post_acceptance_read": {
+      "additional_hash_reservations": 238287,
+      "original_counts_null": 8,
+      "public_candidate_override": false,
+      "rows": 8,
+      "seconds": 1.2486208999762312,
+      "source_row_reservation_increase": 0,
+      "source_worker_confirmed_stopped": true,
+      "status": "PASS"
+    },
+    "grant_elapsed_at_post_acceptance_read": 6445.947781801224
+  },
+  "zero_source_reparse_cache": true,
+  "original_target_verified": false,
+  "training_cohort_frozen": false,
+  "provider_timezone_verified": false,
+  "retrospective_availability": true,
+  "downloads": 0,
+  "csv_reparses": 0,
+  "pilot_command": ".venv-v2/Scripts/python.exe -B -m scripts.stage2_research_pilot data/v2/stage2/research_pilot_20261028_v1",
+  "worker_exit_code": 0,
+  "synthetic_preconditions": {
+    "status": "PASS",
+    "research_target": "SOURCE_SNAPSHOT_RECORDED_IDS_V1",
+    "unique_synthetic_cases": 32,
+    "test_evidence": [
+      "synthetic_gate.xml",
+      "synthetic_fix.xml",
+      "budget.json/test_events"
+    ],
+    "test_summary": "Initial 30 pass / 1 Windows long-path failure; affected 19 pass after correction, plus acceptance-binding regression pass. 32 unique cases resolved.",
+    "fresh_review": {
+      "critical": 0,
+      "important_found": 2,
+      "important_fixed": 2,
+      "recheck": "No remaining blocking findings"
+    },
+    "code_hashes": {
+      "src/v2/data/collections.py": "1f654b63929d1c36a9bf331c92aef35bb43b8627cafc2c1b91489a44b8a3499f",
+      "src/v2/data/research.py": "0257e8aba21a5da67cfc83829397e267e9b6893b35d098c9aca6f6a753a509d8",
+      "src/v2/data/station_hour_artifacts.py": "2890b2d2f131574e180d0cc21e3b0df2cdd6be95df49dba6cdc8aef76994442f",
+      "scripts/stage2_research_pilot.py": "e0f4a6601366757f2c79a684bb88ee2912f334e42c9dbc84e6ea068ef90e457e",
+      "src/v2/data/reconcile.py": "816fbb359d2f94bab2710731ea74ed0d351684a97b00abd495e5297e0dd0f7fc",
+      "src/v2/data/station_hour.py": "7d905b7ea09d4fa45ca09b3914666829736852fbec6a8e86ed09db25bca2faf2",
+      "src/v2/data/station_history.py": "40caa408189077f720b7097fc74ab26469a2fd69e318dbc794cf4ce62f58a3c2",
+      "scripts/stage0_snapshot.py": "6be5b2adf0e8a1aa363952d488407b1667ab7b0c444a6ebeb539884b2c469130",
+      "scripts/stage0_audit.py": "99cf585f9a926c081e0410d64ec1477f563da52f44dee086c47c051789073f74",
+      "src/v2/data/verification.py": "972b03c1b7e76f066228d0a1c675d8411b6cb14814c6efe2b3d5f6f99e678e18",
+      "src/v2/data/ingest.py": "cc5e689c56251694b396190415473b76ea35b7b47f251b7b4ad43b3143414d0a",
+      "src/v2/contracts/trip.py": "88cd41450b3075028ba6085c1e1eb6e691e71ced911222d269c900ed1dd5307d"
+    },
+    "contract_hashes": {
+      "docs/adr/0011-snapshot-scoped-recorded-id-research-target.md": "32a381e38bb0a54a8b5e71bb612dfb8b7aa9923c65db020d34bdbbe6612544b3",
+      "docs/BIKE_V2_MASTER_IMPLEMENTATION_PLAN.md": "0955e51f8ec75b176bc3aa8a5789f593b2332a1359fb4287e323a1fc7413f09f",
+      "docs/PHASE2_CONTRACT_AMENDMENTS.md": "5edb14e075b3befecf10d73941509d2affcdb3189a1f04bdab0685cad08d1f33",
+      "AGENTS.md": "d8fa1940cb38ab940026221387fd1bee089f938a5e4bfb6daeeecfc818ef41c4"
+    },
+    "training_real_cohort_frozen": false,
+    "training_proof": "Future event, late source correction and final-vintage conflict flag mutations leave training-only frozen selection unchanged",
+    "synthetic_seconds_charged": 89
+  },
+  "test_commands": [
+    [
+      "-m",
+      "pytest",
+      "tests/v2/test_research_scope.py",
+      "tests/v2/test_research_reader.py",
+      "tests/v2/test_research_pilot_controls.py",
+      "tests/v2/test_station_hour_artifacts.py",
+      "tests/v2/test_dst.py",
+      "tests/v2/test_collections.py::test_generations_pin_late_conflicts_and_out_of_order_months",
+      "tests/v2/test_collections.py::test_independent_endpoints_and_timestamp_quarantine",
+      "-q",
+      "-p",
+      "no:cacheprovider",
+      "--tb=short",
+      "--basetemp",
+      "C:\\Users\\BIT\\Documents\\Repo\\bike-share-project\\bike-share-demand-forecasting\\data\\v2\\stage2\\research_pilot_20261028_v1\\synthetic_gate_run1",
+      "--junitxml",
+      "C:\\Users\\BIT\\Documents\\Repo\\bike-share-project\\bike-share-demand-forecasting\\data\\v2\\stage2\\research_pilot_20261028_v1\\synthetic_gate.xml"
+    ],
+    [
+      "-m",
+      "pytest",
+      "tests/v2/test_station_hour_artifacts.py",
+      "tests/v2/test_research_scope.py",
+      "tests/v2/test_research_pilot_controls.py",
+      "-q",
+      "-p",
+      "no:cacheprovider",
+      "--tb=short",
+      "--basetemp",
+      "C:\\Users\\BIT\\Documents\\Repo\\bike-share-project\\bike-share-demand-forecasting\\data\\v2\\stage2\\research_pilot_20261028_v1\\synthetic_fix_run1",
+      "--junitxml",
+      "C:\\Users\\BIT\\Documents\\Repo\\bike-share-project\\bike-share-demand-forecasting\\data\\v2\\stage2\\research_pilot_20261028_v1\\synthetic_fix.xml"
+    ],
+    [
+      "-m",
+      "pytest",
+      "tests/v2/test_research_pilot_controls.py::test_public_reads_require_pilot_acceptance_not_only_manifest",
+      "-q",
+      "-p",
+      "no:cacheprovider",
+      "--tb=short",
+      "--basetemp",
+      "C:\\Users\\BIT\\Documents\\Repo\\bike-share-project\\bike-share-demand-forecasting\\data\\v2\\stage2\\research_pilot_20261028_v1\\acceptance_binding_test"
+    ]
+  ],
+  "implementation_files": [
+    "src/v2/data/research.py",
+    "src/v2/data/collections.py",
+    "src/v2/data/station_hour_artifacts.py",
+    "scripts/stage2_research_pilot.py",
+    "tests/v2/test_research_scope.py",
+    "tests/v2/test_research_reader.py",
+    "tests/v2/test_research_pilot_controls.py"
+  ],
+  "documentation_files": [
+    "AGENTS.md",
+    "docs/BIKE_V2_MASTER_IMPLEMENTATION_PLAN.md",
+    "docs/PHASE2_CONTRACT_AMENDMENTS.md",
+    "docs/adr/0007-known-id-recorded-endpoints.md",
+    "docs/adr/0011-snapshot-scoped-recorded-id-research-target.md",
+    "docs/STAGE2_FOUNDATION.md",
+    "docs/PROJECT_STATUS.md",
+    "docs/HANDOFF.md",
+    "docs/VERIFICATION_LOG.md"
+  ],
+  "evidence_files": [
+    "artifacts/v2/stage2/next_pilot_proposal.md",
+    "artifacts/v2/stage2/historical_evidence_review.md",
+    "artifacts/v2/stage2/lookup_and_evidence_routes_review.md",
+    "artifacts/v2/stage2/stage2_verdict.json",
+    "artifacts/v2/stage2/research_pilot_report.md",
+    "artifacts/v2/stage2/research_pilot_validation.json"
+  ],
+  "private_evidence": "data/v2/stage2/research_pilot_20261028_v1",
+  "private_storage_git_ignored": true,
+  "no_expansion_executed": true,
+  "no_git_mutations": true,
+  "handoff_storage": {
+    "retained_private_bytes": 1369841,
+    "current_public_file_bytes": 778688,
+    "note": "Private tree retained bytes and conservative whole-file public footprint at handoff, not an unsampled peak guarantee"
+  },
+  "git_preservation": {
+    "branch": "stage/0-admission",
+    "head": "f8b86c7141642e7b3f51451bd76b1e5b291ab07b",
+    "dirty_entries": 93,
+    "tracked_v1_source_tests_readme_diff": "none",
+    "existing_stage1_root_and_closure_hashes": "unchanged",
+    "git_mutations": 0
+  },
+  "handoff_checks": {
+    "unique_synthetic_cases_resolved": 32,
+    "all_code_contract_pins_unchanged": true,
+    "all_declared_paths_present": true,
+    "current_verdict": "IN_PROGRESS",
+    "worker_status": "PASS_RESEARCH_PILOT_ONLY",
+    "private_storage_ignored": true
+  }
+}

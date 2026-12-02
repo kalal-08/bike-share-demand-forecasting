@@ -1,0 +1,58 @@
+{
+  "status": "BATCH2_RUNNING",
+  "scope": "FEBRUARY_SOURCE_ONLY",
+  "source_month": "2026-02",
+  "scenario": {
+    "capacities": {
+      "5788.13": 20,
+      "6140.05": 20,
+      "6233.04": 20
+    },
+    "end": "2026-02-16T05:00:00+00:00",
+    "initial_stock": {
+      "5788.13": 10,
+      "6140.05": 10,
+      "6233.04": 10
+    },
+    "inventory_basis": "SYNTHETIC",
+    "node_basis": "RECORDED_SOURCE_IDS_NOT_VERIFIED_PHYSICAL_STATIONS",
+    "origin": "2026-02-15T05:00:00+00:00",
+    "policy": "DIVERSION_RECORDED_ID_REPLAY_V1",
+    "scenario_id": "february_no_move_v1",
+    "seed": 42,
+    "tie_order": "RETURNS_FIRST"
+  },
+  "activated_epoch": 1793953532.495907,
+  "max_seconds": 3600,
+  "limits": {
+    "authentication_bytes": 17179869184,
+    "derived_rows": 8000000,
+    "extraction_attempts": 1,
+    "identity_keys": 20000,
+    "identity_probes": 500000,
+    "identity_selects": 2000,
+    "outcome_rows": 100000,
+    "source_bytes": 268435456,
+    "source_rows": 1300000
+  },
+  "physical_limits": {
+    "aggregate_rss": 2147483648,
+    "cumulative_stage5_disk": 3221225472,
+    "during_available_ram": 536870912,
+    "free_disk_reserve": 10737418240,
+    "native_memory": 536870912,
+    "prelaunch_available_ram": 1073741824,
+    "spill": 1073741824
+  },
+  "worker": {
+    "created": 1793953531.839445,
+    "pid": 12668,
+    "status": "RUNNING"
+  },
+  "preflight": "PASSED",
+  "foundation_tests_reused": 37,
+  "owner_trace_review": "ACCEPTED",
+  "focused_adapter_tests": 13,
+  "batch3": "NOT_STARTED",
+  "stage6": "NOT_STARTED"
+}

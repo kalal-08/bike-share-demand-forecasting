@@ -1,0 +1,1752 @@
+{
+  "cases": [
+    {
+      "accepted_departures": 1102,
+      "case": "20260715_stock6_budget5",
+      "deltas": {
+        "HEURISTIC": {
+          "accepted_departures": 0,
+          "full_dock_returns": 0,
+          "rejected_departures": 0,
+          "successful_returns": 0
+        },
+        "NO_MOVE": {
+          "accepted_departures": 0,
+          "full_dock_returns": 0,
+          "rejected_departures": 0,
+          "successful_returns": 0
+        }
+      },
+      "external_returns_rejected": 104,
+      "full_dock_return_rate": 0.08688387635756056,
+      "full_dock_returns": 104,
+      "internal_diversions": 0,
+      "moves": 0,
+      "native_status": "OPTIMAL",
+      "offered_events": 2400,
+      "outstanding_internal_trips": 0,
+      "policy": "HEURISTIC",
+      "queue_status": "NOT_APPLICABLE",
+      "rejected_departures": 100,
+      "rental_rejection_rate": 0.08319467554076539,
+      "successful_returns": 1093,
+      "suppressed_returns": 1
+    },
+    {
+      "accepted_departures": 1102,
+      "case": "20260715_stock6_budget5",
+      "deltas": {
+        "HEURISTIC": {
+          "accepted_departures": 0,
+          "full_dock_returns": 0,
+          "rejected_departures": 0,
+          "successful_returns": 0
+        },
+        "NO_MOVE": {
+          "accepted_departures": 0,
+          "full_dock_returns": 0,
+          "rejected_departures": 0,
+          "successful_returns": 0
+        }
+      },
+      "external_returns_rejected": 104,
+      "full_dock_return_rate": 0.08688387635756056,
+      "full_dock_returns": 104,
+      "internal_diversions": 0,
+      "moves": 0,
+      "native_status": "OPTIMAL",
+      "offered_events": 2400,
+      "outstanding_internal_trips": 0,
+      "policy": "NO_MOVE",
+      "queue_status": "NOT_APPLICABLE",
+      "rejected_departures": 100,
+      "rental_rejection_rate": 0.08319467554076539,
+      "successful_returns": 1093,
+      "suppressed_returns": 1
+    },
+    {
+      "accepted_departures": 1099,
+      "case": "20260715_stock6_budget5",
+      "deltas": {
+        "HEURISTIC": {
+          "accepted_departures": -3,
+          "full_dock_returns": -2,
+          "rejected_departures": 3,
+          "successful_returns": 2
+        },
+        "NO_MOVE": {
+          "accepted_departures": -3,
+          "full_dock_returns": -2,
+          "rejected_departures": 3,
+          "successful_returns": 2
+        }
+      },
+      "external_returns_rejected": 102,
+      "full_dock_return_rate": 0.08521303258145363,
+      "full_dock_returns": 102,
+      "internal_diversions": 0,
+      "moves": 5,
+      "native_status": "OPTIMAL",
+      "offered_events": 2400,
+      "outstanding_internal_trips": 0,
+      "policy": "OPTIMIZED",
+      "queue_status": "NOT_APPLICABLE",
+      "rejected_departures": 103,
+      "rental_rejection_rate": 0.08569051580698835,
+      "successful_returns": 1095,
+      "suppressed_returns": 1
+    },
+    {
+      "accepted_departures": 1102,
+      "case": "20260715_stock6_budget10",
+      "deltas": {
+        "HEURISTIC": {
+          "accepted_departures": 0,
+          "full_dock_returns": 0,
+          "rejected_departures": 0,
+          "successful_returns": 0
+        },
+        "NO_MOVE": {
+          "accepted_departures": 0,
+          "full_dock_returns": 0,
+          "rejected_departures": 0,
+          "successful_returns": 0
+        }
+      },
+      "external_returns_rejected": 104,
+      "full_dock_return_rate": 0.08688387635756056,
+      "full_dock_returns": 104,
+      "internal_diversions": 0,
+      "moves": 0,
+      "native_status": "OPTIMAL",
+      "offered_events": 2400,
+      "outstanding_internal_trips": 0,
+      "policy": "HEURISTIC",
+      "queue_status": "NOT_APPLICABLE",
+      "rejected_departures": 100,
+      "rental_rejection_rate": 0.08319467554076539,
+      "successful_returns": 1093,
+      "suppressed_returns": 1
+    },
+    {
+      "accepted_departures": 1102,
+      "case": "20260715_stock6_budget10",
+      "deltas": {
+        "HEURISTIC": {
+          "accepted_departures": 0,
+          "full_dock_returns": 0,
+          "rejected_departures": 0,
+          "successful_returns": 0
+        },
+        "NO_MOVE": {
+          "accepted_departures": 0,
+          "full_dock_returns": 0,
+          "rejected_departures": 0,
+          "successful_returns": 0
+        }
+      },
+      "external_returns_rejected": 104,
+      "full_dock_return_rate": 0.08688387635756056,
+      "full_dock_returns": 104,
+      "internal_diversions": 0,
+      "moves": 0,
+      "native_status": "OPTIMAL",
+      "offered_events": 2400,
+      "outstanding_internal_trips": 0,
+      "policy": "NO_MOVE",
+      "queue_status": "NOT_APPLICABLE",
+      "rejected_departures": 100,
+      "rental_rejection_rate": 0.08319467554076539,
+      "successful_returns": 1093,
+      "suppressed_returns": 1
+    },
+    {
+      "accepted_departures": 1099,
+      "case": "20260715_stock6_budget10",
+      "deltas": {
+        "HEURISTIC": {
+          "accepted_departures": -3,
+          "full_dock_returns": -7,
+          "rejected_departures": 3,
+          "successful_returns": 7
+        },
+        "NO_MOVE": {
+          "accepted_departures": -3,
+          "full_dock_returns": -7,
+          "rejected_departures": 3,
+          "successful_returns": 7
+        }
+      },
+      "external_returns_rejected": 97,
+      "full_dock_return_rate": 0.0810359231411863,
+      "full_dock_returns": 97,
+      "internal_diversions": 0,
+      "moves": 10,
+      "native_status": "OPTIMAL",
+      "offered_events": 2400,
+      "outstanding_internal_trips": 0,
+      "policy": "OPTIMIZED",
+      "queue_status": "NOT_APPLICABLE",
+      "rejected_departures": 103,
+      "rental_rejection_rate": 0.08569051580698835,
+      "successful_returns": 1100,
+      "suppressed_returns": 1
+    },
+    {
+      "accepted_departures": 1102,
+      "case": "july15_k20_stock10_budget5",
+      "deltas": {
+        "HEURISTIC": {
+          "accepted_departures": 0,
+          "full_dock_returns": 0,
+          "rejected_departures": 0,
+          "successful_returns": 0
+        },
+        "NO_MOVE": {
+          "accepted_departures": 0,
+          "full_dock_returns": 0,
+          "rejected_departures": 0,
+          "successful_returns": 0
+        }
+      },
+      "external_returns_rejected": 111,
+      "full_dock_return_rate": 0.0935672514619883,
+      "full_dock_returns": 112,
+      "internal_diversions": 1,
+      "moves": 0,
+      "native_status": "OPTIMAL",
+      "offered_events": 2400,
+      "outstanding_internal_trips": 0,
+      "policy": "HEURISTIC",
+      "queue_status": "NOT_APPLICABLE",
+      "rejected_departures": 100,
+      "rental_rejection_rate": 0.08319467554076539,
+      "successful_returns": 1085,
+      "suppressed_returns": 1
+    },
+    {
+      "accepted_departures": 1102,
+      "case": "july15_k20_stock10_budget5",
+      "deltas": {
+        "HEURISTIC": {
+          "accepted_departures": 0,
+          "full_dock_returns": 0,
+          "rejected_departures": 0,
+          "successful_returns": 0
+        },
+        "NO_MOVE": {
+          "accepted_departures": 0,
+          "full_dock_returns": 0,
+          "rejected_departures": 0,
+          "successful_returns": 0
+        }
+      },
+      "external_returns_rejected": 111,
+      "full_dock_return_rate": 0.0935672514619883,
+      "full_dock_returns": 112,
+      "internal_diversions": 1,
+      "moves": 0,
+      "native_status": "OPTIMAL",
+      "offered_events": 2400,
+      "outstanding_internal_trips": 0,
+      "policy": "NO_MOVE",
+      "queue_status": "NOT_APPLICABLE",
+      "rejected_departures": 100,
+      "rental_rejection_rate": 0.08319467554076539,
+      "successful_returns": 1085,
+      "suppressed_returns": 1
+    },
+    {
+      "accepted_departures": 1102,
+      "case": "july15_k20_stock10_budget5",
+      "deltas": {
+        "HEURISTIC": {
+          "accepted_departures": 0,
+          "full_dock_returns": -5,
+          "rejected_departures": 0,
+          "successful_returns": 5
+        },
+        "NO_MOVE": {
+          "accepted_departures": 0,
+          "full_dock_returns": -5,
+          "rejected_departures": 0,
+          "successful_returns": 5
+        }
+      },
+      "external_returns_rejected": 107,
+      "full_dock_return_rate": 0.08939014202172096,
+      "full_dock_returns": 107,
+      "internal_diversions": 0,
+      "moves": 5,
+      "native_status": "OPTIMAL",
+      "offered_events": 2400,
+      "outstanding_internal_trips": 0,
+      "policy": "OPTIMIZED",
+      "queue_status": "NOT_APPLICABLE",
+      "rejected_departures": 100,
+      "rental_rejection_rate": 0.08319467554076539,
+      "successful_returns": 1090,
+      "suppressed_returns": 1
+    },
+    {
+      "accepted_departures": 1102,
+      "case": "20260715_stock10_budget10",
+      "deltas": {
+        "HEURISTIC": {
+          "accepted_departures": 0,
+          "full_dock_returns": 0,
+          "rejected_departures": 0,
+          "successful_returns": 0
+        },
+        "NO_MOVE": {
+          "accepted_departures": 0,
+          "full_dock_returns": 0,
+          "rejected_departures": 0,
+          "successful_returns": 0
+        }
+      },
+      "external_returns_rejected": 111,
+      "full_dock_return_rate": 0.0935672514619883,
+      "full_dock_returns": 112,
+      "internal_diversions": 1,
+      "moves": 0,
+      "native_status": "OPTIMAL",
+      "offered_events": 2400,
+      "outstanding_internal_trips": 0,
+      "policy": "HEURISTIC",
+      "queue_status": "NOT_APPLICABLE",
+      "rejected_departures": 100,
+      "rental_rejection_rate": 0.08319467554076539,
+      "successful_returns": 1085,
+      "suppressed_returns": 1
+    },
+    {
+      "accepted_departures": 1102,
+      "case": "20260715_stock10_budget10",
+      "deltas": {
+        "HEURISTIC": {
+          "accepted_departures": 0,
+          "full_dock_returns": 0,
+          "rejected_departures": 0,
+          "successful_returns": 0
+        },
+        "NO_MOVE": {
+          "accepted_departures": 0,
+          "full_dock_returns": 0,
+          "rejected_departures": 0,
+          "successful_returns": 0
+        }
+      },
+      "external_returns_rejected": 111,
+      "full_dock_return_rate": 0.0935672514619883,
+      "full_dock_returns": 112,
+      "internal_diversions": 1,
+      "moves": 0,
+      "native_status": "OPTIMAL",
+      "offered_events": 2400,
+      "outstanding_internal_trips": 0,
+      "policy": "NO_MOVE",
+      "queue_status": "NOT_APPLICABLE",
+      "rejected_departures": 100,
+      "rental_rejection_rate": 0.08319467554076539,
+      "successful_returns": 1085,
+      "suppressed_returns": 1
+    },
+    {
+      "accepted_departures": 1099,
+      "case": "20260715_stock10_budget10",
+      "deltas": {
+        "HEURISTIC": {
+          "accepted_departures": -3,
+          "full_dock_returns": -7,
+          "rejected_departures": 3,
+          "successful_returns": 7
+        },
+        "NO_MOVE": {
+          "accepted_departures": -3,
+          "full_dock_returns": -7,
+          "rejected_departures": 3,
+          "successful_returns": 7
+        }
+      },
+      "external_returns_rejected": 105,
+      "full_dock_return_rate": 0.08771929824561403,
+      "full_dock_returns": 105,
+      "internal_diversions": 0,
+      "moves": 10,
+      "native_status": "OPTIMAL",
+      "offered_events": 2400,
+      "outstanding_internal_trips": 0,
+      "policy": "OPTIMIZED",
+      "queue_status": "NOT_APPLICABLE",
+      "rejected_departures": 103,
+      "rental_rejection_rate": 0.08569051580698835,
+      "successful_returns": 1092,
+      "suppressed_returns": 1
+    },
+    {
+      "accepted_departures": 1102,
+      "case": "20260715_stock14_budget5",
+      "deltas": {
+        "HEURISTIC": {
+          "accepted_departures": 0,
+          "full_dock_returns": 0,
+          "rejected_departures": 0,
+          "successful_returns": 0
+        },
+        "NO_MOVE": {
+          "accepted_departures": 0,
+          "full_dock_returns": 0,
+          "rejected_departures": 0,
+          "successful_returns": 0
+        }
+      },
+      "external_returns_rejected": 119,
+      "full_dock_return_rate": 0.10025062656641603,
+      "full_dock_returns": 120,
+      "internal_diversions": 1,
+      "moves": 0,
+      "native_status": "OPTIMAL",
+      "offered_events": 2400,
+      "outstanding_internal_trips": 0,
+      "policy": "HEURISTIC",
+      "queue_status": "NOT_APPLICABLE",
+      "rejected_departures": 100,
+      "rental_rejection_rate": 0.08319467554076539,
+      "successful_returns": 1077,
+      "suppressed_returns": 1
+    },
+    {
+      "accepted_departures": 1102,
+      "case": "20260715_stock14_budget5",
+      "deltas": {
+        "HEURISTIC": {
+          "accepted_departures": 0,
+          "full_dock_returns": 0,
+          "rejected_departures": 0,
+          "successful_returns": 0
+        },
+        "NO_MOVE": {
+          "accepted_departures": 0,
+          "full_dock_returns": 0,
+          "rejected_departures": 0,
+          "successful_returns": 0
+        }
+      },
+      "external_returns_rejected": 119,
+      "full_dock_return_rate": 0.10025062656641603,
+      "full_dock_returns": 120,
+      "internal_diversions": 1,
+      "moves": 0,
+      "native_status": "OPTIMAL",
+      "offered_events": 2400,
+      "outstanding_internal_trips": 0,
+      "policy": "NO_MOVE",
+      "queue_status": "NOT_APPLICABLE",
+      "rejected_departures": 100,
+      "rental_rejection_rate": 0.08319467554076539,
+      "successful_returns": 1077,
+      "suppressed_returns": 1
+    },
+    {
+      "accepted_departures": 1102,
+      "case": "20260715_stock14_budget5",
+      "deltas": {
+        "HEURISTIC": {
+          "accepted_departures": 0,
+          "full_dock_returns": -5,
+          "rejected_departures": 0,
+          "successful_returns": 5
+        },
+        "NO_MOVE": {
+          "accepted_departures": 0,
+          "full_dock_returns": -5,
+          "rejected_departures": 0,
+          "successful_returns": 5
+        }
+      },
+      "external_returns_rejected": 115,
+      "full_dock_return_rate": 0.0960735171261487,
+      "full_dock_returns": 115,
+      "internal_diversions": 0,
+      "moves": 5,
+      "native_status": "OPTIMAL",
+      "offered_events": 2400,
+      "outstanding_internal_trips": 0,
+      "policy": "OPTIMIZED",
+      "queue_status": "NOT_APPLICABLE",
+      "rejected_departures": 100,
+      "rental_rejection_rate": 0.08319467554076539,
+      "successful_returns": 1082,
+      "suppressed_returns": 1
+    },
+    {
+      "accepted_departures": 1102,
+      "case": "20260715_stock14_budget10",
+      "deltas": {
+        "HEURISTIC": {
+          "accepted_departures": 0,
+          "full_dock_returns": 0,
+          "rejected_departures": 0,
+          "successful_returns": 0
+        },
+        "NO_MOVE": {
+          "accepted_departures": 0,
+          "full_dock_returns": 0,
+          "rejected_departures": 0,
+          "successful_returns": 0
+        }
+      },
+      "external_returns_rejected": 119,
+      "full_dock_return_rate": 0.10025062656641603,
+      "full_dock_returns": 120,
+      "internal_diversions": 1,
+      "moves": 0,
+      "native_status": "OPTIMAL",
+      "offered_events": 2400,
+      "outstanding_internal_trips": 0,
+      "policy": "HEURISTIC",
+      "queue_status": "NOT_APPLICABLE",
+      "rejected_departures": 100,
+      "rental_rejection_rate": 0.08319467554076539,
+      "successful_returns": 1077,
+      "suppressed_returns": 1
+    },
+    {
+      "accepted_departures": 1102,
+      "case": "20260715_stock14_budget10",
+      "deltas": {
+        "HEURISTIC": {
+          "accepted_departures": 0,
+          "full_dock_returns": 0,
+          "rejected_departures": 0,
+          "successful_returns": 0
+        },
+        "NO_MOVE": {
+          "accepted_departures": 0,
+          "full_dock_returns": 0,
+          "rejected_departures": 0,
+          "successful_returns": 0
+        }
+      },
+      "external_returns_rejected": 119,
+      "full_dock_return_rate": 0.10025062656641603,
+      "full_dock_returns": 120,
+      "internal_diversions": 1,
+      "moves": 0,
+      "native_status": "OPTIMAL",
+      "offered_events": 2400,
+      "outstanding_internal_trips": 0,
+      "policy": "NO_MOVE",
+      "queue_status": "NOT_APPLICABLE",
+      "rejected_departures": 100,
+      "rental_rejection_rate": 0.08319467554076539,
+      "successful_returns": 1077,
+      "suppressed_returns": 1
+    },
+    {
+      "accepted_departures": 1102,
+      "case": "20260715_stock14_budget10",
+      "deltas": {
+        "HEURISTIC": {
+          "accepted_departures": 0,
+          "full_dock_returns": -6,
+          "rejected_departures": 0,
+          "successful_returns": 6
+        },
+        "NO_MOVE": {
+          "accepted_departures": 0,
+          "full_dock_returns": -6,
+          "rejected_departures": 0,
+          "successful_returns": 6
+        }
+      },
+      "external_returns_rejected": 113,
+      "full_dock_return_rate": 0.09523809523809523,
+      "full_dock_returns": 114,
+      "internal_diversions": 1,
+      "moves": 6,
+      "native_status": "OPTIMAL",
+      "offered_events": 2400,
+      "outstanding_internal_trips": 0,
+      "policy": "OPTIMIZED",
+      "queue_status": "NOT_APPLICABLE",
+      "rejected_departures": 100,
+      "rental_rejection_rate": 0.08319467554076539,
+      "successful_returns": 1083,
+      "suppressed_returns": 1
+    },
+    {
+      "accepted_departures": 1211,
+      "case": "20260815_stock6_budget5",
+      "deltas": {
+        "HEURISTIC": {
+          "accepted_departures": 0,
+          "full_dock_returns": 0,
+          "rejected_departures": 0,
+          "successful_returns": 0
+        },
+        "NO_MOVE": {
+          "accepted_departures": 0,
+          "full_dock_returns": 0,
+          "rejected_departures": 0,
+          "successful_returns": 0
+        }
+      },
+      "external_returns_rejected": 44,
+      "full_dock_return_rate": 0.03650793650793651,
+      "full_dock_returns": 46,
+      "internal_diversions": 2,
+      "moves": 0,
+      "native_status": "OPTIMAL",
+      "offered_events": 2517,
+      "outstanding_internal_trips": 0,
+      "policy": "HEURISTIC",
+      "queue_status": "NOT_APPLICABLE",
+      "rejected_departures": 46,
+      "rental_rejection_rate": 0.03659506762132061,
+      "successful_returns": 1214,
+      "suppressed_returns": 0
+    },
+    {
+      "accepted_departures": 1211,
+      "case": "20260815_stock6_budget5",
+      "deltas": {
+        "HEURISTIC": {
+          "accepted_departures": 0,
+          "full_dock_returns": 0,
+          "rejected_departures": 0,
+          "successful_returns": 0
+        },
+        "NO_MOVE": {
+          "accepted_departures": 0,
+          "full_dock_returns": 0,
+          "rejected_departures": 0,
+          "successful_returns": 0
+        }
+      },
+      "external_returns_rejected": 44,
+      "full_dock_return_rate": 0.03650793650793651,
+      "full_dock_returns": 46,
+      "internal_diversions": 2,
+      "moves": 0,
+      "native_status": "OPTIMAL",
+      "offered_events": 2517,
+      "outstanding_internal_trips": 0,
+      "policy": "NO_MOVE",
+      "queue_status": "NOT_APPLICABLE",
+      "rejected_departures": 46,
+      "rental_rejection_rate": 0.03659506762132061,
+      "successful_returns": 1214,
+      "suppressed_returns": 0
+    },
+    {
+      "accepted_departures": 1211,
+      "case": "20260815_stock6_budget5",
+      "deltas": {
+        "HEURISTIC": {
+          "accepted_departures": 0,
+          "full_dock_returns": -5,
+          "rejected_departures": 0,
+          "successful_returns": 5
+        },
+        "NO_MOVE": {
+          "accepted_departures": 0,
+          "full_dock_returns": -5,
+          "rejected_departures": 0,
+          "successful_returns": 5
+        }
+      },
+      "external_returns_rejected": 39,
+      "full_dock_return_rate": 0.03253968253968254,
+      "full_dock_returns": 41,
+      "internal_diversions": 2,
+      "moves": 5,
+      "native_status": "OPTIMAL",
+      "offered_events": 2517,
+      "outstanding_internal_trips": 0,
+      "policy": "OPTIMIZED",
+      "queue_status": "NOT_APPLICABLE",
+      "rejected_departures": 46,
+      "rental_rejection_rate": 0.03659506762132061,
+      "successful_returns": 1219,
+      "suppressed_returns": 0
+    },
+    {
+      "accepted_departures": 1211,
+      "case": "20260815_stock6_budget10",
+      "deltas": {
+        "HEURISTIC": {
+          "accepted_departures": 0,
+          "full_dock_returns": 0,
+          "rejected_departures": 0,
+          "successful_returns": 0
+        },
+        "NO_MOVE": {
+          "accepted_departures": 0,
+          "full_dock_returns": 0,
+          "rejected_departures": 0,
+          "successful_returns": 0
+        }
+      },
+      "external_returns_rejected": 44,
+      "full_dock_return_rate": 0.03650793650793651,
+      "full_dock_returns": 46,
+      "internal_diversions": 2,
+      "moves": 0,
+      "native_status": "OPTIMAL",
+      "offered_events": 2517,
+      "outstanding_internal_trips": 0,
+      "policy": "HEURISTIC",
+      "queue_status": "NOT_APPLICABLE",
+      "rejected_departures": 46,
+      "rental_rejection_rate": 0.03659506762132061,
+      "successful_returns": 1214,
+      "suppressed_returns": 0
+    },
+    {
+      "accepted_departures": 1211,
+      "case": "20260815_stock6_budget10",
+      "deltas": {
+        "HEURISTIC": {
+          "accepted_departures": 0,
+          "full_dock_returns": 0,
+          "rejected_departures": 0,
+          "successful_returns": 0
+        },
+        "NO_MOVE": {
+          "accepted_departures": 0,
+          "full_dock_returns": 0,
+          "rejected_departures": 0,
+          "successful_returns": 0
+        }
+      },
+      "external_returns_rejected": 44,
+      "full_dock_return_rate": 0.03650793650793651,
+      "full_dock_returns": 46,
+      "internal_diversions": 2,
+      "moves": 0,
+      "native_status": "OPTIMAL",
+      "offered_events": 2517,
+      "outstanding_internal_trips": 0,
+      "policy": "NO_MOVE",
+      "queue_status": "NOT_APPLICABLE",
+      "rejected_departures": 46,
+      "rental_rejection_rate": 0.03659506762132061,
+      "successful_returns": 1214,
+      "suppressed_returns": 0
+    },
+    {
+      "accepted_departures": 1209,
+      "case": "20260815_stock6_budget10",
+      "deltas": {
+        "HEURISTIC": {
+          "accepted_departures": -2,
+          "full_dock_returns": -8,
+          "rejected_departures": 2,
+          "successful_returns": 8
+        },
+        "NO_MOVE": {
+          "accepted_departures": -2,
+          "full_dock_returns": -8,
+          "rejected_departures": 2,
+          "successful_returns": 8
+        }
+      },
+      "external_returns_rejected": 36,
+      "full_dock_return_rate": 0.03015873015873016,
+      "full_dock_returns": 38,
+      "internal_diversions": 2,
+      "moves": 10,
+      "native_status": "OPTIMAL",
+      "offered_events": 2517,
+      "outstanding_internal_trips": 0,
+      "policy": "OPTIMIZED",
+      "queue_status": "NOT_APPLICABLE",
+      "rejected_departures": 48,
+      "rental_rejection_rate": 0.03818615751789976,
+      "successful_returns": 1222,
+      "suppressed_returns": 0
+    },
+    {
+      "accepted_departures": 1211,
+      "case": "20260815_stock10_budget5",
+      "deltas": {
+        "HEURISTIC": {
+          "accepted_departures": 0,
+          "full_dock_returns": 0,
+          "rejected_departures": 0,
+          "successful_returns": 0
+        },
+        "NO_MOVE": {
+          "accepted_departures": 0,
+          "full_dock_returns": 0,
+          "rejected_departures": 0,
+          "successful_returns": 0
+        }
+      },
+      "external_returns_rejected": 52,
+      "full_dock_return_rate": 0.04285714285714286,
+      "full_dock_returns": 54,
+      "internal_diversions": 2,
+      "moves": 0,
+      "native_status": "OPTIMAL",
+      "offered_events": 2517,
+      "outstanding_internal_trips": 0,
+      "policy": "HEURISTIC",
+      "queue_status": "NOT_APPLICABLE",
+      "rejected_departures": 46,
+      "rental_rejection_rate": 0.03659506762132061,
+      "successful_returns": 1206,
+      "suppressed_returns": 0
+    },
+    {
+      "accepted_departures": 1211,
+      "case": "20260815_stock10_budget5",
+      "deltas": {
+        "HEURISTIC": {
+          "accepted_departures": 0,
+          "full_dock_returns": 0,
+          "rejected_departures": 0,
+          "successful_returns": 0
+        },
+        "NO_MOVE": {
+          "accepted_departures": 0,
+          "full_dock_returns": 0,
+          "rejected_departures": 0,
+          "successful_returns": 0
+        }
+      },
+      "external_returns_rejected": 52,
+      "full_dock_return_rate": 0.04285714285714286,
+      "full_dock_returns": 54,
+      "internal_diversions": 2,
+      "moves": 0,
+      "native_status": "OPTIMAL",
+      "offered_events": 2517,
+      "outstanding_internal_trips": 0,
+      "policy": "NO_MOVE",
+      "queue_status": "NOT_APPLICABLE",
+      "rejected_departures": 46,
+      "rental_rejection_rate": 0.03659506762132061,
+      "successful_returns": 1206,
+      "suppressed_returns": 0
+    },
+    {
+      "accepted_departures": 1211,
+      "case": "20260815_stock10_budget5",
+      "deltas": {
+        "HEURISTIC": {
+          "accepted_departures": 0,
+          "full_dock_returns": -5,
+          "rejected_departures": 0,
+          "successful_returns": 5
+        },
+        "NO_MOVE": {
+          "accepted_departures": 0,
+          "full_dock_returns": -5,
+          "rejected_departures": 0,
+          "successful_returns": 5
+        }
+      },
+      "external_returns_rejected": 47,
+      "full_dock_return_rate": 0.03888888888888889,
+      "full_dock_returns": 49,
+      "internal_diversions": 2,
+      "moves": 5,
+      "native_status": "OPTIMAL",
+      "offered_events": 2517,
+      "outstanding_internal_trips": 0,
+      "policy": "OPTIMIZED",
+      "queue_status": "NOT_APPLICABLE",
+      "rejected_departures": 46,
+      "rental_rejection_rate": 0.03659506762132061,
+      "successful_returns": 1211,
+      "suppressed_returns": 0
+    },
+    {
+      "accepted_departures": 1211,
+      "case": "20260815_stock10_budget10",
+      "deltas": {
+        "HEURISTIC": {
+          "accepted_departures": 0,
+          "full_dock_returns": 0,
+          "rejected_departures": 0,
+          "successful_returns": 0
+        },
+        "NO_MOVE": {
+          "accepted_departures": 0,
+          "full_dock_returns": 0,
+          "rejected_departures": 0,
+          "successful_returns": 0
+        }
+      },
+      "external_returns_rejected": 52,
+      "full_dock_return_rate": 0.04285714285714286,
+      "full_dock_returns": 54,
+      "internal_diversions": 2,
+      "moves": 0,
+      "native_status": "OPTIMAL",
+      "offered_events": 2517,
+      "outstanding_internal_trips": 0,
+      "policy": "HEURISTIC",
+      "queue_status": "NOT_APPLICABLE",
+      "rejected_departures": 46,
+      "rental_rejection_rate": 0.03659506762132061,
+      "successful_returns": 1206,
+      "suppressed_returns": 0
+    },
+    {
+      "accepted_departures": 1211,
+      "case": "20260815_stock10_budget10",
+      "deltas": {
+        "HEURISTIC": {
+          "accepted_departures": 0,
+          "full_dock_returns": 0,
+          "rejected_departures": 0,
+          "successful_returns": 0
+        },
+        "NO_MOVE": {
+          "accepted_departures": 0,
+          "full_dock_returns": 0,
+          "rejected_departures": 0,
+          "successful_returns": 0
+        }
+      },
+      "external_returns_rejected": 52,
+      "full_dock_return_rate": 0.04285714285714286,
+      "full_dock_returns": 54,
+      "internal_diversions": 2,
+      "moves": 0,
+      "native_status": "OPTIMAL",
+      "offered_events": 2517,
+      "outstanding_internal_trips": 0,
+      "policy": "NO_MOVE",
+      "queue_status": "NOT_APPLICABLE",
+      "rejected_departures": 46,
+      "rental_rejection_rate": 0.03659506762132061,
+      "successful_returns": 1206,
+      "suppressed_returns": 0
+    },
+    {
+      "accepted_departures": 1211,
+      "case": "20260815_stock10_budget10",
+      "deltas": {
+        "HEURISTIC": {
+          "accepted_departures": 0,
+          "full_dock_returns": -6,
+          "rejected_departures": 0,
+          "successful_returns": 6
+        },
+        "NO_MOVE": {
+          "accepted_departures": 0,
+          "full_dock_returns": -6,
+          "rejected_departures": 0,
+          "successful_returns": 6
+        }
+      },
+      "external_returns_rejected": 46,
+      "full_dock_return_rate": 0.0380952380952381,
+      "full_dock_returns": 48,
+      "internal_diversions": 2,
+      "moves": 6,
+      "native_status": "OPTIMAL",
+      "offered_events": 2517,
+      "outstanding_internal_trips": 0,
+      "policy": "OPTIMIZED",
+      "queue_status": "NOT_APPLICABLE",
+      "rejected_departures": 46,
+      "rental_rejection_rate": 0.03659506762132061,
+      "successful_returns": 1212,
+      "suppressed_returns": 0
+    },
+    {
+      "accepted_departures": 1211,
+      "case": "20260815_stock14_budget5",
+      "deltas": {
+        "HEURISTIC": {
+          "accepted_departures": 0,
+          "full_dock_returns": 0,
+          "rejected_departures": 0,
+          "successful_returns": 0
+        },
+        "NO_MOVE": {
+          "accepted_departures": 0,
+          "full_dock_returns": 0,
+          "rejected_departures": 0,
+          "successful_returns": 0
+        }
+      },
+      "external_returns_rejected": 60,
+      "full_dock_return_rate": 0.049206349206349205,
+      "full_dock_returns": 62,
+      "internal_diversions": 2,
+      "moves": 0,
+      "native_status": "OPTIMAL",
+      "offered_events": 2517,
+      "outstanding_internal_trips": 0,
+      "policy": "HEURISTIC",
+      "queue_status": "NOT_APPLICABLE",
+      "rejected_departures": 46,
+      "rental_rejection_rate": 0.03659506762132061,
+      "successful_returns": 1198,
+      "suppressed_returns": 0
+    },
+    {
+      "accepted_departures": 1211,
+      "case": "20260815_stock14_budget5",
+      "deltas": {
+        "HEURISTIC": {
+          "accepted_departures": 0,
+          "full_dock_returns": 0,
+          "rejected_departures": 0,
+          "successful_returns": 0
+        },
+        "NO_MOVE": {
+          "accepted_departures": 0,
+          "full_dock_returns": 0,
+          "rejected_departures": 0,
+          "successful_returns": 0
+        }
+      },
+      "external_returns_rejected": 60,
+      "full_dock_return_rate": 0.049206349206349205,
+      "full_dock_returns": 62,
+      "internal_diversions": 2,
+      "moves": 0,
+      "native_status": "OPTIMAL",
+      "offered_events": 2517,
+      "outstanding_internal_trips": 0,
+      "policy": "NO_MOVE",
+      "queue_status": "NOT_APPLICABLE",
+      "rejected_departures": 46,
+      "rental_rejection_rate": 0.03659506762132061,
+      "successful_returns": 1198,
+      "suppressed_returns": 0
+    },
+    {
+      "accepted_departures": 1211,
+      "case": "20260815_stock14_budget5",
+      "deltas": {
+        "HEURISTIC": {
+          "accepted_departures": 0,
+          "full_dock_returns": -2,
+          "rejected_departures": 0,
+          "successful_returns": 2
+        },
+        "NO_MOVE": {
+          "accepted_departures": 0,
+          "full_dock_returns": -2,
+          "rejected_departures": 0,
+          "successful_returns": 2
+        }
+      },
+      "external_returns_rejected": 58,
+      "full_dock_return_rate": 0.047619047619047616,
+      "full_dock_returns": 60,
+      "internal_diversions": 2,
+      "moves": 2,
+      "native_status": "OPTIMAL",
+      "offered_events": 2517,
+      "outstanding_internal_trips": 0,
+      "policy": "OPTIMIZED",
+      "queue_status": "NOT_APPLICABLE",
+      "rejected_departures": 46,
+      "rental_rejection_rate": 0.03659506762132061,
+      "successful_returns": 1200,
+      "suppressed_returns": 0
+    },
+    {
+      "accepted_departures": 1211,
+      "case": "20260815_stock14_budget10",
+      "deltas": {
+        "HEURISTIC": {
+          "accepted_departures": 0,
+          "full_dock_returns": 0,
+          "rejected_departures": 0,
+          "successful_returns": 0
+        },
+        "NO_MOVE": {
+          "accepted_departures": 0,
+          "full_dock_returns": 0,
+          "rejected_departures": 0,
+          "successful_returns": 0
+        }
+      },
+      "external_returns_rejected": 60,
+      "full_dock_return_rate": 0.049206349206349205,
+      "full_dock_returns": 62,
+      "internal_diversions": 2,
+      "moves": 0,
+      "native_status": "OPTIMAL",
+      "offered_events": 2517,
+      "outstanding_internal_trips": 0,
+      "policy": "HEURISTIC",
+      "queue_status": "NOT_APPLICABLE",
+      "rejected_departures": 46,
+      "rental_rejection_rate": 0.03659506762132061,
+      "successful_returns": 1198,
+      "suppressed_returns": 0
+    },
+    {
+      "accepted_departures": 1211,
+      "case": "20260815_stock14_budget10",
+      "deltas": {
+        "HEURISTIC": {
+          "accepted_departures": 0,
+          "full_dock_returns": 0,
+          "rejected_departures": 0,
+          "successful_returns": 0
+        },
+        "NO_MOVE": {
+          "accepted_departures": 0,
+          "full_dock_returns": 0,
+          "rejected_departures": 0,
+          "successful_returns": 0
+        }
+      },
+      "external_returns_rejected": 60,
+      "full_dock_return_rate": 0.049206349206349205,
+      "full_dock_returns": 62,
+      "internal_diversions": 2,
+      "moves": 0,
+      "native_status": "OPTIMAL",
+      "offered_events": 2517,
+      "outstanding_internal_trips": 0,
+      "policy": "NO_MOVE",
+      "queue_status": "NOT_APPLICABLE",
+      "rejected_departures": 46,
+      "rental_rejection_rate": 0.03659506762132061,
+      "successful_returns": 1198,
+      "suppressed_returns": 0
+    },
+    {
+      "accepted_departures": 1211,
+      "case": "20260815_stock14_budget10",
+      "deltas": {
+        "HEURISTIC": {
+          "accepted_departures": 0,
+          "full_dock_returns": -2,
+          "rejected_departures": 0,
+          "successful_returns": 2
+        },
+        "NO_MOVE": {
+          "accepted_departures": 0,
+          "full_dock_returns": -2,
+          "rejected_departures": 0,
+          "successful_returns": 2
+        }
+      },
+      "external_returns_rejected": 58,
+      "full_dock_return_rate": 0.047619047619047616,
+      "full_dock_returns": 60,
+      "internal_diversions": 2,
+      "moves": 2,
+      "native_status": "OPTIMAL",
+      "offered_events": 2517,
+      "outstanding_internal_trips": 0,
+      "policy": "OPTIMIZED",
+      "queue_status": "NOT_APPLICABLE",
+      "rejected_departures": 46,
+      "rental_rejection_rate": 0.03659506762132061,
+      "successful_returns": 1200,
+      "suppressed_returns": 0
+    },
+    {
+      "accepted_departures": 1384,
+      "case": "20260915_stock6_budget5",
+      "deltas": {
+        "HEURISTIC": {
+          "accepted_departures": 0,
+          "full_dock_returns": 0,
+          "rejected_departures": 0,
+          "successful_returns": 0
+        },
+        "NO_MOVE": {
+          "accepted_departures": 1,
+          "full_dock_returns": 4,
+          "rejected_departures": -1,
+          "successful_returns": -4
+        }
+      },
+      "external_returns_rejected": 65,
+      "full_dock_return_rate": 0.04523312456506611,
+      "full_dock_returns": 65,
+      "internal_diversions": 0,
+      "moves": 5,
+      "native_status": "OPTIMAL",
+      "offered_events": 2892,
+      "outstanding_internal_trips": 0,
+      "policy": "HEURISTIC",
+      "queue_status": "NOT_APPLICABLE",
+      "rejected_departures": 70,
+      "rental_rejection_rate": 0.048143053645116916,
+      "successful_returns": 1372,
+      "suppressed_returns": 1
+    },
+    {
+      "accepted_departures": 1383,
+      "case": "20260915_stock6_budget5",
+      "deltas": {
+        "HEURISTIC": {
+          "accepted_departures": -1,
+          "full_dock_returns": -4,
+          "rejected_departures": 1,
+          "successful_returns": 4
+        },
+        "NO_MOVE": {
+          "accepted_departures": 0,
+          "full_dock_returns": 0,
+          "rejected_departures": 0,
+          "successful_returns": 0
+        }
+      },
+      "external_returns_rejected": 61,
+      "full_dock_return_rate": 0.04244954766875435,
+      "full_dock_returns": 61,
+      "internal_diversions": 0,
+      "moves": 0,
+      "native_status": "OPTIMAL",
+      "offered_events": 2892,
+      "outstanding_internal_trips": 0,
+      "policy": "NO_MOVE",
+      "queue_status": "NOT_APPLICABLE",
+      "rejected_departures": 71,
+      "rental_rejection_rate": 0.04883081155433287,
+      "successful_returns": 1376,
+      "suppressed_returns": 1
+    },
+    {
+      "accepted_departures": 1380,
+      "case": "20260915_stock6_budget5",
+      "deltas": {
+        "HEURISTIC": {
+          "accepted_departures": -4,
+          "full_dock_returns": -6,
+          "rejected_departures": 4,
+          "successful_returns": 6
+        },
+        "NO_MOVE": {
+          "accepted_departures": -3,
+          "full_dock_returns": -2,
+          "rejected_departures": 3,
+          "successful_returns": 2
+        }
+      },
+      "external_returns_rejected": 59,
+      "full_dock_return_rate": 0.04105775922059847,
+      "full_dock_returns": 59,
+      "internal_diversions": 0,
+      "moves": 5,
+      "native_status": "OPTIMAL",
+      "offered_events": 2892,
+      "outstanding_internal_trips": 0,
+      "policy": "OPTIMIZED",
+      "queue_status": "NOT_APPLICABLE",
+      "rejected_departures": 74,
+      "rental_rejection_rate": 0.05089408528198074,
+      "successful_returns": 1378,
+      "suppressed_returns": 1
+    },
+    {
+      "accepted_departures": 1384,
+      "case": "20260915_stock6_budget10",
+      "deltas": {
+        "HEURISTIC": {
+          "accepted_departures": 0,
+          "full_dock_returns": 0,
+          "rejected_departures": 0,
+          "successful_returns": 0
+        },
+        "NO_MOVE": {
+          "accepted_departures": 1,
+          "full_dock_returns": 4,
+          "rejected_departures": -1,
+          "successful_returns": -4
+        }
+      },
+      "external_returns_rejected": 65,
+      "full_dock_return_rate": 0.04523312456506611,
+      "full_dock_returns": 65,
+      "internal_diversions": 0,
+      "moves": 5,
+      "native_status": "OPTIMAL",
+      "offered_events": 2892,
+      "outstanding_internal_trips": 0,
+      "policy": "HEURISTIC",
+      "queue_status": "NOT_APPLICABLE",
+      "rejected_departures": 70,
+      "rental_rejection_rate": 0.048143053645116916,
+      "successful_returns": 1372,
+      "suppressed_returns": 1
+    },
+    {
+      "accepted_departures": 1383,
+      "case": "20260915_stock6_budget10",
+      "deltas": {
+        "HEURISTIC": {
+          "accepted_departures": -1,
+          "full_dock_returns": -4,
+          "rejected_departures": 1,
+          "successful_returns": 4
+        },
+        "NO_MOVE": {
+          "accepted_departures": 0,
+          "full_dock_returns": 0,
+          "rejected_departures": 0,
+          "successful_returns": 0
+        }
+      },
+      "external_returns_rejected": 61,
+      "full_dock_return_rate": 0.04244954766875435,
+      "full_dock_returns": 61,
+      "internal_diversions": 0,
+      "moves": 0,
+      "native_status": "OPTIMAL",
+      "offered_events": 2892,
+      "outstanding_internal_trips": 0,
+      "policy": "NO_MOVE",
+      "queue_status": "NOT_APPLICABLE",
+      "rejected_departures": 71,
+      "rental_rejection_rate": 0.04883081155433287,
+      "successful_returns": 1376,
+      "suppressed_returns": 1
+    },
+    {
+      "accepted_departures": 1375,
+      "case": "20260915_stock6_budget10",
+      "deltas": {
+        "HEURISTIC": {
+          "accepted_departures": -9,
+          "full_dock_returns": -6,
+          "rejected_departures": 9,
+          "successful_returns": 6
+        },
+        "NO_MOVE": {
+          "accepted_departures": -8,
+          "full_dock_returns": -2,
+          "rejected_departures": 8,
+          "successful_returns": 2
+        }
+      },
+      "external_returns_rejected": 59,
+      "full_dock_return_rate": 0.04105775922059847,
+      "full_dock_returns": 59,
+      "internal_diversions": 0,
+      "moves": 10,
+      "native_status": "OPTIMAL",
+      "offered_events": 2892,
+      "outstanding_internal_trips": 0,
+      "policy": "OPTIMIZED",
+      "queue_status": "NOT_APPLICABLE",
+      "rejected_departures": 79,
+      "rental_rejection_rate": 0.054332874828060526,
+      "successful_returns": 1378,
+      "suppressed_returns": 1
+    },
+    {
+      "accepted_departures": 1384,
+      "case": "20260915_stock10_budget5",
+      "deltas": {
+        "HEURISTIC": {
+          "accepted_departures": 0,
+          "full_dock_returns": 0,
+          "rejected_departures": 0,
+          "successful_returns": 0
+        },
+        "NO_MOVE": {
+          "accepted_departures": 0,
+          "full_dock_returns": 1,
+          "rejected_departures": 0,
+          "successful_returns": -1
+        }
+      },
+      "external_returns_rejected": 69,
+      "full_dock_return_rate": 0.04801670146137787,
+      "full_dock_returns": 69,
+      "internal_diversions": 0,
+      "moves": 1,
+      "native_status": "OPTIMAL",
+      "offered_events": 2892,
+      "outstanding_internal_trips": 0,
+      "policy": "HEURISTIC",
+      "queue_status": "NOT_APPLICABLE",
+      "rejected_departures": 70,
+      "rental_rejection_rate": 0.048143053645116916,
+      "successful_returns": 1368,
+      "suppressed_returns": 1
+    },
+    {
+      "accepted_departures": 1384,
+      "case": "20260915_stock10_budget5",
+      "deltas": {
+        "HEURISTIC": {
+          "accepted_departures": 0,
+          "full_dock_returns": -1,
+          "rejected_departures": 0,
+          "successful_returns": 1
+        },
+        "NO_MOVE": {
+          "accepted_departures": 0,
+          "full_dock_returns": 0,
+          "rejected_departures": 0,
+          "successful_returns": 0
+        }
+      },
+      "external_returns_rejected": 68,
+      "full_dock_return_rate": 0.04732080723729993,
+      "full_dock_returns": 68,
+      "internal_diversions": 0,
+      "moves": 0,
+      "native_status": "OPTIMAL",
+      "offered_events": 2892,
+      "outstanding_internal_trips": 0,
+      "policy": "NO_MOVE",
+      "queue_status": "NOT_APPLICABLE",
+      "rejected_departures": 70,
+      "rental_rejection_rate": 0.048143053645116916,
+      "successful_returns": 1369,
+      "suppressed_returns": 1
+    },
+    {
+      "accepted_departures": 1382,
+      "case": "20260915_stock10_budget5",
+      "deltas": {
+        "HEURISTIC": {
+          "accepted_departures": -2,
+          "full_dock_returns": -4,
+          "rejected_departures": 2,
+          "successful_returns": 4
+        },
+        "NO_MOVE": {
+          "accepted_departures": -2,
+          "full_dock_returns": -3,
+          "rejected_departures": 2,
+          "successful_returns": 3
+        }
+      },
+      "external_returns_rejected": 65,
+      "full_dock_return_rate": 0.04523312456506611,
+      "full_dock_returns": 65,
+      "internal_diversions": 0,
+      "moves": 5,
+      "native_status": "OPTIMAL",
+      "offered_events": 2892,
+      "outstanding_internal_trips": 0,
+      "policy": "OPTIMIZED",
+      "queue_status": "NOT_APPLICABLE",
+      "rejected_departures": 72,
+      "rental_rejection_rate": 0.04951856946354883,
+      "successful_returns": 1372,
+      "suppressed_returns": 1
+    },
+    {
+      "accepted_departures": 1384,
+      "case": "20260915_stock10_budget10",
+      "deltas": {
+        "HEURISTIC": {
+          "accepted_departures": 0,
+          "full_dock_returns": 0,
+          "rejected_departures": 0,
+          "successful_returns": 0
+        },
+        "NO_MOVE": {
+          "accepted_departures": 0,
+          "full_dock_returns": 1,
+          "rejected_departures": 0,
+          "successful_returns": -1
+        }
+      },
+      "external_returns_rejected": 69,
+      "full_dock_return_rate": 0.04801670146137787,
+      "full_dock_returns": 69,
+      "internal_diversions": 0,
+      "moves": 1,
+      "native_status": "OPTIMAL",
+      "offered_events": 2892,
+      "outstanding_internal_trips": 0,
+      "policy": "HEURISTIC",
+      "queue_status": "NOT_APPLICABLE",
+      "rejected_departures": 70,
+      "rental_rejection_rate": 0.048143053645116916,
+      "successful_returns": 1368,
+      "suppressed_returns": 1
+    },
+    {
+      "accepted_departures": 1384,
+      "case": "20260915_stock10_budget10",
+      "deltas": {
+        "HEURISTIC": {
+          "accepted_departures": 0,
+          "full_dock_returns": -1,
+          "rejected_departures": 0,
+          "successful_returns": 1
+        },
+        "NO_MOVE": {
+          "accepted_departures": 0,
+          "full_dock_returns": 0,
+          "rejected_departures": 0,
+          "successful_returns": 0
+        }
+      },
+      "external_returns_rejected": 68,
+      "full_dock_return_rate": 0.04732080723729993,
+      "full_dock_returns": 68,
+      "internal_diversions": 0,
+      "moves": 0,
+      "native_status": "OPTIMAL",
+      "offered_events": 2892,
+      "outstanding_internal_trips": 0,
+      "policy": "NO_MOVE",
+      "queue_status": "NOT_APPLICABLE",
+      "rejected_departures": 70,
+      "rental_rejection_rate": 0.048143053645116916,
+      "successful_returns": 1369,
+      "suppressed_returns": 1
+    },
+    {
+      "accepted_departures": 1380,
+      "case": "20260915_stock10_budget10",
+      "deltas": {
+        "HEURISTIC": {
+          "accepted_departures": -4,
+          "full_dock_returns": -7,
+          "rejected_departures": 4,
+          "successful_returns": 7
+        },
+        "NO_MOVE": {
+          "accepted_departures": -4,
+          "full_dock_returns": -6,
+          "rejected_departures": 4,
+          "successful_returns": 6
+        }
+      },
+      "external_returns_rejected": 62,
+      "full_dock_return_rate": 0.04314544189283229,
+      "full_dock_returns": 62,
+      "internal_diversions": 0,
+      "moves": 10,
+      "native_status": "OPTIMAL",
+      "offered_events": 2892,
+      "outstanding_internal_trips": 0,
+      "policy": "OPTIMIZED",
+      "queue_status": "NOT_APPLICABLE",
+      "rejected_departures": 74,
+      "rental_rejection_rate": 0.05089408528198074,
+      "successful_returns": 1375,
+      "suppressed_returns": 1
+    },
+    {
+      "accepted_departures": 1384,
+      "case": "20260915_stock14_budget5",
+      "deltas": {
+        "HEURISTIC": {
+          "accepted_departures": 0,
+          "full_dock_returns": 0,
+          "rejected_departures": 0,
+          "successful_returns": 0
+        },
+        "NO_MOVE": {
+          "accepted_departures": 0,
+          "full_dock_returns": 0,
+          "rejected_departures": 0,
+          "successful_returns": 0
+        }
+      },
+      "external_returns_rejected": 76,
+      "full_dock_return_rate": 0.05288796102992345,
+      "full_dock_returns": 76,
+      "internal_diversions": 0,
+      "moves": 0,
+      "native_status": "OPTIMAL",
+      "offered_events": 2892,
+      "outstanding_internal_trips": 0,
+      "policy": "HEURISTIC",
+      "queue_status": "NOT_APPLICABLE",
+      "rejected_departures": 70,
+      "rental_rejection_rate": 0.048143053645116916,
+      "successful_returns": 1361,
+      "suppressed_returns": 1
+    },
+    {
+      "accepted_departures": 1384,
+      "case": "20260915_stock14_budget5",
+      "deltas": {
+        "HEURISTIC": {
+          "accepted_departures": 0,
+          "full_dock_returns": 0,
+          "rejected_departures": 0,
+          "successful_returns": 0
+        },
+        "NO_MOVE": {
+          "accepted_departures": 0,
+          "full_dock_returns": 0,
+          "rejected_departures": 0,
+          "successful_returns": 0
+        }
+      },
+      "external_returns_rejected": 76,
+      "full_dock_return_rate": 0.05288796102992345,
+      "full_dock_returns": 76,
+      "internal_diversions": 0,
+      "moves": 0,
+      "native_status": "OPTIMAL",
+      "offered_events": 2892,
+      "outstanding_internal_trips": 0,
+      "policy": "NO_MOVE",
+      "queue_status": "NOT_APPLICABLE",
+      "rejected_departures": 70,
+      "rental_rejection_rate": 0.048143053645116916,
+      "successful_returns": 1361,
+      "suppressed_returns": 1
+    },
+    {
+      "accepted_departures": 1384,
+      "case": "20260915_stock14_budget5",
+      "deltas": {
+        "HEURISTIC": {
+          "accepted_departures": 0,
+          "full_dock_returns": -5,
+          "rejected_departures": 0,
+          "successful_returns": 5
+        },
+        "NO_MOVE": {
+          "accepted_departures": 0,
+          "full_dock_returns": -5,
+          "rejected_departures": 0,
+          "successful_returns": 5
+        }
+      },
+      "external_returns_rejected": 71,
+      "full_dock_return_rate": 0.049408489909533754,
+      "full_dock_returns": 71,
+      "internal_diversions": 0,
+      "moves": 5,
+      "native_status": "OPTIMAL",
+      "offered_events": 2892,
+      "outstanding_internal_trips": 0,
+      "policy": "OPTIMIZED",
+      "queue_status": "NOT_APPLICABLE",
+      "rejected_departures": 70,
+      "rental_rejection_rate": 0.048143053645116916,
+      "successful_returns": 1366,
+      "suppressed_returns": 1
+    },
+    {
+      "accepted_departures": 1384,
+      "case": "20260915_stock14_budget10",
+      "deltas": {
+        "HEURISTIC": {
+          "accepted_departures": 0,
+          "full_dock_returns": 0,
+          "rejected_departures": 0,
+          "successful_returns": 0
+        },
+        "NO_MOVE": {
+          "accepted_departures": 0,
+          "full_dock_returns": 0,
+          "rejected_departures": 0,
+          "successful_returns": 0
+        }
+      },
+      "external_returns_rejected": 76,
+      "full_dock_return_rate": 0.05288796102992345,
+      "full_dock_returns": 76,
+      "internal_diversions": 0,
+      "moves": 0,
+      "native_status": "OPTIMAL",
+      "offered_events": 2892,
+      "outstanding_internal_trips": 0,
+      "policy": "HEURISTIC",
+      "queue_status": "NOT_APPLICABLE",
+      "rejected_departures": 70,
+      "rental_rejection_rate": 0.048143053645116916,
+      "successful_returns": 1361,
+      "suppressed_returns": 1
+    },
+    {
+      "accepted_departures": 1384,
+      "case": "20260915_stock14_budget10",
+      "deltas": {
+        "HEURISTIC": {
+          "accepted_departures": 0,
+          "full_dock_returns": 0,
+          "rejected_departures": 0,
+          "successful_returns": 0
+        },
+        "NO_MOVE": {
+          "accepted_departures": 0,
+          "full_dock_returns": 0,
+          "rejected_departures": 0,
+          "successful_returns": 0
+        }
+      },
+      "external_returns_rejected": 76,
+      "full_dock_return_rate": 0.05288796102992345,
+      "full_dock_returns": 76,
+      "internal_diversions": 0,
+      "moves": 0,
+      "native_status": "OPTIMAL",
+      "offered_events": 2892,
+      "outstanding_internal_trips": 0,
+      "policy": "NO_MOVE",
+      "queue_status": "NOT_APPLICABLE",
+      "rejected_departures": 70,
+      "rental_rejection_rate": 0.048143053645116916,
+      "successful_returns": 1361,
+      "suppressed_returns": 1
+    },
+    {
+      "accepted_departures": 1384,
+      "case": "20260915_stock14_budget10",
+      "deltas": {
+        "HEURISTIC": {
+          "accepted_departures": 0,
+          "full_dock_returns": -6,
+          "rejected_departures": 0,
+          "successful_returns": 6
+        },
+        "NO_MOVE": {
+          "accepted_departures": 0,
+          "full_dock_returns": -6,
+          "rejected_departures": 0,
+          "successful_returns": 6
+        }
+      },
+      "external_returns_rejected": 70,
+      "full_dock_return_rate": 0.04871259568545581,
+      "full_dock_returns": 70,
+      "internal_diversions": 0,
+      "moves": 6,
+      "native_status": "OPTIMAL",
+      "offered_events": 2892,
+      "outstanding_internal_trips": 0,
+      "policy": "OPTIMIZED",
+      "queue_status": "NOT_APPLICABLE",
+      "rejected_departures": 70,
+      "rental_rejection_rate": 0.048143053645116916,
+      "successful_returns": 1367,
+      "suppressed_returns": 1
+    }
+  ],
+  "inventory": "SYNTHETIC",
+  "operational_benefit": "NOT_VERIFIED",
+  "repeated_window_warning": "Six fixed configurations per event window; do not treat scenarios as independent empirical observations.",
+  "status": "PASS_RESEARCH_SCOPE",
+  "tradeoffs": {
+    "cases": 18,
+    "full_return_delta_range": [
+      -8,
+      -2
+    ],
+    "full_returns_lower": 18,
+    "interpretation": "Paired synthetic-case trade-offs on three reused event windows; not independent samples or measured operational benefit.",
+    "rental_rejection_delta_range": [
+      0,
+      8
+    ],
+    "rental_rejections_equal": 10,
+    "rental_rejections_higher": 8,
+    "rental_rejections_lower": 0
+  }
+}

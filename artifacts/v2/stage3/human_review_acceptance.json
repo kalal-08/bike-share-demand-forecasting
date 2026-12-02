@@ -1,0 +1,7 @@
+{
+  "status": "OWNER_ACCEPTED_TWO_ORIGIN_REVIEW",
+  "recorded_epoch": 1793570964.856917,
+  "owner_response": "Accept the two-origin review",
+  "review_file": "artifacts/v2/stage3/two_origin_review.md",
+  "scope": "history cutoffs, h1/h24 mapping and baseline values; not a full-stage PASS"
+}

@@ -1,0 +1,43 @@
+{
+  "date": "2026-10-21",
+  "stage0": "CONDITIONAL_PASS",
+  "stage1": "IN_PROGRESS_BLOCKED",
+  "initial_batch": "BLOCKED",
+  "full_stage1_pass": false,
+  "stage2_started": false,
+  "implementation": "IMPLEMENTED_SYNTHETICALLY_VERIFIED",
+  "authentic_publication": "NOT_ACCEPTED",
+  "cache_hit": "NOT_VERIFIED",
+  "blocker": "Initial final-provenance join exhausted its internal spill cap. The bounded fix has synthetic proof only; retained authentic candidates remain unverified.",
+  "cached_full_source_months": [
+    "2026-04",
+    "2026-05",
+    "2026-06"
+  ],
+  "unique_target_months": 24,
+  "full_archives_still_required": 21,
+  "source_cache_scope": "Local ZIP integrity/header compatibility PASS; provider byte authentication, May/June row-level quality and calendar coverage NOT_VERIFIED.",
+  "later_conditions": [
+    "historical station validity",
+    "contributing-source calendar-window completeness",
+    "positive production-target baseline",
+    "complete historical ingestion",
+    "actual Linux/CI execution",
+    "artifact-specific release rights"
+  ],
+  "approval_needed": "Separately authorize verification-only April candidate recovery; do not redownload valid local originals or start another ingestion automatically.",
+  "evidence": [
+    "execution.md",
+    "initial_failure.json",
+    "local_cache_audit.json",
+    "source_inventory.json",
+    "validation.json"
+  ],
+  "git": {
+    "branch": "stage/0-admission",
+    "head": "f8b86c7141642e7b3f51451bd76b1e5b291ab07b",
+    "staged": false,
+    "committed": false,
+    "pushed": false
+  }
+}

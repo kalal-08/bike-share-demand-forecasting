@@ -1,0 +1,67 @@
+{
+  "date": "2026-10-20",
+  "scope": "Existing Stage 0 probe implementation and synthetic fixtures only",
+  "target_definition_version": "KNOWN_ID_RECORDED_ENDPOINTS_V1",
+  "source_time_policy_version": "NY_WALL_PROVISIONAL_V1",
+  "policy_basis": "OWNER_APPROVED_PROVISIONAL",
+  "provider_timezone_verified": false,
+  "implementation_result": "PASS_SYNTHETIC_FIXTURES_ONLY",
+  "stage0_decision": "BLOCKED",
+  "stage1_can_begin": false,
+  "production_ingestion_implemented": false,
+  "real_source_rows_processed": 0,
+  "source_download_bytes": 0,
+  "models_trained": 0,
+  "database_writes": 0,
+  "branch": "stage/0-admission",
+  "head": "f8b86c7141642e7b3f51451bd76b1e5b291ab07b",
+  "changes_staged_or_committed": false,
+  "tests": [
+    {
+      "command": ".venv/Scripts/python.exe -B -m pytest tests/test_stage0_followup.py tests/test_stage0_audit.py -q -p no:cacheprovider --tb=short",
+      "exit_code": 0,
+      "passed": 52,
+      "seconds": 1.60
+    },
+    {
+      "command": ".venv/Scripts/python.exe -B -m pytest -q -p no:cacheprovider --tb=short",
+      "exit_code": 0,
+      "passed": 65,
+      "seconds": 4.05
+    },
+    {
+      "command": ".venv-v2/Scripts/python.exe -B -m pytest tests/test_stage0_followup.py tests/test_stage0_audit.py -q -p no:cacheprovider --tb=short",
+      "exit_code": 0,
+      "passed": 52,
+      "seconds": 1.90
+    }
+  ],
+  "verified_fixture_behaviors": [
+    "Independent valid departure/arrival counts with missing opposite IDs or times",
+    "Missing, invalid, unknown and out-of-validity IDs distinguished from valid out-of-cohort IDs",
+    "Unassigned provenance, reason flags, directional rates and time/type breakdowns retained with the grid",
+    "Duplicate provenance and ride IDs rejected pending upstream reconciliation",
+    "Complete-source zero distinct from incomplete-source NULL and unknown station validity",
+    "Ambiguous endpoints retain both candidate UTC hours without offset assignment",
+    "23/25-hour DST grids and normal spring skip preserved",
+    "All 24 leads in both directions preserve future-mutation invariance",
+    "Quarantined known-ID histories affect only their own directional eligibility",
+    "Unknown endpoints never become external replay flows",
+    "Real-source runners fail before source access without explicit identity evidence"
+  ],
+  "source_and_identity_evidence": "NOT_VERIFIED_BY_SYNTHETIC_TESTS",
+  "accounting_basis": "Unique supplied manifest/member/row provenance and nonempty ride IDs; no Stage 1 deduplication or full-source reconciliation claimed",
+  "replay_scope": "Linked identity/time screening only; origin-boundary exclusion and conservation are separate gates",
+  "resource_limits_unchanged": {
+    "active_parsed_row_limit": 500000,
+    "parsed_rows_reserved": 440001,
+    "source_bytes_reserved": 775016724,
+    "source_byte_limit": 2147483648
+  },
+  "remaining_blockers": [
+    "Positive eligible real-source, complete-window baseline with both directions and all 24 leads remains NOT_VERIFIED",
+    "Authentic time-valid station evidence and source-partition coverage must be established before the next real-source check",
+    "Any full-archive check needs separately approved row limits and streaming ledger/duplicate reconciliation, not this in-memory bounded-slice probe"
+  ],
+  "historical_evidence_policy": "Existing stage0_verdict.json and April/November artifacts are preserved with their original strict-policy scope; no source results were regenerated or relabelled"
+}

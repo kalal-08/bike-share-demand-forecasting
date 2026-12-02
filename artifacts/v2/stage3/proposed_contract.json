@@ -1,0 +1,120 @@
+{
+  "status": "PROPOSED_NOT_AUTHORIZED",
+  "contract_hash": "79fccc8350a63679dd0f26b1af45d686e9f91f30d91aa2818f4e8481794d5c71",
+  "contract": {
+    "scope": "AUTHENTIC_PILOT_ONLY",
+    "target": "SOURCE_SNAPSHOT_RECORDED_IDS_V1",
+    "timestamp_policy": "NY_WALL_PROVISIONAL_V1",
+    "timezone_basis": "OWNER_APPROVED_PROVISIONAL",
+    "availability": "RETROSPECTIVE_HISTORICAL_OBSERVATIONS",
+    "source": {
+      "manifest": {
+        "path": "C:\\Users\\BIT\\Documents\\Repo\\bike-share-project\\bike-share-demand-forecasting\\data\\v2\\stage2\\full_stage_20261101_v3\\accepted\\manifest.json",
+        "bytes": 34347,
+        "sha256": "f0e5a684e4276b64ad705f5eaaa78fd584a95356273ac03e2747e82d01553648"
+      },
+      "cohort_hash": "b690012a60efc552cc8bb94e8de6d72da9689a1faec73899d951a1eb41146c6d",
+      "cohort_file_hash": "d0b213c4cd53f8e89da2e1bb727a147aa05af35b08340d0859fa2caf5513acfb",
+      "collection_hash": "44f2733bb7c788813631eebe5b4834bc1ac0c5c5a3151f0a2fdc2bac1bd054dc",
+      "quality_ledger": {
+        "bytes": 33042,
+        "path": "C:\\Users\\BIT\\Documents\\Repo\\bike-share-project\\bike-share-demand-forecasting\\data\\v2\\stage2\\full_stage_20261101_v3\\quality_ledger.json",
+        "sha256": "e3e18c2dbc2440970bfbdfe4916165ff6fcdc8e3a893615f10801066962e234f"
+      },
+      "label_scope_hash": "64ca13165155fda7ea538fe16c7a4f4f2b8bbd67ce70351deb922d2800e590c1",
+      "training_scope_hash": "60a8af3e2cf5abc15d42c2fa36b159f9e7b461ad6bb7b0856aef662fc1014c4b",
+      "closure": {
+        "path": "C:\\Users\\BIT\\Documents\\Repo\\bike-share-project\\bike-share-demand-forecasting\\data\\v2\\stage2\\full_stage_20261101_v3\\final_grant_closure.json",
+        "bytes": 1240,
+        "sha256": "753d343f63fc6480da7ad6e9618ba16c7dabf009e7c74d2e66a3c8cfe8cc53b3"
+      }
+    },
+    "stations": [
+      "4395.07"
+    ],
+    "station_selection": "lexicographically smallest ID in the pinned frozen cohort; no outcome inspection",
+    "schedule": {
+      "start": "2026-02-15T05:00:00+00:00",
+      "end": "2026-02-17T05:00:00+00:00",
+      "step_hours": 1
+    },
+    "features": {
+      "lags": [
+        1,
+        24,
+        168
+      ],
+      "windows": [
+        24,
+        168
+      ],
+      "recent_window": 24
+    },
+    "evaluation": {
+      "blocks": [
+        {
+          "role": "train",
+          "start": "2024-10-01T04:00:00+00:00",
+          "end": "2026-02-01T05:00:00+00:00"
+        },
+        {
+          "role": "validation",
+          "start": "2026-02-01T05:00:00+00:00",
+          "end": "2026-05-01T04:00:00+00:00"
+        },
+        {
+          "role": "calibration",
+          "start": "2026-05-01T04:00:00+00:00",
+          "end": "2026-07-01T04:00:00+00:00"
+        },
+        {
+          "role": "test",
+          "start": "2026-07-01T04:00:00+00:00",
+          "end": "2026-10-01T04:00:00+00:00"
+        }
+      ],
+      "folds": [
+        {
+          "name": "validation_february",
+          "fit_cutoff": "2026-02-01T05:00:00+00:00",
+          "start": "2026-02-01T05:00:00+00:00",
+          "end": "2026-03-01T05:00:00+00:00"
+        },
+        {
+          "name": "validation_march",
+          "fit_cutoff": "2026-03-01T05:00:00+00:00",
+          "start": "2026-03-01T05:00:00+00:00",
+          "end": "2026-04-01T04:00:00+00:00"
+        },
+        {
+          "name": "validation_april",
+          "fit_cutoff": "2026-04-01T04:00:00+00:00",
+          "start": "2026-04-01T04:00:00+00:00",
+          "end": "2026-05-01T04:00:00+00:00"
+        }
+      ],
+      "cohort_cutoff": "2026-02-01T05:00:00+00:00"
+    },
+    "evaluation_roles": [
+      "validation"
+    ],
+    "baseline_variants": [
+      "persistence",
+      "utc_day",
+      "utc_week",
+      "recent_average"
+    ],
+    "manual_review_origins": [
+      "2026-02-15T05:00:00+00:00",
+      "2026-02-16T05:00:00+00:00"
+    ],
+    "pilot_acceptance": {
+      "minimum_complete_common_origins": 1,
+      "both_directions": true,
+      "all_24_leads": true,
+      "feature_eligible": true,
+      "all_four_baselines_available": true,
+      "positive_actual_demand_required": false
+    }
+  }
+}

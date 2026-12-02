@@ -1,0 +1,328 @@
+{
+  "date": "2026-10-22",
+  "status": "BLOCKED_JUNE_DISK_BOUNDARY",
+  "stage0": "CONDITIONAL_PASS",
+  "stage1": "IN_PROGRESS",
+  "full_stage1_pass": false,
+  "stage2_started": false,
+  "accepted_source_months": [
+    "2026-04",
+    "2026-05"
+  ],
+  "june": "UNACCEPTED",
+  "session": 71318,
+  "reported_exit_code": 1,
+  "source_csv_rows_parsed": 0,
+  "additional_row_reservations": 0,
+  "june_reserved_rows": 5390000,
+  "cumulative_reserved_rows": 22516000,
+  "prior_june_seconds": 3600.1882486999966,
+  "extension_charged_seconds": 1737.8410190999275,
+  "extension_ceiling_seconds": 4800,
+  "unused_extension_seconds": 3062.1589809000725,
+  "june_cumulative_seconds": 5338.029267799924,
+  "june_total_time_ceiling": 8400.188248699997,
+  "stage1_cumulative_charged_seconds": 16125.308953799773,
+  "phase_timings": {
+    "operations": [
+      {
+        "operation": "checkpoint_recipe_source_and_preserved_bytes_authentication",
+        "seconds": 19.91880540002603,
+        "started_monotonic": 700362.1344424,
+        "status": "PASS"
+      },
+      {
+        "operation": "independent_identity_ledger_authentication",
+        "seconds": 493.6942716999911,
+        "started_monotonic": 700382.0640775,
+        "status": "PASS"
+      },
+      {
+        "operation": "cross_month_finalization_and_output_writes",
+        "seconds": 1199.9393120000605,
+        "started_monotonic": 700875.7686769,
+        "status": "PASS"
+      },
+      {
+        "operation": "output_file_authentication",
+        "seconds": 5.5221364999888465,
+        "started_monotonic": 702075.7183773,
+        "status": "PASS"
+      },
+      {
+        "operation": "typed_manifest_verification",
+        "started_monotonic": 702081.2543688,
+        "status": "ACTIVE"
+      }
+    ]
+  },
+  "resources": {
+    "minimum_available_ram_bytes": 8692932608,
+    "minimum_free_disk_bytes": 116249206784,
+    "peak_additional_disk_bytes": 8623626859,
+    "peak_rss_bytes": 1773645824,
+    "reason": "additional scratch/output disk ceiling",
+    "rss_includes_processing_children": true,
+    "runtime_seconds": 1737.8410190999275,
+    "source_snapshot_complete": false,
+    "status": "BLOCKED"
+  },
+  "monthly_disk_cap_bytes": 8589934592,
+  "sampled_disk_overshoot_bytes": 33692267,
+  "current_june_bytes": 8629132249,
+  "post_stop_known_overshoot_bytes": 39197657,
+  "current_retained_stage1_bytes": 16031907680,
+  "spill_files": [
+    {
+      "path": "data/v2/stage1/june_finalize_1/duckdb_tmp/duckdb_temp_storage_DEFAULT-0.tmp",
+      "bytes": 231473152
+    },
+    {
+      "path": "data/v2/stage1/june_finalize_1/duckdb_tmp/duckdb_temp_storage_S128K-0.tmp",
+      "bytes": 103940096
+    },
+    {
+      "path": "data/v2/stage1/june_finalize_1/duckdb_tmp/duckdb_temp_storage_S160K-0.tmp",
+      "bytes": 819200
+    },
+    {
+      "path": "data/v2/stage1/june_finalize_1/duckdb_tmp/duckdb_temp_storage_S32K-0.tmp",
+      "bytes": 1671168
+    },
+    {
+      "path": "data/v2/stage1/june_finalize_1/duckdb_tmp/duckdb_temp_storage_S64K-0.tmp",
+      "bytes": 1310720
+    },
+    {
+      "path": "data/v2/stage1/june_finalize_1/duckdb_tmp/duckdb_temp_storage_S96K-0.tmp",
+      "bytes": 8454144
+    }
+  ],
+  "spill_bytes": 347668480,
+  "new_output_bytes": 4157528764,
+  "finalizer_reported_metrics": {
+    "canonical_rows": 13939176,
+    "duplicate_intersections": {
+      "conflicting_ride_ids": 29,
+      "exact_content_duplicates_inside_conflicts": 0
+    },
+    "endpoint_by_row_outcome": [
+      {
+        "direction": "arrivals",
+        "endpoints": 13939176,
+        "raw_candidates": 13902949,
+        "row_outcome": "CANONICAL"
+      },
+      {
+        "direction": "arrivals",
+        "endpoints": 58,
+        "raw_candidates": 58,
+        "row_outcome": "CONFLICTING_RIDE_ID"
+      },
+      {
+        "direction": "arrivals",
+        "endpoints": 483,
+        "raw_candidates": 452,
+        "row_outcome": "EXACT_DUPLICATE"
+      },
+      {
+        "direction": "departures",
+        "endpoints": 13939176,
+        "raw_candidates": 13931641,
+        "row_outcome": "CANONICAL"
+      },
+      {
+        "direction": "departures",
+        "endpoints": 58,
+        "raw_candidates": 58,
+        "row_outcome": "CONFLICTING_RIDE_ID"
+      },
+      {
+        "direction": "departures",
+        "endpoints": 483,
+        "raw_candidates": 483,
+        "row_outcome": "EXACT_DUPLICATE"
+      }
+    ],
+    "endpoint_denominator": "all source occurrences including duplicates/quarantines in the versioned collection",
+    "endpoint_summary": [
+      {
+        "denominator": 13939717,
+        "direction": "arrivals",
+        "endpoints": 13903459,
+        "identity_status": "HISTORICAL_VALIDITY_UNVERIFIED",
+        "rate": 0.9973989428910214
+      },
+      {
+        "denominator": 13939717,
+        "direction": "arrivals",
+        "endpoints": 36258,
+        "identity_status": "MISSING_STATION_ID",
+        "rate": 0.0026010571089786112
+      },
+      {
+        "denominator": 13939717,
+        "direction": "departures",
+        "endpoints": 13932182,
+        "identity_status": "HISTORICAL_VALIDITY_UNVERIFIED",
+        "rate": 0.9994594581798182
+      },
+      {
+        "denominator": 13939717,
+        "direction": "departures",
+        "endpoints": 7535,
+        "identity_status": "MISSING_STATION_ID",
+        "rate": 0.0005405418201818588
+      }
+    ],
+    "logical_content_sha256": "bcc0651c04a17fb8299a82b711c74bbcd1e8686327dea27f12181d888fdf95f3",
+    "parsed_rows": 13939717,
+    "partition_observations": [
+      {
+        "direction": "arrivals",
+        "endpoints": 3859859,
+        "source_month": "2026-04",
+        "source_text_month": "2026-04"
+      },
+      {
+        "direction": "arrivals",
+        "endpoints": 512,
+        "source_month": "2026-04",
+        "source_text_month": "2026-05"
+      },
+      {
+        "direction": "arrivals",
+        "endpoints": 4694878,
+        "source_month": "2026-05",
+        "source_text_month": "2026-05"
+      },
+      {
+        "direction": "arrivals",
+        "endpoints": 5384468,
+        "source_month": "2026-06",
+        "source_text_month": "2026-06"
+      },
+      {
+        "direction": "departures",
+        "endpoints": 3860371,
+        "source_month": "2026-04",
+        "source_text_month": "2026-04"
+      },
+      {
+        "direction": "departures",
+        "endpoints": 512,
+        "source_month": "2026-05",
+        "source_text_month": "2026-04"
+      },
+      {
+        "direction": "departures",
+        "endpoints": 4694366,
+        "source_month": "2026-05",
+        "source_text_month": "2026-05"
+      },
+      {
+        "direction": "departures",
+        "endpoints": 635,
+        "source_month": "2026-06",
+        "source_text_month": "2026-05"
+      },
+      {
+        "direction": "departures",
+        "endpoints": 5383833,
+        "source_month": "2026-06",
+        "source_text_month": "2026-06"
+      }
+    ],
+    "production_eligible_endpoints": 0,
+    "row_outcomes": {
+      "CANONICAL": 13939176,
+      "CONFLICTING_RIDE_ID": 58,
+      "EXACT_DUPLICATE": 483
+    },
+    "source_month_reconciliation": [
+      {
+        "row_outcome": "CANONICAL",
+        "rows": 3860342,
+        "source_month": "2026-04"
+      },
+      {
+        "row_outcome": "CONFLICTING_RIDE_ID",
+        "rows": 29,
+        "source_month": "2026-04"
+      },
+      {
+        "row_outcome": "CANONICAL",
+        "rows": 4694366,
+        "source_month": "2026-05"
+      },
+      {
+        "row_outcome": "CONFLICTING_RIDE_ID",
+        "rows": 29,
+        "source_month": "2026-05"
+      },
+      {
+        "row_outcome": "EXACT_DUPLICATE",
+        "rows": 483,
+        "source_month": "2026-05"
+      },
+      {
+        "row_outcome": "CANONICAL",
+        "rows": 5384468,
+        "source_month": "2026-06"
+      }
+    ],
+    "timestamp_summary": [
+      {
+        "direction": "arrivals",
+        "endpoints": 13939717,
+        "time_status": "UNAMBIGUOUS"
+      },
+      {
+        "direction": "departures",
+        "endpoints": 13939717,
+        "time_status": "UNAMBIGUOUS"
+      }
+    ]
+  },
+  "independent_identity_proof": {
+    "conflicting_ride_ids": 29,
+    "identity_rows": 13939205,
+    "missing_ride_id_rows": 0,
+    "nonmissing_occurrences": 13939717,
+    "source_rows": 13939717
+  },
+  "verification": {
+    "source_and_original_bytes": "PASS_AT_START",
+    "identity_ledger": "PASS_DURABLE",
+    "finalization": "PASS_DURABLE_NOT_ADMISSION",
+    "output_file_hashes": "COMPUTED_OBSERVED_NOT_DURABLY_PINNED",
+    "typed_verification": "INTERRUPTED_DISK_BOUNDARY",
+    "post_verification_preservation": "NOT_EXECUTED",
+    "cache": "NOT_EXECUTED",
+    "accepted_manifest": false,
+    "candidate_manifest": false,
+    "post_stop_large_file_authentication": "NOT_EXECUTED"
+  },
+  "execution_code_matches_grant": true,
+  "small_receipt_pins_match": true,
+  "phase_checkpoint_pins_match": true,
+  "source_workers": [],
+  "failed_files_and_locks_preserved": true,
+  "files_deleted": [],
+  "downloads": 0,
+  "additional_months_started": [],
+  "git": {
+    "branch": "stage/0-admission",
+    "head": "f8b86c7141642e7b3f51451bd76b1e5b291ab07b",
+    "staged": false
+  },
+  "receipt_hashes": {
+    "data/v2/stage1/june_finalize_1/accounting.json": "581d3844c96f5d06a8253d77b41968b7404c3756e72e635b9b662829ccf21f14",
+    "data/v2/stage1/june_finalize_1/authenticated_source.json": "5b6224b0270986b3496840b4e90d19bbd919d1e8cc6c5f5620e1cda6c841f7ee",
+    "data/v2/stage1/june_finalize_1/finalization.json": "0bac67b8e07656b42ddbb83ed694e55b6f731c6180c912553a9306f206ebf984",
+    "data/v2/stage1/june_finalize_1/identity_verification.json": "e16a87265054db6d8b3ce67ae8783a00048021f28c7c37dc850d864799326ec8",
+    "data/v2/stage1/june_finalize_1/operation_timings.json": "a416110e34ff6992cfd81f2cc763c698b798a79a095a5e8f52a972d771eba6b6",
+    "data/v2/stage1/june_finalize_1/resource_stop.json": "3b6d4e2ffa5f5604d4fbce2bb57f4e2baf4145fb5c2af9e06e17bef72ea10da4"
+  },
+  "boundary_note": "Sampled watchdog enforcement cannot guarantee a strict byte cap for bursty external writes. Both sampled overshoot and larger known post-stop footprint are retained, not capped or declared compliant."
+}

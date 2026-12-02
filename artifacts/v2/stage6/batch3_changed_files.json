@@ -1,0 +1,45 @@
+{
+  "bytes_freed": 2602116,
+  "deleted_exact_paths": {
+    "bytes": 126341,
+    "path": "C:\\Users\\BIT\\Documents\\Repo\\bike-share-project\\bike-share-demand-forecasting\\data\\v2\\stage6\\closeout_v1\\cleanup_result.json",
+    "sha256": "9bafbf47df68d7efa6284cedbcdce3323d7e418d807a2ccbc86727bd4553ec13"
+  },
+  "deleted_files": 426,
+  "git_mutations": "NONE",
+  "preservation": "Existing dirty work retained; accepted prior inputs, all failed charges and executed-code snapshots preserved.",
+  "private_outputs": [
+    "data/v2/stage6/batch3_grid_v1",
+    "data/v2/stage6/closeout_v1"
+  ],
+  "retained_bytes": {
+    "batch3": 254013691,
+    "closeout": 492367,
+    "stage6": 278469824
+  },
+  "unrelated_findings": "NONE",
+  "written": [
+    "scripts/stage6_grid.py",
+    "scripts/stage6_closeout.py",
+    "src/v2/operations/catalog.py",
+    "tests/v2/test_stage6_catalog.py",
+    "src/v2/operations/retention.py",
+    "scripts/stage5_cleanup.ps1",
+    "docs/BIKE_V2_MASTER_IMPLEMENTATION_PLAN.md",
+    "docs/PROJECT_STATUS.md",
+    "docs/HANDOFF.md",
+    "docs/VERIFICATION_LOG.md",
+    "docs/superpowers/plans/2026-11-06-stage6-batched-kickoff.md",
+    "artifacts/v2/stage6/next_batch3_proposal.md",
+    "artifacts/v2/stage6/stage7_analytical_contract.md",
+    "artifacts/v2/stage6/stage6_verdict.json",
+    "artifacts/v2/stage6/batch3_report.md",
+    "artifacts/v2/stage6/batch3_closure.json",
+    "artifacts/v2/stage6/batch3_tests.json",
+    "artifacts/v2/stage6/all_month_node_quality.json",
+    "artifacts/v2/stage6/optimizer_constraints_version.json",
+    "artifacts/v2/stage6/decision_manifest.json",
+    "artifacts/v2/stage6/plan_validation.json",
+    "artifacts/v2/stage6/paired_simulation_metrics.json"
+  ]
+}
