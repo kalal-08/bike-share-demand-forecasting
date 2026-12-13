@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <title>Results · Bike share rebalancing</title>
+  <style>
+    :root { --forest:#234533; --ink:#18392b; --muted:#405849; --violet:#65428c; --lavender:#f1e8f5; --canvas:#faf7ef; --paper:#fffdf7; --cream:#f6f0e3; --sand:#eee0c7; --line:#ddd4c2; }
+    * { box-sizing:border-box; }
+    body { margin:0; font:16px/1.45 system-ui,sans-serif; background:var(--canvas); color:var(--ink); }
+    h1,h2,h3,p,dl,dd,figure { margin:0; }
+    a { color:inherit; text-underline-offset:.2em; }
+    :focus-visible { outline:3px solid var(--violet); outline-offset:3px; }
+    .shell { width:min(100%,84rem); margin:auto; padding-inline:clamp(.8rem,2.5vw,2rem); }
+    header { border-bottom:1px solid var(--line); }
+    .top { min-height:64px; display:grid; grid-template-columns:minmax(0,1fr) auto minmax(0,1fr); align-items:center; gap:1rem; font-weight:750; }
+    .brand { display:flex; align-items:center; gap:.65rem; color:var(--forest); font-size:clamp(1.05rem,1.35vw,1.25rem); font-weight:800; line-height:1.15; text-decoration:none; }
+    .brand svg { flex:0 0 40px; width:40px; height:40px; padding:5px; border-radius:10px; background:var(--sand); color:var(--forest); }
+    nav { display:grid; grid-template-columns:repeat(4,minmax(0,1fr)); gap:.25rem; }
+    nav a { min-height:44px; display:grid; place-items:center; padding-inline:clamp(.35rem,1.3vw,1.2rem); border-radius:.5rem; font-size:clamp(.9rem,1.3vw,1.125rem); font-weight:700; text-decoration:none; }
+    nav a:hover,nav [aria-current] { background:var(--lavender); color:var(--violet); }
+    nav [aria-current] { box-shadow:inset 0 -2px var(--violet); }
+    main { padding-block:clamp(.8rem,2.4vw,1.75rem) 2.25rem; }
+    .hero { padding:clamp(1rem,2.5vw,1.6rem); color:#fffaf0; border-radius:1.4rem; background:radial-gradient(circle,#fff3 .6px,transparent .9px) 0 0/13px 13px,linear-gradient(125deg,#1f3d2b 26%,#315740 74%,#59745a); }
+    h1 { font-size:clamp(1.85rem,4vw,3rem); letter-spacing:-.045em; line-height:1.08; margin-top:.32rem; text-wrap:balance; }
+    h2 { color:var(--violet); font-size:clamp(1.3rem,2.6vw,1.85rem); line-height:1.2; letter-spacing:-.028em; }
+    h3 { font-size:1.05rem; }
+    .panel { border:1px solid var(--line); border-radius:1rem; background:var(--paper); padding:clamp(.82rem,1.8vw,1.35rem); min-width:0; }
+    .muted { color:var(--muted); font-size:.92rem; }
+    details summary { min-height:44px; cursor:pointer; padding:.5rem 0; font-weight:750; }
+    details[open] summary { margin-bottom:.35rem; }
+    @media(max-width:740px) {
+      .top { grid-template-columns:minmax(0,1fr); gap:.25rem; min-height:auto; padding-block:.7rem .25rem; }
+      nav { grid-row:2; }
+      nav a { padding-inline:.15rem; }
+    }
+
+.hero p { max-width:58rem; margin-top:.6rem; }
+.panel { margin-block:1rem; } .legend { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:.8rem; margin-block:1rem; }
+dt { font-size:.9rem; } dd { margin:0; font-size:1.65rem; font-weight:800; color:var(--violet); }
+.source-counts { margin-top:.45rem; color:var(--muted); }
+.metrics { display:grid; gap:.35rem; margin:.7rem 0 .4rem; }
+.metric { display:flex; justify-content:space-between; align-items:baseline; gap:.5rem; padding:.45rem .7rem; background:var(--lavender); border-radius:.5rem; }
+.metric dt { font-weight:750; }
+.metric dd { font-size:.9rem; font-weight:650; text-align:right; }
+.metric dd strong { font-size:clamp(1.25rem,2.4vw,1.55rem); font-variant-numeric:tabular-nums; }
+.replay-grid { display:grid; grid-template-columns:1.15fr 1fr; gap:1.2rem; margin-top:.8rem; align-items:start; }
+.chart { margin:0; } .plot { display:grid; grid-template-columns:53fr 94fr 34fr; gap:3px; min-height:32px; border-radius:6px; overflow:hidden; }
+.plot span { display:grid; place-items:center; font-size:.8rem; font-weight:750; }
+.plot .good,.legend div:nth-child(1),.example { background:#e9f2e8; color:#234533; border-color:#bfd5bf; }
+.plot .tied,.legend div:nth-child(2) { background:#ebe8e1; color:#35332f; border-color:#c6c0b5; }
+.plot .harm,.legend div:nth-child(3) { background:#f3e7eb; color:#794c55; border-color:#ead3d8; }
+.legend div { padding:.5rem; border:1px solid; border-radius:.5rem; } .legend dd { color:inherit; }
+.example { display:grid; gap:.5rem; padding:1rem; border:1px solid #bfd5bf; border-left:5px solid #3e7353; border-radius:.75rem; }
+.example h3 { color:var(--forest); } .source { color:var(--violet); font-weight:700; } .evidence p { margin-top:.7rem; }
+@media(max-width:50rem) { .replay-grid { grid-template-columns:1fr; } }
+@media(max-width:35rem) { .legend { gap:.3rem; } .legend dt { font-size:.78rem; } }
+</style>
+</head><body>  <svg width="0" height="0" aria-hidden="true" style="position:absolute">
+    <symbol id="bike" viewBox="0 0 28 28" fill="none" stroke="currentColor" stroke-width="1.8">
+      <circle cx="6" cy="19" r="4.5"/><circle cx="22" cy="19" r="4.5"/>
+      <path stroke-linecap="round" stroke-linejoin="round" d="M6 19l4-7 3 7H6m16 0L18 6h4M7 10h5m-2 2-.5-2"/><path stroke-width="3.4" stroke-linecap="round" d="M13 19l6.5-8"/>
+    </symbol>
+  </svg>
+<header><div class="shell top">
+    <a class="brand" href="overview.html"><svg viewBox="0 0 28 28" aria-hidden="true"><use href="#bike"/></svg>Bike share rebalancing</a>
+    <nav aria-label="Project sections">
+      <a href="overview.html">Overview</a><a href="explore-candidate.html">Explore</a><a href="scenarios-candidate.html">Scenarios</a><a href="results-candidate.html" aria-current="page">Results</a>
+    </nav>
+  </div></header>
+<main class="shell">
+<section class="hero"><h1>From trip records to tested bike moves</h1><p>Some stations run out of bikes while others run out of docks. We forecast both flows, then simulate moves to see which ones help riders.</p></section>
+<section class="panel" aria-labelledby="trip-data-title">
+  <h2 id="trip-data-title">Trip data</h2>
+  <p class="source-counts"><strong>92.1 million</strong> trip records · <strong>2,674</strong> recorded station IDs · <strong>24 months</strong></p>
+</section>
+<section class="panel" aria-labelledby="expansion-title">
+  <h2 id="expansion-title">Forecast results</h2>
+  <p class="muted">The two-week forecast was closer to recorded trips than the previous-week forecast.</p>
+  <dl class="metrics">
+    <div class="metric"><dt>Pickups</dt><dd><strong>10.8%</strong> lower error</dd></div>
+    <div class="metric"><dt>Returns</dt><dd><strong>10.1%</strong> lower error</dd></div>
+  </dl>
+  <details class="evidence">
+    <summary>Forecast coverage and how we measured error</summary>
+    <p class="muted">We started with 92.1 million trip records across 24 months and 2,674 recorded station IDs. Forecasts cover 2,197 IDs: the original 100 plus 2,097 additional IDs. Of the other 477, 247 had too few recorded trips and 230 had no training-period summary.</p>
+    <p class="muted">For the 2,097 additional IDs, average hourly error fell from 1.280 to 1.142 pickups and from 1.284 to 1.155 returns. We averaged the same UTC hour from one and two weeks earlier, then measured average absolute error from February 1 through June 29, 2026, excluding pilot dates. Across the 730 dates in the coverage index, 97.7% of station-date forecasts for these IDs had all 24 hours.</p>
+  </details>
+</section>
+<section class="panel" aria-labelledby="replay-title"><h2 id="replay-title">What happened when bikes moved?</h2>
+<p class="muted">181 historical comparisons across ten areas.</p>
+<div class="replay-grid"><figure class="chart" aria-label="181 saved comparisons: 53 helped, 94 tied, 34 worsened service at a station.">
+<div class="plot" aria-hidden="true"><span class="good">29.3%</span><span class="tied">51.9%</span><span class="harm">18.8%</span></div>
+<dl class="legend"><div><dt>Helped</dt><dd>53</dd></div><div><dt>Tied</dt><dd>94</dd></div><div><dt>Station got worse</dt><dd>34</dd></div></dl>
+<p class="muted">Keep bikes in place in 128 of 181 cases (70.7%).</p></figure>
+<div class="example"><h3>April 20 · One bike helped both ways</h3><p><strong>Failed pickups:</strong> 208 to 207 out of 5,036.<br><strong>Blocked returns:</strong> 16 to 15 out of 4,804.</p>
+<p class="muted">21 Lower Manhattan stations in the replay. No station saw more failed pickups or blocked returns.</p><a class="source" href="scenarios-candidate.html">See the April 20 replay</a></div></div></section>
+<details class="panel evidence"><summary>Evidence and earlier study</summary>
+<p class="muted"><strong>Original forecast study.</strong> The 100-ID study built 3.5 million hourly pickup and return counts and measured 9.4% lower pickup error and 7.0% lower return error on its held-out test. <a href="evidence.html#forecasts">Methods and separate benchmarks</a></p>
+<p class="muted"><strong>Before replay.</strong> We verified 269,652 station inventory readings across 174 of 730 dates at the standard morning start. A separate set of 148 forecast screens proposed no move and had no rider-outcome replay.</p>
+<p class="muted"><strong>Replay coverage.</strong> The 181 saved comparisons include the original 42 Lower Manhattan comparisons and later cases across ten areas. Multiple comparisons can share a date. Broader service gains still need independent validation.</p>
+<p class="muted"><strong>Rebalancing method.</strong> Forecasts, starting stock and modeled truck routes select a move before rider outcomes are read. Replay compares the same starting stock and rider trips in both arms. A helpful move improves service somewhere without increasing failed pickups or blocked returns at any station. <a href="evidence.html#replays">Original 42-case report</a></p>
+<p class="muted"><strong>V1 study.</strong> The first version processed 13.9M source rows. Random Forest reduced validation WAPE by 16.9% for pickups and 17.9% for returns versus Seasonal Naive. V2 uses separate benchmarks. <a href="evidence.html#v1">Project evidence</a></p></details>
+</main></body></html>

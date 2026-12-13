@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Research evidence | Bike share rebalancing</title>
+<style>
+    :root { --forest:#234533; --ink:#18392b; --muted:#405849; --violet:#65428c; --lavender:#f1e8f5; --canvas:#faf7ef; --paper:#fffdf7; --cream:#f6f0e3; --sand:#eee0c7; --line:#ddd4c2; }
+    * { box-sizing:border-box; }
+    body { margin:0; font:16px/1.45 system-ui,sans-serif; background:var(--canvas); color:var(--ink); }
+    h1,h2,h3,p,dl,dd,figure { margin:0; }
+    a { color:inherit; text-underline-offset:.2em; }
+    :focus-visible { outline:3px solid var(--violet); outline-offset:3px; }
+    .shell { width:min(100%,84rem); margin:auto; padding-inline:clamp(.8rem,2.5vw,2rem); }
+    header { border-bottom:1px solid var(--line); }
+    .top { min-height:64px; display:grid; grid-template-columns:minmax(0,1fr) auto minmax(0,1fr); align-items:center; gap:1rem; font-weight:750; }
+    .brand { display:flex; align-items:center; gap:.65rem; color:var(--forest); font-size:clamp(1.05rem,1.35vw,1.25rem); font-weight:800; line-height:1.15; text-decoration:none; }
+    .brand svg { flex:0 0 40px; width:40px; height:40px; padding:5px; border-radius:10px; background:var(--sand); color:var(--forest); }
+    nav { display:grid; grid-template-columns:repeat(4,minmax(0,1fr)); gap:.25rem; }
+    nav a { min-height:44px; display:grid; place-items:center; padding-inline:clamp(.35rem,1.3vw,1.2rem); border-radius:.5rem; font-size:clamp(.9rem,1.3vw,1.125rem); font-weight:700; text-decoration:none; }
+    nav a:hover,nav [aria-current] { background:var(--lavender); color:var(--violet); }
+    nav [aria-current] { box-shadow:inset 0 -2px var(--violet); }
+    main { padding-block:clamp(.8rem,2.4vw,1.75rem) 2.25rem; }
+    .hero { padding:clamp(1rem,2.5vw,1.6rem); color:#fffaf0; border-radius:1.4rem; background:radial-gradient(circle,#fff3 .6px,transparent .9px) 0 0/13px 13px,linear-gradient(125deg,#1f3d2b 26%,#315740 74%,#59745a); }
+    h1 { font-size:clamp(1.85rem,4vw,3rem); letter-spacing:-.045em; line-height:1.08; margin-top:.32rem; text-wrap:balance; }
+    h2 { color:var(--violet); font-size:clamp(1.3rem,2.6vw,1.85rem); line-height:1.2; letter-spacing:-.028em; }
+    h3 { font-size:1.05rem; }
+    .panel { border:1px solid var(--line); border-radius:1rem; background:var(--paper); padding:clamp(.82rem,1.8vw,1.35rem); min-width:0; }
+    .muted { color:var(--muted); font-size:.92rem; }
+    details summary { min-height:44px; cursor:pointer; padding:.5rem 0; font-weight:750; }
+    details[open] summary { margin-bottom:.35rem; }
+    @media(max-width:740px) {
+      .top { grid-template-columns:minmax(0,1fr); gap:.25rem; min-height:auto; padding-block:.7rem .25rem; }
+      nav { grid-row:2; }
+      nav a { padding-inline:.15rem; }
+    }
+
+.hero p { max-width:58rem; margin-top:.6rem; }
+.panel { margin-block:1rem; } .legend { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:.8rem; margin-block:1rem; }
+dt { font-size:.9rem; } dd { margin:0; font-size:1.65rem; font-weight:800; color:var(--violet); }
+.source-counts { margin-top:.45rem; color:var(--muted); }
+.metrics { display:grid; gap:.35rem; margin:.7rem 0 .4rem; }
+.metric { display:flex; justify-content:space-between; align-items:baseline; gap:.5rem; padding:.45rem .7rem; background:var(--lavender); border-radius:.5rem; }
+.metric dt { font-weight:750; }
+.metric dd { font-size:.9rem; font-weight:650; text-align:right; }
+.metric dd strong { font-size:clamp(1.25rem,2.4vw,1.55rem); font-variant-numeric:tabular-nums; }
+.replay-grid { display:grid; grid-template-columns:1.15fr 1fr; gap:1.2rem; margin-top:.8rem; align-items:start; }
+.chart { margin:0; } .plot { display:grid; grid-template-columns:53fr 94fr 34fr; gap:3px; min-height:32px; border-radius:6px; overflow:hidden; }
+.plot span { display:grid; place-items:center; font-size:.8rem; font-weight:750; }
+.plot .good,.legend div:nth-child(1),.example { background:#e9f2e8; color:#234533; border-color:#bfd5bf; }
+.plot .tied,.legend div:nth-child(2) { background:#ebe8e1; color:#35332f; border-color:#c6c0b5; }
+.plot .harm,.legend div:nth-child(3) { background:#f3e7eb; color:#794c55; border-color:#ead3d8; }
+.legend div { padding:.5rem; border:1px solid; border-radius:.5rem; } .legend dd { color:inherit; }
+.example { display:grid; gap:.5rem; padding:1rem; border:1px solid #bfd5bf; border-left:5px solid #3e7353; border-radius:.75rem; }
+.example h3 { color:var(--forest); } .source { color:var(--violet); font-weight:700; } .evidence p { margin-top:.7rem; }
+@media(max-width:50rem) { .replay-grid { grid-template-columns:1fr; } }
+@media(max-width:35rem) { .legend { gap:.3rem; } .legend dt { font-size:.78rem; } }
+</style>
+<main class="shell">
+  <p><a class="source" href="index.html#results">Back to Results</a></p>
+  <h1>Research evidence</h1>
+  <section class="panel" id="forecasts"><h2>Forecast benchmarks</h2>
+    <p>Average absolute error was measured on matched hourly predictions. The 100-ID and 2,097-ID studies used separate evaluation populations.</p>
+    <ul><li>Original study: pickup error 5.7437 → 5.2027 and return error 5.6198 → 5.2274.</li>
+    <li>Expansion: pickup error 1.280 → 1.142 and return error 1.284 → 1.155.</li></ul>
+  </section>
+  <section class="panel" id="replays"><h2>Rebalancing comparisons</h2>
+    <p>The original 42 Lower Manhattan comparisons produced 11 helpful moves, 14 ties and 17 cases with station harm. Later work expanded the retained set to 181 comparisons across ten areas. These are historical simulations.</p>
+    <p><a class="source" href="scenarios-candidate.html">See the April 20 replay</a></p>
+  </section>
+  <section class="panel" id="v1"><h2>Earlier PostgreSQL study</h2>
+    <p>V1 processed 13.9 million source rows. The random forest lowered validation WAPE by 16.9% for pickups and 17.9% for returns versus the seasonal-naive baseline.</p>
+    <p><a class="source" href="https://citibikenyc.com/system-data">Citi Bike trip data</a></p>
+  </section>
+</main></html>
