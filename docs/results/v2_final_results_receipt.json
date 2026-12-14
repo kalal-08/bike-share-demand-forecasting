@@ -1,0 +1,60 @@
+{
+  "schema": "PUBLIC_FINAL_RESULTS_V1",
+  "as_of": "2026-12-14",
+  "historical_data": {
+    "source_record_occurrences": 92085994,
+    "source_months": 24,
+    "first_source_month": "2024-10",
+    "last_source_month": "2026-09",
+    "recorded_station_ids": 2674,
+    "explore_utc_dates": 730
+  },
+  "forecast_coverage": {
+    "total_recorded_ids": 2197,
+    "original_benchmark_ids": 100,
+    "additional_study_ids": 2097,
+    "horizon_hours": 24,
+    "additional_study_complete": 1496108,
+    "additional_study_scheduled": 1530810,
+    "additional_study_complete_percent_rounded": 97.7,
+    "additional_study_relative_mae_reduction_percent_rounded": {
+      "pickups": 10.8,
+      "returns": 10.1
+    }
+  },
+  "replay_catalog": {
+    "scope": "HISTORICAL_DEVELOPMENT_SIMULATIONS",
+    "comparisons": 181,
+    "dates": 79,
+    "areas": 10,
+    "helped_without_station_harm": 53,
+    "tied": 94,
+    "station_harm": 34,
+    "keep_in_place": 128,
+    "independent_operational_benefit_established": false
+  },
+  "example_replay": {
+    "date": "2026-04-20",
+    "origin_utc": "2026-04-20T10:00:00Z",
+    "stations": 21,
+    "bikes_moved": 1,
+    "failed_pickups": {
+      "leave_in_place": 208,
+      "tested_move": 207,
+      "attempts_in_each_arm": 5036
+    },
+    "blocked_returns": {
+      "leave_in_place": 16,
+      "tested_move": 15,
+      "attempts_in_each_arm": 4804
+    },
+    "station_harm": false
+  },
+  "demo": {
+    "url": "https://bike-rebalance.urvilkalal07.workers.dev/",
+    "hosting": "Cloudflare Workers Static Assets",
+    "deployment_tool": "Wrangler",
+    "worker_version": "7bd6ad36-6809-4df0-b619-5bd619bc35af"
+  },
+  "earlier_metrics_receipt": "v2_results_receipt.json"
+}

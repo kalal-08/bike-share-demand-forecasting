@@ -1,5 +1,9 @@
 # Citi Bike Forecasting & Rebalancing V2
 
+> Historical references to files outside the public checkout appear as paths. The retained evidence remains in the research workspace.
+
+> **As built, 14 December 2026.** The [current results](results/V2_RESULTS.md) and [release note](PUBLIC_RELEASE_REVIEW.md) describe the live implementation. It uses HTML, CSS, JavaScript and MapLibre, served as Cloudflare Workers Static Assets through Wrangler. The plan below retains earlier proposals and their original status.
+
 **Current Stage 3 execution, 2026-11-02:** Implementation/synthetic verification only. Authentic policy/numeric approval remains pending in `../artifacts/v2/stage3/authentic_pilot_proposal.md`; no full Stage 3 PASS or Stage 4 authority. The revised stage prompt incorporates all eight audit corrections without changing Stages 0–8 or the approved scientific gates.
 
 ## Current acceptance — 2026-11-01: PASS_RESEARCH_SCOPE (V3)
@@ -57,7 +61,7 @@ See artifacts/v2/stage2/stage2_audit_and_repair_report.md and PROJECT_STATUS/HAN
 
 **Owner-approved Stage 2 research direction and conditional pilot (2026-10-28):**
 [ADR-0011](adr/0011-snapshot-scoped-recorded-id-research-target.md) and the current
-[resume package](../artifacts/v2/stage2/next_pilot_proposal.md) consolidate the
+resume package (`../artifacts/v2/stage2/next_pilot_proposal.md`) consolidate the
 source-snapshot target, separate correction/training vintages, downstream claims
 and research Section G gate. The latest owner instruction authorizes one bounded
 pilot only after amendments and focused tests pass. Strict old-target requirements

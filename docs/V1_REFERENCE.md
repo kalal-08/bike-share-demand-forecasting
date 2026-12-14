@@ -215,9 +215,7 @@ Both targets were hardest to predict at hour 17. Mean absolute error at that hou
 bike-share-demand-forecasting/
 |-- data/
 |   |-- raw/                 # Local Citi Bike ZIP files; ignored by Git
-|   `-- processed/           # Versioned final prediction output
-|-- notebooks/
-|   `-- 01_eda.ipynb         # Raw-sample and station-hour EDA
+|   `-- processed/           # Generated predictions, kept locally
 |-- outputs/
 |   `-- figures/             # Versioned final figures
 |-- scripts/
@@ -339,7 +337,7 @@ python -m pip check
 
 ## Exploratory analysis
 
-`notebooks/01_eda.ipynb` inspects a 100,000-row raw-data sample and the complete PostgreSQL station-hour table. Modeling remains in `scripts/run_pipeline.py` so training and evaluation can be rerun outside the notebook.
+The original exploratory notebook examined a 100,000-row trip sample and the station-hour table. The notebook remains in the research checkout. Run the public modeling workflow through `scripts/run_pipeline.py`.
 
 ## Limitations
 
@@ -377,3 +375,5 @@ The MIT License applies to project-owned code. Citi Bike source data and source-
 Related work reviewed: [Variational Poisson RNN](https://github.com/DanieleGammelli/variational-poisson-rnn).
 
 This project does not implement or reproduce VP-RNN or MOVP-RNN. It uses an independent ingestion pipeline, feature-engineering process, classical forecasting models, chronological evaluation design, and station-imbalance prioritization signal.
+
+The [reference audit](../REFERENCE_NOTES.md) records which ideas informed this V1 implementation.

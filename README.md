@@ -50,12 +50,11 @@ The analytical pipeline runs in Python and SQL. The site reads prepared history,
 | --- | --- |
 | [`src/v2/`](src/v2/) | Data processing, [forecasting](src/v2/forecasting/), modeling and [rebalancing](src/v2/operations/) |
 | [`src/`](src/) and [`sql/`](sql/) | Original Python–PostgreSQL pipeline, [V1 study](docs/V1_REFERENCE.md), and [V1 figures](outputs/figures/) |
-| [`site/`](site/) | Standalone preview with sample data |
 | [`scripts/`](scripts/), [`tests/`](tests/), and [GitHub Actions](.github/workflows/tests.yml) | Execution tools, regression tests, and CI |
 | [`configs/v2/`](configs/v2/) and [`requirements.txt`](requirements.txt) | V2 source and run settings, plus Python dependencies |
-| [`docs/results/`](docs/results/) | [Forecast evaluation](docs/results/V2_RESULTS.md) and [metrics receipt](docs/results/v2_results_receipt.json) |
-| [`docs/`](docs/) and [`artifacts/v2/`](artifacts/v2/) | [V2 implementation plan](docs/BIKE_V2_MASTER_IMPLEMENTATION_PLAN.md), [architecture decisions](docs/adr/), and [replay evidence](artifacts/v2/stage7/time_aware_rebalancing_batches/page3_full_replay_completion.md) |
+| [`docs/results/`](docs/results/) | [Forecast evaluation](docs/results/V2_RESULTS.md) and [final metrics receipt](docs/results/v2_final_results_receipt.json) |
+| [`docs/`](docs/) and [`artifacts/v2/`](artifacts/v2/) | [V2 implementation plan](docs/BIKE_V2_MASTER_IMPLEMENTATION_PLAN.md), [architecture decisions](docs/adr/), and [earlier replay evidence](artifacts/v2/stage7/time_aware_rebalancing_batches/page3_full_replay_completion.md) |
 
-To run the sample site, use `python -m http.server 8000 --directory site` and open `localhost:8000` in your browser. The live site uses a separate package with the history and replay exports. Raw trip archives, bulk exports and private inventory files are excluded from the repository.
+The live demo is served by **Cloudflare Workers Static Assets**. Wrangler deploys the versioned HTML, JavaScript, and prepared data exports from a separate release package. GitHub holds the code, documentation, and curated evidence. Raw trips, bulk exports, and private inventory files stay outside the repository.
 
 Data from [Citi Bike System Data](https://citibikenyc.com/system-data). Project code is licensed under the [MIT License](LICENSE).

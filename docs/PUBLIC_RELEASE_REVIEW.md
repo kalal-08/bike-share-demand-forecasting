@@ -1,5 +1,13 @@
 # Public release review
 
+## Release status · 14 December 2026
+
+The demo is live as an assets-only Cloudflare Worker. Wrangler published the vetted release folder and its prepared browser exports. GitHub holds source, tests and curated evidence. The old repository sample is retired. The [release receipt](results/v2_final_results_receipt.json) records the published version and catalog scope.
+
+This release confirms technical delivery. Data use remains subject to source terms, and any new export or redistribution needs its own review. The following December 13 pre-deployment assessment retains its original scope.
+
+## Pre-deployment assessment
+
 Reviewed 13 December 2026. The combined Overview, Explore, Scenarios and Results UI is locked for local review at revision `20261213-4`. The full private bundle is **not ready to push or deploy**.
 
 ## Public inclusion
