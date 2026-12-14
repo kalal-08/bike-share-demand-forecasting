@@ -24,7 +24,7 @@ Reviewed 13 December 2026. The combined Overview, Explore, Scenarios and Results
 
 Sources: [Citi Bike Data Sharing Policy](https://citibikenyc.com/data-sharing-policy), [OpenFreeMap](https://openfreemap.org/), [OSM attribution guidelines](https://osmfoundation.org/wiki/Licence/Attribution_Guidelines), [NYC Open Data terms](https://cityofnewyork.github.io/opendatatsm/publicpolicies.html), [NYC boroughs dataset](https://data.cityofnewyork.us/City-Government/Borough-Boundaries/gthc-hcne), [GBFS archive pipeline](https://github.com/hudcostreets/ctbk.dev/blob/main/docs/pipeline.md#gbfs-availability-pipeline). Use the project’s own brand, credit sources factually and avoid implying operator affiliation.
 
-## Before a public push
+## Historical pre-deployment checklist
 
 1. Review the exact proposed commit, including tracked artifacts already in the GitHub checkout. The private staging build uses GitHub base `c598562ca2fdd2d36432c029cf727979e12e73a2`. Cleanup in a new commit affects the visible tree and leaves prior Git history accessible.
 2. Build from an explicit public file list. The private checkout has about 586 MB across 5,914 files. The 5,848 hourly history packs alone occupy about 562 MB. Keep the private package and its inventory outside the public release.
