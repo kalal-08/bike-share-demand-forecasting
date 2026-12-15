@@ -1,5 +1,11 @@
 # Public release review
 
+## Replay navigation update · 15 December 2026
+
+The Results link now opens the exact [April 20 replay](https://bike-rebalance.urvilkalal07.workers.dev/?replay=april-20-2026#scenarios) on every click. Older replay links still work. A fresh Scenarios view starts on July 10. Refresh preserves a manually selected replay in the same tab or reopens the replay named in the URL.
+
+Live browser checks covered repeat clicks, new tabs, Back and Forward, refresh, and both URL formats. Navigation focuses the Scenarios heading without a purple outline. Keyboard focus remains visible on the picker. Only frontend navigation changed. The published data and research results are unchanged.
+
 ## Release status · 14 December 2026
 
 The demo is live as an assets-only Cloudflare Worker. Wrangler published the vetted release folder and its prepared browser exports. GitHub holds source, tests and curated evidence. The old repository sample is retired. The [release receipt](results/v2_final_results_receipt.json) records the published version and catalog scope.

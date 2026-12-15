@@ -54,7 +54,7 @@
     "url": "https://bike-rebalance.urvilkalal07.workers.dev/",
     "hosting": "Cloudflare Workers Static Assets",
     "deployment_tool": "Wrangler",
-    "worker_version": "7bd6ad36-6809-4df0-b619-5bd619bc35af"
+    "worker_version": "e1593248-9cf9-48a2-99f7-02292a61739a"
   },
   "earlier_metrics_receipt": "v2_results_receipt.json"
 }
